@@ -125,7 +125,16 @@
       flex-direction: column;
       height: 100vh;
       user-select: none;
-      transition: transform 0.2s ease;
+      transition: width 0.2s ease, min-width 0.2s ease, opacity 0.18s ease, border-color 0.2s ease;
+      overflow: hidden;
+    }
+
+    body.sidebar-collapsed .sidebar {
+      width: 0;
+      min-width: 0;
+      border-right-color: transparent;
+      opacity: 0;
+      pointer-events: none;
     }
 
     .brand-header {
@@ -1405,6 +1414,7 @@
     <!-- Top Command Bar -->
     <header class="topbar">
       <div class="topbar-left">
+        <button class="icon-btn" id="sidebarToggleBtn" onclick="toggleSidebar()" title="Ẩn / Hiện thanh danh sách bộ đề bên trái">◧</button>
         <h1 class="current-set-title" id="currentSetTitle">Đề thi thử 01 (Giải chi tiết TV)</h1>
         <span class="set-meta-pill mono" id="currentSetMeta">39 câu</span>
       </div>
@@ -1424,6 +1434,7 @@
         <button class="action-btn" onclick="shuffleCurrentQuestions()" title="Đảo thứ tự câu hỏi để tránh học vẹt vị trí">⇄ Đảo câu</button>
         <button class="action-btn" onclick="resetCurrentSet()" title="Làm lại bộ đề đang mở">↺ Làm lại</button>
         <button class="action-btn brand" onclick="openGoogleFormsModal()">+ Xuất Google Form</button>
+        <button class="icon-btn" id="fullscreenBtn" onclick="toggleFullscreen()" title="Chế độ Toàn màn hình (Fullscreen)">⛶</button>
       </div>
     </header>
 
@@ -1546,6 +1557,7 @@
 
     let savedState = {
       theme: "light",
+      sidebarCollapsed: false,
       datasetScope: "core565", // 'core565' (565 questions) or 'full610' (610 questions)
       dedup: false,
       answers: {},  // { qId: ['a'] }
@@ -2739,6 +2751,41 @@ function createISTQBQuizForm() {
     }
 
     // =========================================================================
+    // SIDEBAR COLLAPSE & FULLSCREEN MODE
+    // =========================================================================
+    function applySidebarState(collapsed) {
+      document.body.classList.toggle("sidebar-collapsed", !!collapsed);
+      const btn = document.getElementById("sidebarToggleBtn");
+      if (btn) {
+        btn.title = collapsed ? "Hiện lại thanh danh sách bên trái" : "Ẩn thanh danh sách bên trái";
+        btn.style.color = collapsed ? "var(--accent-brand)" : "";
+      }
+      savedState.sidebarCollapsed = !!collapsed;
+      saveProgress();
+    }
+
+    function toggleSidebar() {
+      applySidebarState(!savedState.sidebarCollapsed);
+    }
+
+    function toggleFullscreen() {
+      if (!document.fullscreenElement) {
+        document.documentElement.requestFullscreen().catch(() => {});
+      } else {
+        document.exitFullscreen().catch(() => {});
+      }
+    }
+
+    document.addEventListener("fullscreenchange", () => {
+      const btn = document.getElementById("fullscreenBtn");
+      if (btn) {
+        const isFs = !!document.fullscreenElement;
+        btn.textContent = isFs ? "✕" : "⛶";
+        btn.title = isFs ? "Thoát chế độ Toàn màn hình (Esc)" : "Chế độ Toàn màn hình (Fullscreen)";
+      }
+    });
+
+    // =========================================================================
     // THEME & INITIALIZATION
     // =========================================================================
     function applyTheme(theme) {
@@ -2753,6 +2800,7 @@ function createISTQBQuizForm() {
 
     // Boot
     applyTheme(savedState.theme || "light");
+    applySidebarState(!!savedState.sidebarCollapsed);
     renderSidebar();
     renderWorkspace();
   </script>
