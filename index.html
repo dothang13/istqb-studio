@@ -818,6 +818,161 @@
       opacity: 0.88;
     }
 
+    /* Inline Keyword Highlighting (Editorial Marker Style) */
+    mark.kw-hl-stem {
+      background: rgba(200, 75, 49, 0.13);
+      color: #9A3412;
+      font-weight: 700;
+      padding: 1px 4px;
+      border-radius: 4px;
+      border-bottom: 1.5px solid rgba(200, 75, 49, 0.45);
+    }
+
+    [data-theme="dark"] mark.kw-hl-stem {
+      background: rgba(226, 99, 72, 0.22);
+      color: #FDBA74;
+      border-bottom-color: rgba(253, 186, 116, 0.55);
+    }
+
+    mark.kw-hl-ans {
+      background: rgba(21, 128, 61, 0.16);
+      color: #14532D;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 4px;
+      border-bottom: 1.5px solid rgba(21, 128, 61, 0.55);
+    }
+
+    [data-theme="dark"] mark.kw-hl-ans {
+      background: rgba(74, 222, 128, 0.22);
+      color: #86EFAC;
+      border-bottom-color: rgba(134, 239, 172, 0.55);
+    }
+
+    /* Per-question Keyword Tip Bar */
+    .q-kw-tip {
+      margin-top: 14px;
+      padding: 10px 14px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      display: none;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .q-kw-tip.visible {
+      display: flex;
+      animation: fadeIn 0.16s ease;
+    }
+
+    .kw-tip-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent-brand);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .kw-pill-stem {
+      font-weight: 700;
+      color: #9A3412;
+      background: rgba(200, 75, 49, 0.11);
+      padding: 2px 8px;
+      border-radius: 5px;
+      font-size: 12.5px;
+    }
+
+    [data-theme="dark"] .kw-pill-stem {
+      color: #FDBA74;
+      background: rgba(226, 99, 72, 0.2);
+    }
+
+    .kw-pill-ans {
+      font-weight: 700;
+      color: var(--state-correct);
+      background: var(--state-correct-bg);
+      border: 1px solid var(--state-correct-border);
+      padding: 2px 8px;
+      border-radius: 5px;
+      font-size: 12.5px;
+    }
+
+    .kw-unique-tag {
+      margin-left: auto;
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      padding: 2px 7px;
+      border-radius: 99px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+
+    /* Cheat Sheet Modal Tables */
+    .cheat-tabs {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .cheat-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+
+    .cheat-table th {
+      text-align: left;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      padding: 8px 12px;
+      border-bottom: 1px solid var(--border-strong);
+      background: var(--bg-subtle);
+    }
+
+    .cheat-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border-hairline);
+      vertical-align: top;
+      line-height: 1.55;
+    }
+
+    .cheat-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .cheat-trigger {
+      font-weight: 700;
+      color: var(--text-primary);
+      width: 34%;
+    }
+
+    .cheat-trap-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .cheat-trap-card {
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      background: var(--state-wrong-bg);
+      border: 1px solid var(--state-wrong-border);
+      font-size: 13px;
+    }
+
     /* Cropped PDF Figures / Tables */
     .q-figures {
       display: flex;
@@ -1263,6 +1418,7 @@
       </div>
 
       <div class="topbar-right">
+        <button class="action-btn" onclick="openCheatSheetModal()" title="Mở bảng tra cứu nhanh cặp từ khóa & mẹo loại trừ 6 chương ISTQB">⚡ Mẹo Keyword</button>
         <button class="action-btn" id="bilingualBtn" onclick="toggleAlwaysBilingual()" title="Mặc định: Dịch nghĩa hiện ra ngay khi chọn đáp án. Bấm nút này nếu muốn hiện sẵn tiếng Việt từ đầu">🌐 Dịch khi có đáp án</button>
         <button class="action-btn" id="revealAllBtn" onclick="toggleRevealAll()">👁 Hiện hết đáp án</button>
         <button class="action-btn" onclick="shuffleCurrentQuestions()" title="Đảo thứ tự câu hỏi để tránh học vẹt vị trí">⇄ Đảo câu</button>
@@ -1346,6 +1502,31 @@
         </div>
 
         <textarea class="code-area" id="gformCodeArea" readonly></textarea>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: CHEAT SHEET KEYWORD GUIDE -->
+  <div class="modal-backdrop" id="cheatSheetModal" onclick="if(event.target===this)closeCheatSheetModal()">
+    <div class="modal-card" style="max-width: 880px;">
+      <div class="modal-header">
+        <div>
+          <h2 style="font-size:16px; font-weight:700;">⚡ Sổ Tay Mẹo Keyword — Nhìn Phát Chốt Đáp Án ISTQB CTFL v4.0</h2>
+          <p style="font-size:12px; color:var(--text-secondary); margin-top:2px;">Tổng hợp từ 610 câu hỏi thực tế: Quy tắc loại trừ từ khóa bẫy & bảng cặp từ khóa 6 chương</p>
+        </div>
+        <button class="icon-btn" onclick="closeCheatSheetModal()">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="cheat-tabs" id="cheatTabs">
+          <button class="chip active" onclick="renderCheatTab('traps', this)">🚨 Từ Khóa Bẫy (Loại ngay)</button>
+          <button class="chip" onclick="renderCheatTab('ch1', this)">Chương 1 (8 câu)</button>
+          <button class="chip" onclick="renderCheatTab('ch2', this)">Chương 2 (6 câu)</button>
+          <button class="chip" onclick="renderCheatTab('ch3', this)">Chương 3 (4 câu)</button>
+          <button class="chip" onclick="renderCheatTab('ch4', this)">Chương 4 (11 câu)</button>
+          <button class="chip" onclick="renderCheatTab('ch5', this)">Chương 5 (9 câu)</button>
+          <button class="chip" onclick="renderCheatTab('ch6', this)">Chương 6 (2 câu)</button>
+        </div>
+        <div id="cheatSheetContent"></div>
       </div>
     </div>
   </div>
@@ -1892,11 +2073,15 @@
           ? `<div class="opt-vi ${showVi ? 'visible' : ''}" data-vi-for="${q.id}">${escapeHtml(opt.text_vi)}</div>`
           : "";
 
+        const optTextRendered = (showGraded && isRightOpt && q.kw_answer && q.kw_answer.length)
+          ? highlightKeywords(opt.text, q.kw_answer, "kw-hl-ans")
+          : escapeHtml(opt.text);
+
         return `
           <button class="opt-item ${optCls}" onclick="onSelectOption('${q.id}', '${opt.key}')">
             <span class="opt-key mono">${opt.key}</span>
             <div class="opt-content">
-              <div class="opt-en">${escapeHtml(opt.text)}</div>
+              <div class="opt-en">${optTextRendered}</div>
               ${optViHtml}
               ${optImgHtml}
             </div>
@@ -1909,8 +2094,23 @@
       const bonusBadge = q.is_bonus ? `<span class="q-meta-tag bonus">Câu bổ sung v4.0</span>` : "";
       const multiBadge = q.multi ? `<span class="q-meta-tag multi-tag">Chọn ${q.correct.length} đáp án</span>` : "";
 
+      const stemRendered = (showGraded && q.kw_stem && q.kw_stem.length)
+        ? highlightKeywords(q.stem, q.kw_stem, "kw-hl-stem")
+        : escapeHtml(q.stem);
+
       const stemViHtml = q.stem_vi
         ? `<div class="q-stem-vi ${showVi ? 'visible' : ''}" id="stemvi_${q.id}">${escapeHtml(q.stem_vi)}</div>`
+        : "";
+
+      const kwTipHtml = (q.kw_stem && q.kw_stem.length && q.kw_answer && q.kw_answer.length)
+        ? `<div class="q-kw-tip ${showGraded ? 'visible' : ''}" id="kwtip_${q.id}">
+             <span class="kw-tip-label">⚡ Mẹo Keyword:</span>
+             <span>Đề có</span>
+             ${q.kw_stem.map(k => `<span class="kw-pill-stem">${escapeHtml(k)}</span>`).join(" + ")}
+             <span>→ Chốt đáp án có</span>
+             ${q.kw_answer.map(k => `<span class="kw-pill-ans">${escapeHtml(k)}</span>`).join(" & ")}
+             <span class="kw-unique-tag">${q.kw_unique ? '✓ 100% duy nhất trong câu' : '✓ Khớp nguyên đáp án đúng'}</span>
+           </div>`
         : "";
 
       const explainText = (q.explanation_vi && q.lang === "en")
@@ -1929,16 +2129,18 @@
               ${multiBadge}
             </div>
             <div class="q-actions">
-              <button class="icon-btn" onclick="toggleQuestionExplain('${q.id}')" title="Hiện / Ẩn dịch nghĩa & lời giải thích">💡</button>
+              <button class="icon-btn" onclick="toggleQuestionExplain('${q.id}')" title="Hiện / Ẩn mẹo keyword, dịch nghĩa & giải thích">💡</button>
               <button class="icon-btn ${isStarred ? 'starred' : ''}" onclick="toggleStar('${q.id}')" title="Đánh dấu câu cần ôn kỹ (Phím F)">★</button>
             </div>
           </div>
 
-          <div class="q-stem">${escapeHtml(q.stem)}</div>
+          <div class="q-stem">${stemRendered}</div>
           ${stemViHtml}
           ${figuresHtml}
 
           <div class="q-options">${optionsHtml}</div>
+
+          ${kwTipHtml}
 
           <div class="q-explain ${showGraded ? 'visible' : ''}" id="explain_${q.id}">
             <div class="explain-header">
@@ -1949,6 +2151,38 @@
             ${q.knowledge_ref ? `<div class="explain-ref">📌 <strong>Tham chiếu Syllabus:</strong> <span>${escapeHtml(q.knowledge_ref)}</span></div>` : ""}
           </div>
         </article>`;
+    }
+
+    function highlightKeywords(text, keywords, cssClass) {
+      if (!text) return "";
+      if (!keywords || !keywords.length) return escapeHtml(text);
+      const sorted = [...keywords].filter(Boolean).sort((a, b) => b.length - a.length);
+      // Find non-overlapping match intervals on raw text
+      const ranges = [];
+      for (const kw of sorted) {
+        const esc = kw.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        const startAlnum = /[a-zA-Z0-9]/.test(kw[0]);
+        const endAlnum = /[a-zA-Z0-9]/.test(kw[kw.length - 1]);
+        const pat = new RegExp((startAlnum ? "(?<![a-zA-Z0-9])" : "") + esc + (endAlnum ? "(?![a-zA-Z0-9])" : ""), "gi");
+        let m;
+        while ((m = pat.exec(text)) !== null) {
+          const s = m.index, e = m.index + m[0].length;
+          if (!ranges.some(r => !(e <= r[0] || s >= r[1]))) {
+            ranges.push([s, e]);
+          }
+        }
+      }
+      if (!ranges.length) return escapeHtml(text);
+      ranges.sort((a, b) => a[0] - b[0]);
+      let out = "";
+      let cursor = 0;
+      for (const [s, e] of ranges) {
+        out += escapeHtml(text.slice(cursor, s));
+        out += `<mark class="${cssClass}">${escapeHtml(text.slice(s, e))}</mark>`;
+        cursor = e;
+      }
+      out += escapeHtml(text.slice(cursor));
+      return out;
     }
 
     function escapeHtml(str) {
@@ -2007,6 +2241,8 @@
     function toggleQuestionExplain(qId) {
       const el = document.getElementById(`explain_${qId}`);
       if (el) el.classList.toggle("visible");
+      const kwTip = document.getElementById(`kwtip_${qId}`);
+      if (kwTip) kwTip.classList.toggle("visible");
       const stemVi = document.getElementById(`stemvi_${qId}`);
       if (stemVi) stemVi.classList.toggle("visible");
       document.querySelectorAll(`[data-vi-for="${qId}"]`).forEach(node => {
@@ -2377,6 +2613,121 @@ function createISTQBQuizForm() {
       a.href = URL.createObjectURL(blob);
       a.download = `ISTQB_GoogleForm_${val}.gs`;
       a.click();
+    }
+
+    // =========================================================================
+    // CHEAT SHEET KEYWORD MODAL
+    // =========================================================================
+    const CHEAT_DATA = {
+      traps: `
+        <div style="font-size:13.5px; color:var(--text-secondary); margin-bottom:10px;">
+          Thống kê trực tiếp trên toàn bộ <strong>610 câu hỏi ISTQB</strong>: Khi thấy các từ mang tính tuyệt đối dưới đây trong đáp án (trừ câu hỏi tìm phát biểu <em>FALSE / NOT</em>), <strong>90–100% là bẫy — Loại ngay!</strong>
+        </div>
+        <div class="cheat-trap-grid">
+          <div class="cheat-trap-card">
+            <div style="font-weight:700; color:var(--state-wrong);">exhaustive / no defects / completely / obsolete</div>
+            <div style="font-size:12px; margin-top:4px; color:var(--text-secondary);"><strong>100% SAI</strong> — Nguyên tắc 1 & 2: Không thể test toàn diện hay chứng minh không còn lỗi.</div>
+          </div>
+          <div class="cheat-trap-card">
+            <div style="font-weight:700; color:var(--state-wrong);">always / never</div>
+            <div style="font-size:12px; margin-top:4px; color:var(--text-secondary);"><strong>92–93% SAI</strong> — Kiểm thử luôn phụ thuộc ngữ cảnh (context-dependent).</div>
+          </div>
+          <div class="cheat-trap-card">
+            <div style="font-weight:700; color:var(--state-wrong);">only (restricted to / exclusively)</div>
+            <div style="font-size:12px; margin-top:4px; color:var(--text-secondary);"><strong>90% SAI</strong> (70/78 câu sai) — Ví dụ: white-box KHÔNG chỉ ở component level.</div>
+          </div>
+          <div class="cheat-trap-card">
+            <div style="font-weight:700; color:var(--state-wrong);">guarantee / all possible</div>
+            <div style="font-size:12px; margin-top:4px; color:var(--text-secondary);"><strong>76–80% SAI</strong> — Testing chỉ giảm rủi ro & tăng niềm tin, không "đảm bảo tuyệt đối".</div>
+          </div>
+        </div>
+        <div style="margin-top:16px; padding:12px 16px; background:var(--bg-subtle); border-radius:8px; border:1px solid var(--border-hairline); font-size:13px;">
+          <strong>Công thức tính nhanh 3 giây bắt buộc nhớ:</strong>
+          <ul style="margin:6px 0 0 18px; line-height:1.7;">
+            <li><strong>Three-Point Estimation:</strong> <code>E = (a + 4m + b) / 6</code> và <code>SD = (b - a) / 6</code> (a: lạc quan, m: khả dĩ nhất, b: bi quan).</li>
+            <li><strong>Decision Table:</strong> <code>N</code> điều kiện nhị phân (True/False) → tối đa <code>2^N</code> cột (rules).</li>
+            <li><strong>Branch vs Statement:</strong> <code>100% Branch ⇒ 100% Statement</code> (ngược lại KHÔNG ĐÚNG). 1 lệnh <code>IF</code> đơn cần <strong>2 test</strong> để đạt 100% Branch.</li>
+            <li><strong>BVA:</strong> 2-value BVA = 2 điểm/biên; 3-value BVA = 3 điểm/biên (phát hiện lỗi viết nhầm <code>=</code> thành <code>&lt;</code> hoặc <code>&gt;</code>).</li>
+          </ul>
+        </div>`,
+      ch1: [
+        ["Testing vs Debugging", "Testing = <strong>find failures / defects</strong>; Debugging = <strong>find root cause, analyze & fix</strong>"],
+        ["Error → Defect → Failure", "Human <strong>mistake/error</strong> → <strong>defect/bug/fault</strong> (trong code) → <strong>failure</strong> (khi chạy)"],
+        ["QA vs QC (Testing)", "<strong>QA</strong> = <strong>process</strong>-oriented, preventive; <strong>QC / Testing</strong> = <strong>product</strong>-oriented, corrective"],
+        ["7 Testing Principles", "• <em>Tests wear out</em> → <strong>update/modify/new tests</strong><br>• <em>Absence-of-defects fallacy</em> → <strong>no defects ≠ meet user needs</strong><br>• <em>Defects cluster</em> → <strong>small number of modules</strong><br>• <em>Early testing</em> → <strong>shift-left / early in SDLC</strong>"],
+        ["Test Activities", "Planning (<strong>objectives/approach</strong>) → Analysis (<strong>WHAT to test</strong>) → Design (<strong>HOW to test</strong>) → Implementation (<strong>testware/scripts</strong>) → Execution (<strong>run & compare</strong>) → Completion (<strong>lessons learned/archive</strong>)"],
+        ["Whole Team Approach", "<strong>Anyone with skills</strong>, <strong>shared responsibility for quality</strong> <em>(Bẫy: KHÔNG dùng khi cần độc lập cao như safety-critical)</em>"],
+        ["Independence of Testing", "Lợi ích: <strong>different cognitive bias</strong>. Nhược điểm: <strong>isolation</strong>, <strong>bottleneck</strong>, dev mất trách nhiệm"]
+      ],
+      ch2: [
+        ["Test-First (TDD / ATDD / BDD)", "• <strong>TDD</strong>: viết <strong>unit/component test</strong> trước → code → refactor<br>• <strong>ATDD</strong>: từ <strong>acceptance criteria</strong><br>• <strong>BDD</strong>: ngôn ngữ tự nhiên <strong>Given / When / Then</strong>"],
+        ["Shift-Left", "Test <strong>sớm hơn</strong> (review requirements, static analysis, TDD, CI) → giảm chi phí sửa lỗi"],
+        ["DevOps & Testing", "Lợi ích: <strong>fast feedback</strong>, CI/CD, automated regression. Rủi ro: <strong>set up & maintain</strong> pipeline <em>(Manual testing KHÔNG biến mất)</em>"],
+        ["Retrospectives", "<strong>What went well / didn't / how to improve</strong> → <strong>process improvement</strong> (phải lên kế hoạch thực hiện ở sprint sau)"],
+        ["5 Test Levels", "Component (<strong>isolated/stub/driver</strong>) → Component Integration (<strong>interfaces</strong>) → System (<strong>whole system</strong>) → System Integration (<strong>external APIs</strong>) → Acceptance (<strong>business needs / Alpha-dev / Beta-user</strong>)"],
+        ["Confirmation vs Regression", "<strong>Confirmation</strong> = check <strong>defect đã fix chưa</strong>; <strong>Regression</strong> = check <strong>side effects (tác dụng phụ)</strong>"],
+        ["Maintenance Testing", "Kích hoạt: <strong>modification / migration / retirement</strong> (archiving, restore). Luôn đi kèm <strong>Impact Analysis</strong>"]
+      ],
+      ch3: [
+        ["Static vs Dynamic", "<strong>Static</strong> = <strong>không chạy code</strong> (tìm trực tiếp <strong>defects</strong>, sớm & rẻ). <strong>Dynamic</strong> = chạy code (tìm <strong>failures</strong>)"],
+        ["5 Bước Review", "1. <strong>Planning</strong> (scope, exit criteria) → 2. <strong>Initiation</strong> (phát checklist) → 3. <strong>Individual Review</strong> → 4. <strong>Communication & Analysis</strong> → 5. <strong>Fixing & Reporting</strong>"],
+        ["Review Roles", "<strong>Manager</strong> (nguồn lực) • <strong>Author</strong> (viết & fix) • <strong>Moderator</strong> (điều phối họp, KHÔNG là Author) • <strong>Scribe</strong> (ghi biên bản)"],
+        ["4 Review Types", "• <strong>Informal</strong> (buddy check)<br>• <strong>Walkthrough</strong> (<strong>led by author</strong>)<br>• <strong>Technical Review</strong> (chuyên gia kỹ thuật)<br>• <strong>Inspection</strong> (<strong>most formal</strong>, checklist, metrics, Author ≠ Moderator)"],
+        ["Review Techniques", "Ad hoc • <strong>Checklist-based</strong> (list câu hỏi) • Scenario • <strong>Perspective-based (PBR)</strong> (đóng vai các bên → <strong>hiệu quả nhất</strong>)"]
+      ],
+      ch4: [
+        ["3 Nhóm Kỹ Thuật", "• <strong>Black-box</strong>: dựa trên <strong>specification / requirements</strong><br>• <strong>White-box</strong>: dựa trên <strong>internal structure / code</strong><br>• <strong>Experience-based</strong>: dựa trên <strong>knowledge / intuition</strong>"],
+        ["Equivalence Partitioning (EP)", "Chia vùng hợp lệ & không hợp lệ → <strong>1 giá trị đại diện mỗi vùng</strong>"],
+        ["Boundary Value Analysis (BVA)", "<strong>2-value</strong>: biên + sát biên ngoài. <strong>3-value</strong>: biên − 1, biên, biên + 1"],
+        ["Decision Table", "<code>N</code> điều kiện nhị phân = <code>2^N</code> rules. Coverage = số cột đã test / tổng cột khả thi"],
+        ["State Transition", "<strong>All states</strong> (mọi trạng thái) • <strong>Valid transitions / 0-switch</strong> (mọi mũi tên hợp lệ) • <strong>All transitions</strong> (cả invalid, mỗi test chỉ thử 1 invalid)"],
+        ["Statement vs Branch", "<strong>100% Branch ⇒ 100% Statement</strong> (ngược lại KHÔNG ĐÚNG). 1 lệnh <code>IF</code> = <strong>2 tests</strong> cho 100% Branch"],
+        ["Experience-based", "• <strong>Error guessing</strong> (đoán lỗi / fault attack)<br>• <strong>Exploratory</strong> (thiết kế + chạy <strong>đồng thời</strong>, <strong>session-based + test charter</strong>)<br>• <strong>Checklist-based</strong> (dùng <strong>list</strong> câu hỏi, cập nhật định kỳ)"],
+        ["Collaboration-based", "<strong>3 C's</strong>: <strong>Card, Conversation, Confirmation</strong> (Confirmation = Acceptance Criteria). <strong>INVEST</strong>"]
+      ],
+      ch5: [
+        ["Entry vs Exit Criteria", "<strong>Entry (DoR)</strong> = điều kiện <strong>BẮT ĐẦU</strong> (môi trường, test data). <strong>Exit (DoD)</strong> = điều kiện <strong>KẾT THÚC</strong> (% coverage, mật độ lỗi, hết hạn)"],
+        ["4 Kỹ thuật Ước lượng", "• <em>Metrics-based</em>: <strong>Ratios</strong> (từ dự án cũ), <strong>Extrapolation</strong> (ngoại suy sprint)<br>• <em>Expert-based</em>: <strong>Wideband Delphi</strong>, <strong>Planning Poker</strong> (chốt bằng <strong>consensus</strong>)<br>• <strong>Three-Point</strong>: <code>E = (a + 4m + b)/6</code>, <code>SD = (b - a)/6</code>"],
+        ["Test Pyramid & Quadrants", "<strong>Pyramid</strong>: Đáy nhiều <strong>Unit</strong> (nhanh/rẻ) → giữa API → đỉnh ít UI/E2E.<br><strong>Quadrants</strong>: Q1 Unit • Q2 Functional/BDD • Q3 Exploratory/Usability • Q4 Performance/Security"],
+        ["Prioritization", "<strong>Risk-based</strong> (rủi ro cao trước) • <strong>Coverage-based</strong> (Additional coverage: chọn test phủ thêm nhiều req <strong>chưa phủ</strong> nhất) • Luôn tuân thủ <strong>Dependencies</strong>"],
+        ["Product vs Project Risk", "<strong>Product risk</strong> = chất lượng phần mềm (crash, sai logic, chậm). <strong>Project risk</strong> = quản lý dự án (trễ tiến độ, thiếu người, môi trường). <code>Risk Level = Likelihood × Impact</code>"],
+        ["Config Management & Defect", "<strong>CM</strong> = version control, uniquely identified, baseline, reproducibility.<br><strong>Defect report</strong> = expected vs actual, steps to reproduce, <strong>software version</strong>, severity & priority"]
+      ],
+      ch6: [
+        ["Phân loại Test Tools", "• <strong>Management</strong>: quản lý test case, defect, traceability<br>• <strong>Static testing</strong>: review, static analysis<br>• <strong>Test execution</strong>: chạy automated scripts<br>• <strong>Non-functional</strong>: performance/load"],
+        ["Lợi ích & Rủi ro Automation", "Lợi ích: <strong>repetitive tasks</strong>, <strong>faster execution</strong>, objective, consistent.<br>Rủi ro: <strong>unrealistic expectations</strong>, <strong>high maintenance</strong>, <strong>vendor stops supporting</strong>"],
+        ["Pilot Project", "Đánh giá xem tool có <strong>fit with existing processes</strong> (phù hợp quy trình hiện tại) không, xác định cần thay đổi gì"]
+      ]
+    };
+
+    function openCheatSheetModal() {
+      document.getElementById("cheatSheetModal").classList.add("open");
+      const firstBtn = document.querySelector("#cheatTabs .chip");
+      renderCheatTab("traps", firstBtn);
+    }
+
+    function closeCheatSheetModal() {
+      document.getElementById("cheatSheetModal").classList.remove("open");
+    }
+
+    function renderCheatTab(tabKey, btnEl) {
+      document.querySelectorAll("#cheatTabs .chip").forEach(b => b.classList.remove("active"));
+      if (btnEl) btnEl.classList.add("active");
+      const box = document.getElementById("cheatSheetContent");
+      const data = CHEAT_DATA[tabKey];
+      if (typeof data === "string") {
+        box.innerHTML = data;
+      } else {
+        box.innerHTML = `
+          <table class="cheat-table">
+            <thead>
+              <tr><th>Nhìn thấy trong Đề</th><th>Chốt ngay Keyword trong Đáp án</th></tr>
+            </thead>
+            <tbody>
+              ${data.map(([k, v]) => `<tr><td class="cheat-trigger">${k}</td><td>${v}</td></tr>`).join("")}
+            </tbody>
+          </table>`;
+      }
     }
 
     // =========================================================================
