@@ -2206,7 +2206,11 @@
       const reqCount = q.correct.length;
 
       if (reqCount === 1) {
-        curr = [optKey];
+        if (curr.includes(optKey)) {
+          curr = [];
+        } else {
+          curr = [optKey];
+        }
       } else {
         if (curr.includes(optKey)) {
           curr = curr.filter(k => k !== optKey);
@@ -2216,11 +2220,15 @@
         }
       }
 
-      targetStore[qId] = curr;
+      if (curr.length === 0) {
+        delete targetStore[qId];
+      } else {
+        targetStore[qId] = curr;
+      }
 
       // Track wrong history for spaced repetition
-      if (uiState.studyMode !== "exam" && curr.length === reqCount) {
-        if (!isAnswerMatch(curr, q.correct)) {
+      if (uiState.studyMode !== "exam") {
+        if (curr.length === reqCount && !isAnswerMatch(curr, q.correct)) {
           savedState.wrongHistory[qId] = (savedState.wrongHistory[qId] || 0) + 1;
         }
         saveProgress();
