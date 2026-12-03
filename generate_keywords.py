@@ -72,6 +72,8 @@ DOMAIN_PHRASES = sorted(set([
     "test suite", "test case", "test script", "test condition", "test data",
     "test environment", "defect report", "anomaly report", "configuration management",
     "version control", "traceability", "pilot project", "test automation",
+    "test execution tools", "test execution tool", "test management tool",
+    "static analysis tool", "test design tool",
     "retrospective", "devops", "continuous integration", "quality assurance",
     "quality control", "debugging", "root cause", "failure", "defect", "error",
     "mistake", "pesticide paradox", "tests wear out", "absence-of-defects",
@@ -85,21 +87,35 @@ DOMAIN_PHRASES = sorted(set([
 ]), key=lambda x: -len(x))
 
 
+_PAT_CACHE = {}
+
 def has_kw(text, kw):
     if not kw or not kw.strip():
         return False
-    s_al = kw[0].isalnum()
-    e_al = kw[-1].isalnum()
-    pat = r"(?i)" + (r"(?<![a-zA-Z0-9])" if s_al else "") + re.escape(kw) + (r"(?![a-zA-Z0-9])" if e_al else "")
-    return bool(re.search(pat, text))
+    kl = kw.lower()
+    if kl not in text.lower():
+        return False
+    pat = _PAT_CACHE.get(kl)
+    if pat is None:
+        s_al = kw[0].isalnum()
+        e_al = kw[-1].isalnum()
+        pat = re.compile(r"(?i)" + (r"(?<![a-zA-Z0-9])" if s_al else "") + re.escape(kw) + (r"(?![a-zA-Z0-9])" if e_al else ""))
+        _PAT_CACHE[kl] = pat
+    return bool(pat.search(text))
 
 
 def find_exact_substring(text, phrase):
     if not phrase or not phrase.strip():
         return None
-    s_al = phrase[0].isalnum()
-    e_al = phrase[-1].isalnum()
-    pat = re.compile(r"(?i)" + (r"(?<![a-zA-Z0-9])" if s_al else "") + re.escape(phrase) + (r"(?![a-zA-Z0-9])" if e_al else ""))
+    kl = phrase.lower()
+    if kl not in text.lower():
+        return None
+    pat = _PAT_CACHE.get(kl)
+    if pat is None:
+        s_al = phrase[0].isalnum()
+        e_al = phrase[-1].isalnum()
+        pat = re.compile(r"(?i)" + (r"(?<![a-zA-Z0-9])" if s_al else "") + re.escape(phrase) + (r"(?![a-zA-Z0-9])" if e_al else ""))
+        _PAT_CACHE[kl] = pat
     m = pat.search(text)
     return m.group(0) if m else None
 
@@ -159,26 +175,60 @@ def get_base_stem_keywords(stem):
 
 
 def refine_stem_keywords(q, base_skws, all_q):
-    """If too many other questions share base_skws, add 1 distinctive content word from stem."""
-    peers = [o for o in all_q if o["id"] != q["id"] and all(has_kw(o["stem"], sk) for sk in base_skws)]
-    if not peers:
-        return base_skws
+    """Ensure stem keywords uniquely identify THIS question (modulo exact duplicates)
+    so no two different questions ever share the exact same kw_stem trigger."""
+    skws = list(base_skws)
 
-    words = [
-        w for w in extract_words(q["stem"])
-        if w.lower() not in STOP_WORDS
-        and w.lower() not in GENERIC_SINGLE_WORDS
-        and len(w) >= 4
-        and not any(w.lower() in sk.lower() for sk in base_skws)
-    ]
-    if not words:
-        return base_skws
+    def get_non_dup_peers(curr_skws):
+        q_norm = re.sub(r"[^a-z0-9]+", " ", q["stem"].lower()).strip()[:90]
+        peers = []
+        for o in all_q:
+            if o["id"] == q["id"]:
+                continue
+            o_norm = re.sub(r"[^a-z0-9]+", " ", o["stem"].lower()).strip()[:90]
+            if o_norm == q_norm:
+                continue  # exact duplicate question across exam sets
+            if all(has_kw(o["stem"], sk) for sk in curr_skws):
+                peers.append(o)
+        return peers
 
-    # Pick word that eliminates the most peer questions
-    best_w = min(words, key=lambda w: sum(1 for p in peers if has_kw(p["stem"], w)))
-    if sum(1 for p in peers if has_kw(p["stem"], best_w)) < len(peers):
-        return (base_skws + [best_w])[:3]
-    return base_skws
+    # Candidate distinctive words/phrases from this question's stem
+    raw_words = extract_words(q["stem"])
+    cand_words = []
+    seen_w = set()
+    for w in raw_words:
+        wl = w.lower()
+        if wl in STOP_WORDS or len(wl) < 3 or wl in seen_w:
+            continue
+        if any(wl in sk.lower() or sk.lower() in wl for sk in skws):
+            continue
+        seen_w.add(wl)
+        cand_words.append(w)
+
+    # Greedily add the most discriminative stem word (max 3 stem keywords total) until 0 peers remain
+    while len(skws) < 3:
+        peers = get_non_dup_peers(skws)
+        if not peers:
+            break
+        if not cand_words:
+            break
+        # Prefer non-generic words that eliminate the maximum number of peer questions
+        best_w = min(
+            cand_words,
+            key=lambda w: (
+                sum(1 for p in peers if has_kw(p["stem"], w)),
+                1 if w.lower() in GENERIC_SINGLE_WORDS else 0,
+                -min(len(w), 12),
+            ),
+        )
+        rem = sum(1 for p in peers if has_kw(p["stem"], best_w))
+        if rem < len(peers):
+            skws.append(best_w)
+            cand_words = [w for w in cand_words if w.lower() != best_w.lower()]
+        else:
+            break
+
+    return skws
 
 
 def get_ranked_answer_candidates(q, ctext, wrong_texts, stem_kws):
@@ -243,16 +293,19 @@ def get_ranked_answer_candidates(q, ctext, wrong_texts, stem_kws):
                 if bg and is_unique_local(bg, [ctext], wrong_texts):
                     add_cand(bg, base_sc + 35)
 
-    # 3. Clean 2-to-5 word spans from raw tokens (covers swapped word order & guarantees global safety)
-    tokens = re.findall(r"\S+", ctext)
-    for n in (2, 3, 4, 5):
-        for i in range(len(tokens) - n + 1):
-            span = " ".join(tokens[i : i + n]).strip(".,;:()")
-            if len(span) < 5:
-                continue
-            if is_unique_local(span, [ctext], wrong_texts):
-                sc = 45 - n * 4 + (20 if span.lower() in expl_low else 0)
-                add_cand(span, sc)
+    # 3. Clean 2-to-4 word spans only if < 5 candidates so far
+    if len(candidates) < 5:
+        tokens = re.findall(r"\S+", ctext)
+        for n in (2, 3, 4):
+            for i in range(len(tokens) - n + 1):
+                span = " ".join(tokens[i : i + n]).strip(".,;:()")
+                if len(span) < 5:
+                    continue
+                if is_unique_local(span, [ctext], wrong_texts):
+                    sc = 45 - n * 4 + (20 if span.lower() in expl_low else 0)
+                    add_cand(span, sc)
+            if len(candidates) >= 8:
+                break
 
     ranked = [p for _, p in sorted(candidates.values(), key=lambda x: -x[0])]
     if ctext not in ranked:
@@ -268,7 +321,7 @@ def main():
     local_unique_count = 0
 
     for q in all_q:
-        skws = get_base_stem_keywords(q["stem"])
+        skws = refine_stem_keywords(q, get_base_stem_keywords(q["stem"]), all_q)
         correct_opts = [o for o in q["options"] if o["key"] in q["correct"]]
         wrong_texts = [o["text"] for o in q["options"] if o["key"] not in q["correct"]]
 
@@ -327,8 +380,13 @@ def main():
     print(f"Total: {len(all_q)}")
     print(f"Local unique: {local_unique_count}/{len(all_q)}")
     print(f"GLOBAL CONFLICT-FREE across ALL 610 questions: {global_safe_count}/{len(all_q)} ({global_safe_count/len(all_q)*100:.1f}%)")
-    print("\nSample previously-conflicting questions (now fixed):")
-    for qid in ["de_01_06", "de_01_23", "de_01_25", "de_01_28", "de_01_29", "de_01_33"]:
+    # Count how many distinct questions share exact same kw_stem tuple
+    from collections import Counter
+    stem_tuples = Counter(tuple(sorted(k.lower() for k in q["kw_stem"])) for q in all_q if not q.get("is_duplicate"))
+    shared_stems = {k: v for k, v in stem_tuples.items() if v > 1}
+    print(f"Non-duplicate questions sharing exact same kw_stem: {sum(shared_stems.values())} across {len(shared_stems)} groups")
+    print("\nCheck de_01_01 vs de_01_18:")
+    for qid in ["de_01_01", "de_01_18", "de_01_06", "de_01_23", "de_01_25", "de_01_28", "de_01_29"]:
         q = next(x for x in all_q if x["id"] == qid)
         print(f"  {qid}: STEM={q['kw_stem']} ==> ANS={q['kw_answer']} (global_safe={q['kw_global_safe']})")
 

@@ -45,7 +45,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Số liệu nào sau đây sẽ hữu ích NHẤT để theo dõi trong quá trình thực thi kiểm thử?",
     "explanation_vi": "Trong giai đoạn thực thi kiểm thử, mục tiêu của giám sát (test monitoring) là theo dõi tiến độ thực thi so với kế hoạch, và “tỷ lệ % test case đã được thực thi (kèm pass/fail/blocked)” là chỉ số tiến độ điển hình mà syllabus nêu. (b) số tester trung bình là chỉ số nguồn lực, không nói lên tiến độ hay chất lượng thực thi. (c) “độ phủ yêu cầu bởi mã nguồn” là khái niệm lệch — truy vết yêu cầu–mã nguồn thuộc về phát triển, không phải giám sát thực thi kiểm thử. (d) % test case đã tạo và đã review là chỉ số của giai đoạn phân tích/thiết kế/hiện thực kiểm thử, hữu ích TRƯỚC khi thực thi chứ không phải trong lúc thực thi.",
     "kw_stem": [
-      "test execution"
+      "test execution",
+      "metrics"
     ],
     "kw_answer": [
       "executed test"
@@ -101,7 +102,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Câu nào sau đây về sơ đồ chuyển trạng thái đã cho và bảng các trường hợp kiểm thử là ĐÚNG?",
     "explanation_vi": "Sơ đồ có đúng 5 chuyển trạng thái hợp lệ và bảng có đúng 5 test case, mỗi test đi qua một chuyển hợp lệ đúng một lần ⇒ bộ test đạt 100% độ phủ chuyển trạng thái hợp lệ (all valid transitions / 0-switch coverage). (a) sai vì không có test nào thử chuyển KHÔNG hợp lệ (ví dụ S1 + RC On). (c) tuy đúng theo nghĩa đen nhưng không phải phát biểu chính xác nhất, vì bộ test phủ TẤT CẢ chứ không chỉ “một số”. (d) sai: “pairs of transitions” (1-switch coverage) là chuỗi 2 chuyển liên tiếp trong một test, còn ở đây mỗi test chỉ có 1 chuyển.",
     "kw_stem": [
-      "state transition diagram"
+      "state transition diagram",
+      "table"
     ],
     "kw_answer": [
       "possible valid"
@@ -209,7 +211,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Câu nào dưới đây mô tả tình huống phổ biến nhất về lỗi được phát hiện trong quá trình kiểm thử hoặc trong sản xuất?",
     "explanation_vi": "Failure là biểu hiện sai lệch ra bên ngoài khi hệ thống vận hành — đúng như (a): sản phẩm crash khi người dùng thao tác. Theo chuỗi nhân quả error → defect → failure: (d) là error (sai sót của con người khi hiểu yêu cầu), (c) là defect trong mã nguồn, (b) là defect về cấu hình/quản lý phiên bản trong bản build. Những gì được “phát hiện khi kiểm thử hoặc khi vận hành” chính là failure, còn defect/error là nguyên nhân đứng sau và chỉ được tìm ra khi phân tích/debug.",
     "kw_stem": [
-      "failure"
+      "failure",
+      "discovered"
     ],
     "kw_answer": [
       "user selected"
@@ -263,7 +266,9 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Câu nào sau đây mô tả chính xác sự khác biệt giữa kiểm thử và gỡ lỗi?",
     "explanation_vi": "Theo syllabus: kiểm thử động làm lộ ra failure do defect gây ra; còn debugging là hoạt động của phát triển nhằm tìm, phân tích và loại bỏ defect — nguồn gốc của failure ⇒ (b) đúng. (a) sai: testing không xác định nguồn gốc defect (đó là debugging), và “đề xuất hoạt động phòng ngừa” cũng không phải debugging. (c) dùng thuật ngữ lộn xộn: fault đồng nghĩa với defect, nên “defect gây ra fault” là vô nghĩa. (d) sai cả hai vế: kiểm thử động không NGĂN được nguyên nhân failure, và debugging loại bỏ defect chứ không “loại bỏ failure”.",
     "kw_stem": [
-      "debugging"
+      "debugging",
+      "difference",
+      "correctly"
     ],
     "kw_answer": [
       "debugging eliminates"
@@ -428,7 +433,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Câu nào sau đây mô tả TỐT NHẤT cách phân chia nhiệm vụ giữa người quản lý kiểm tra và người kiểm tra?",
     "explanation_vi": "Nhiệm vụ của test manager: lập kế hoạch, điều phối, giám sát và kiểm soát hoạt động kiểm thử; nhiệm vụ của tester: phân tích, thiết kế, hiện thực, thực thi và TỰ ĐỘNG HÓA test khi cần. (b) là phương án duy nhất mà cả hai vế đều nằm đúng vai trò (dù chưa liệt kê hết việc của tester). (a) sai: lựa chọn công cụ và quy định cách dùng công cụ là nhiệm vụ của test manager. (c) sai: quyết định release không thuộc thẩm quyền tester (thuộc quản lý/stakeholder). (d) sai: đặc tả test case là việc của tester, không phải của test manager.",
     "kw_stem": [
-      "test manager"
+      "test manager",
+      "divided"
     ],
     "kw_answer": [
       "tester automates"
@@ -483,7 +489,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Đầu vào “thâm niên” được chia thành đúng 4 phân vùng tương đương hợp lệ: (1) ≤ 2 năm; (2) > 2 và < 5 năm; (3) 5–10 năm (kể cả 2 đầu); (4) > 10 năm. Nguyên tắc EP: mỗi phân vùng chỉ cần 1 giá trị đại diện ⇒ tối thiểu 4 test case. Chi tiết “bonus không âm, có thể bằng 0” chỉ mô tả miền ĐẦU RA, không tạo thêm phân vùng đầu vào hợp lệ nào, nên không làm tăng số test tối thiểu.",
     "kw_stem": [
       "employee's",
-      "bonus"
+      "bonus",
+      "calculating"
     ],
     "kw_answer": [
       "4"
@@ -594,7 +601,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Thông tin có giá trị nào đã bị bỏ sót trong báo cáo lỗi dưới đây?",
     "explanation_vi": "Một defect report cần định danh rõ mục kiểm thử và PHIÊN BẢN phần mềm/cấu hình môi trường đã test — thông tin bắt buộc để developer tái hiện và khoanh vùng lỗi (đề bài còn nhấn mạnh “phiên bản mới”, nên thiếu version là thiếu sót giá trị nhất). (a) sai: kết quả thực tế đã có trong summary (nhiệt độ < 40 °C, thời gian pha quá lâu). (b) status của defect do vòng đời defect trong công cụ quản lý cập nhật, khi mới ghi nhận thường mặc định là “new/open”. (d) “ý tưởng cải tiến test case” không phải nội dung chuẩn của một defect report.",
     "kw_stem": [
-      "defect report"
+      "defect report",
+      "valuable"
     ],
     "kw_answer": [
       "software version"
@@ -650,7 +658,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Một ứng dụng video có yêu cầu sau (xem hình). Danh sách các ca kiểm thử nào sau đây là kết quả của việc áp dụng kỹ thuật kiểm thử phân vùng tương đương cho yêu cầu này?",
     "explanation_vi": "Yêu cầu liệt kê 4 giá trị RỜI RẠC, không phải một dải liên tục, nên mỗi độ phân giải là một phân vùng tương đương hợp lệ riêng biệt (ứng xử của ứng dụng với mỗi resolution có thể khác nhau). EP yêu cầu mỗi phân vùng phải được test ít nhất 1 lần ⇒ cần 4 test case, mỗi test cho một resolution → (c). (a) và (d) chỉ phủ 1/4 phân vùng; (b) chỉ phủ 2/4 phân vùng. Ghi chú hiệu chỉnh: phương án (b) trong đề gốc in nhầm “60x480”, đúng phải là “640x480”.",
     "kw_stem": [
-      "equivalence partitioning"
+      "equivalence partitioning",
+      "technique"
     ],
     "kw_answer": [
       "4 test"
@@ -705,7 +714,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Công cụ phân tích tĩnh (static analysis) làm việc trực tiếp trên mã nguồn (kiểm tra chuẩn code, biến chưa khởi tạo, độ phức tạp…), thường tích hợp vào môi trường phát triển và hỗ trợ kiểm thử mức component/integration — syllabus xếp đây là nhóm công cụ chủ yếu dành cho developer. (a) phục vụ BA/quản lý yêu cầu; (b) phục vụ toàn dự án (quản lý phiên bản, baseline); (d) là công cụ điển hình của tester chuyên kiểm thử phi chức năng.",
     "kw_stem": [
       "test",
-      "testers"
+      "testers",
+      "suitable"
     ],
     "kw_answer": [
       "Static analysis tools"
@@ -760,7 +770,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Mỗi câu lệnh đều nằm trên một nhánh nào đó của luồng điều khiển; nếu đã đi qua CẢ HAI kết cục (true/false) của mọi decision thì mọi câu lệnh chắc chắn được thực thi ⇒ 100% decision coverage kéo theo 100% statement coverage — decision coverage “mạnh hơn” statement coverage. Chiều ngược lại (b) sai: ví dụ lệnh if không có else — 1 test làm điều kiện true đạt 100% statement nhưng chỉ 50% decision. (c) sai: quan hệ bao hàm chỉ đúng ở mức 100%, không suy ra được theo tỷ lệ. (d) sai hiển nhiên: hoàn toàn có thể đạt 100% decision coverage.",
     "kw_stem": [
       "statement coverage",
-      "decision coverage"
+      "decision coverage",
+      "relationship"
     ],
     "kw_answer": [
       "guarantees 100% statement"
@@ -814,7 +825,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Danh sách nào sau đây chỉ chứa các tiêu chí đầu ra (exit criteria) khỏi kiểm thử điển hình?",
     "explanation_vi": "Exit criteria (tiêu chí kết thúc/definition of done) điển hình gồm: các số đo về độ tin cậy (mật độ lỗi, tần suất failure), độ phủ kiểm thử, tình trạng sửa defect và rủi ro tồn đọng, chi phí, tiến độ — đúng như (a). Các phương án khác đều lẫn yếu tố KHÔNG phải exit criteria: (b) “mức độc lập của tester” là thuộc tính tổ chức; (c) “availability of test environment” là ENTRY criterion (điều kiện để bắt đầu test); (d) “tester qualification” và “availability of testable use cases” cũng là điều kiện đầu vào/tổ chức, không phải tiêu chí kết thúc.",
     "kw_stem": [
-      "exit criteria"
+      "exit criteria",
+      "contains"
     ],
     "kw_answer": [
       "defect fixing"
@@ -868,7 +880,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Câu trả lời nào sau đây mô tả một điều kiện kiểm tra?",
     "explanation_vi": "Theo glossary, test condition = một khía cạnh CÓ THỂ KIỂM THỬ ĐƯỢC của thành phần/hệ thống (chức năng, giao dịch, đặc tính chất lượng, phần tử cấu trúc…) được xác định làm cơ sở cho việc kiểm thử — test condition là sản phẩm của bước test analysis. (a) là định nghĩa của “feature/characteristic” nói chung. (c) là định nghĩa của functional suitability (đặc tính chất lượng theo ISO 25010). (d) mô tả test case sinh từ bảng quyết định, không phải test condition. (Đã sửa lỗi chính tả trong đề: “characterisitc” → “characteristic”, “whic” → “which”.)",
     "kw_stem": [
-      "test condition"
+      "test condition",
+      "answers"
     ],
     "kw_answer": [
       "testable aspect"
@@ -924,7 +937,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Nhân viên của công ty sẽ được trả tiền thưởng nếu họ làm việc trong công ty hơn một năm VÀ đạt được mục tiêu đã được thỏa thuận trước đó. Những sự thật này được thể hiện trong bảng quyết định dưới đây. Trường hợp kiểm thử nào sau đây đại diện cho một tình huống có thể xảy ra trong đời thực và bị thiếu trong bảng quyết định?",
     "explanation_vi": "Tổ hợp cần tìm phải thỏa 2 điều: (i) khả thi trong thực tế, và (ii) action đúng với quy tắc nghiệp vụ, đồng thời chưa xuất hiện trong bảng. (a) và (d) đều có Condition2 = NO nhưng Condition3 = YES: “đạt được mục tiêu chưa từng được thỏa thuận” là tổ hợp phi thực tế (infeasible). (b) có Action = YES trong khi Condition3 = NO: trái quy tắc “phải đạt mục tiêu mới được thưởng”. (c) nhân viên làm chưa đủ 1 năm, có thỏa thuận mục tiêu nhưng chưa đạt ⇒ không thưởng: hoàn toàn thực tế, đúng quy tắc, và chưa có cột nào như vậy trong bảng (T3 là NO/YES/YES).",
     "kw_stem": [
-      "decision table"
+      "decision table",
+      "individually"
     ],
     "kw_answer": [
       "NO, Condition2 = YES"
@@ -978,7 +992,7 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây có nhiều khả năng là lợi ích nhất của các công cụ thực hiện kiểm thử?",
     "explanation_vi": "Lợi ích cốt lõi của công cụ thực thi kiểm thử là giảm công việc lặp đi lặp lại và tăng tính nhất quán: một khi đã có kịch bản tự động, việc CHẠY LẠI bộ regression trở nên nhanh, rẻ và lặp lại được ⇒ (d). (a) sai: việc TẠO (và bảo trì) script tự động tốn nhiều công sức ban đầu — syllabus xếp đây vào nhóm rủi ro/chi phí chứ không phải lợi ích. (b) là lợi ích của công cụ quản lý cấu hình. (c) thiết kế test bảo mật đòi hỏi công cụ và kỹ năng chuyên biệt, không phải thế mạnh của test execution tool.",
     "kw_stem": [
-      "test execution"
+      "test execution tools"
     ],
     "kw_answer": [
       "run regression"
@@ -1032,7 +1046,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Lựa chọn nào sau đây được phân loại là kỹ thuật kiểm thử hộp đen?",
     "explanation_vi": "Kỹ thuật black-box (specification-based) sinh test từ tài liệu đặc tả/yêu cầu, không nhìn vào cấu trúc bên trong ⇒ “dựa trên yêu cầu chính thức” (d) là black-box. (a) và (b) dựa trên kiến trúc/thiết kế chi tiết — tức cấu trúc bên trong ⇒ white-box. (c) dựa trên kinh nghiệm về lỗi trong quá khứ ⇒ experience-based (error guessing). (Đã sửa lỗi chính tả trong đề: “text technique” → “test technique”.)",
     "kw_stem": [
-      "black-box"
+      "black-box",
+      "categorized"
     ],
     "kw_answer": [
       "formal requirements"
@@ -1141,7 +1156,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Inspection là loại review HÌNH THỨC NHẤT: tuân theo quy trình xác định với đầy đủ vai trò bắt buộc, dựa trên rules và checklists, có entry/exit criteria, thu thập metrics, biên bản chính thức và moderator được đào tạo. Informal review: không theo quy trình, không bắt buộc tài liệu. Walkthrough: do tác giả dẫn dắt, mức độ hình thức thay đổi, mục đích chính là truyền đạt/thu thập ý kiến. Technical review: tập trung đánh giá kỹ thuật, có thể khá hình thức nhưng vẫn kém chặt chẽ hơn inspection về rules/checklists.",
     "kw_stem": [
       "review",
-      "checklists"
+      "checklists",
+      "choose"
     ],
     "kw_answer": [
       "Inspection"
@@ -1196,7 +1212,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Một trong các mục tiêu hợp lệ của kiểm thử theo syllabus là XÁC NHẬN (validate) rằng đối tượng kiểm thử hoạt động đúng như kỳ vọng của người dùng và các bên liên quan ⇒ (b). (a) trái với nguyên tắc “early testing” — test sớm giúp phát hiện lỗi rẻ hơn. (c) bất khả thi: kiểm thử vét cạn là không thể (nguyên tắc 2) và kiểm thử chỉ chứng minh SỰ HIỆN DIỆN của defect, không chứng minh được sự vắng mặt (nguyên tắc 1). (d) cũng bất khả thi vì cùng lý do — không thể chứng minh defect còn lại sẽ không gây failure.",
     "kw_stem": [
       "valid",
-      "testing"
+      "testing",
+      "objective"
     ],
     "kw_answer": [
       "validate whether"
@@ -1250,10 +1267,11 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Hoạt động nào sau đây là một phần của hoạt động chính “phân tích kiểm thử” trong quá trình kiểm thử?",
     "explanation_vi": "Test analysis gồm: phân tích test basis (yêu cầu, thiết kế, rủi ro…), ĐÁNH GIÁ test basis và test item về tính khả kiểm/khiếm khuyết (mơ hồ, thiếu sót, mâu thuẫn), xác định feature cần test và định nghĩa các test condition ⇒ (d). (a) “xác định hạ tầng và công cụ cần thiết” thuộc test design. (b) “tạo test suite từ test script” thuộc test implementation. (c) “phân tích bài học kinh nghiệm để cải tiến quy trình” thuộc test completion.",
     "kw_stem": [
-      "test analysis"
+      "test analysis",
+      "main"
     ],
     "kw_answer": [
-      "testability"
+      "test basis"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -1359,10 +1377,11 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây là mô tả chính xác về mức độ bao phủ của câu lệnh?",
     "explanation_vi": "Statement coverage = (số câu lệnh thực thi được đã được chạy bởi bộ test ÷ tổng số câu lệnh thực thi được) × 100% ⇒ (b). (a) nhầm sang tỷ lệ TEST CASE đã chạy (chỉ số tiến độ, không phải coverage mã nguồn). (c) sai kép: coverage là TỶ LỆ %, không phải “số lượng”, và không phụ thuộc việc test pass hay fail — chỉ cần câu lệnh được thực thi. (d) sai: đây là thước đo định lượng theo %, không phải giá trị đúng/sai.",
     "kw_stem": [
-      "statement coverage"
+      "statement coverage",
+      "description"
     ],
     "kw_answer": [
-      "exercised"
+      "executable"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -1520,7 +1539,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Kiểm thử thăm dò (exploratory testing) phù hợp với tình huống nào sau đây?",
     "explanation_vi": "Hiệu quả của exploratory testing phụ thuộc mạnh vào KINH NGHIỆM của tester — hiểu biết về các ứng dụng và công nghệ tương tự giúp họ vừa học, vừa thiết kế, vừa thực thi test một cách sắc bén ⇒ (c). (a) sai: các test ĐÃ được đặc tả sẵn thì cần thực thi theo kịch bản; exploratory không giúp “chạy nhanh hơn” kịch bản có sẵn. (b) sai: test charter chính là thứ được TẠO RA trong exploratory dạng session-based, việc “chưa có charter” không phải điều kiện áp dụng. (d) sai: khi đã hiểu rõ hệ thống và cần BẰNG CHỨNG kiểm thử chặt chẽ, các kỹ thuật hệ thống có tài liệu đầy đủ phù hợp hơn.",
     "kw_stem": [
-      "exploratory testing"
+      "exploratory testing",
+      "situations"
     ],
     "kw_answer": [
       "similar applications"
@@ -1575,7 +1595,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Test summary report (theo ISO/IEC/IEEE 29119-3) tổng kết những gì ĐÃ diễn ra: tóm tắt hoạt động kiểm thử, các sai lệch so với kế hoạch/cách tiếp cận (b), tiến độ thực tế so với exit criteria (c), đánh giá chất lượng đối tượng kiểm thử (d), rủi ro tồn đọng, số liệu defect… Còn việc ĐỊNH NGHĨA tiêu chí pass/fail và mục tiêu kiểm thử là nội dung của TEST PLAN — được xác lập ở khâu lập kế hoạch trước khi test, không phải trong báo cáo tổng kết ⇒ (a).",
     "kw_stem": [
       "test summary report",
-      "NOT"
+      "NOT",
+      "included"
     ],
     "kw_answer": [
       "pass/fail criteria"
@@ -1632,7 +1653,7 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Lịch thực thi phải tôn trọng thứ tự phụ thuộc: R1 chạy trước R3 (R3 phụ thuộc R1); R2 phụ thuộc cả R1 và R3 nên chạy sau cả hai; R5, R6 phụ thuộc R2; và R4, R7 phụ thuộc vào toàn bộ khối {R2, R5, R6} nên phải chạy sau cùng. Kiểm tra: (a) đặt R4, R7 trước R2 → vi phạm. (b) đặt R4, R7 trước R5, R6 → vi phạm phụ thuộc của R4/R7 vào khối R2. (d) đặt R2 trước R3 → vi phạm R3 → R2. Chỉ (c) R1 → R3 → R2 → R5 → R6 → R4 → R7 thỏa mọi ràng buộc.",
     "kw_stem": [
       "test execution",
-      "dependencies"
+      "test manager"
     ],
     "kw_answer": [
       "R1; R3; R2; R5; R6; R4; R7"
@@ -1686,7 +1707,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây có thể ảnh hưởng và là một phần của kế hoạch kiểm tra (ban đầu)?",
     "explanation_vi": "Lập kế hoạch kiểm thử chịu ảnh hưởng trực tiếp của các ràng buộc tổ chức và dự án — đặc biệt là NGÂN SÁCH: ngân sách quyết định phạm vi, mức độ kỹ lưỡng, nhân lực, công cụ và môi trường có thể dùng ⇒ (a). (b) test log là sản phẩm SINH RA trong lúc thực thi — chưa tồn tại ở thời điểm lập kế hoạch ban đầu. (c) failure rate là số liệu đo được khi test/vận hành, phục vụ giám sát chứ không phải đầu vào của initial planning. (d) use case là test basis dùng cho phân tích và thiết kế test, không phải yếu tố cấu thành kế hoạch ban đầu.",
     "kw_stem": [
-      "test planning"
+      "test planning",
+      "initial"
     ],
     "kw_answer": [
       "Budget limitations"
@@ -1742,7 +1764,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn được mời xem xét dựa trên danh sách kiểm tra mô tả về quy trình tạo tài liệu nội bộ. Nhận định nào sau đây về đánh giá của bạn là đúng?",
     "explanation_vi": "Điểm i) yêu cầu NGƯỜI THỰC HIỆN của TỪNG hoạt động phải được xác định rõ. Trong đoạn văn, câu “A checklist describes the scope of the review” không hề nói AI là người cung cấp/chuẩn bị checklist đó ⇒ hoạt động này thiếu người thực hiện ⇒ vi phạm điểm i) ⇒ (d) đúng. (a) sai: điều kiện để mời review ĐÃ nêu rõ (“khi kiến trúc sư hoàn tất system specification”) — entry criterion có. (c) sai: điều kiện kết thúc ĐÃ có (“kết thúc bằng review done-comment chính thức”). (b) mô tả hành vi SAI của reviewer: phát hiện vấn đề ngoài checklist (thiếu validator) thì vẫn phải ghi nhận comment — checklist chỉ định hướng, không giới hạn việc báo cáo defect.",
     "kw_stem": [
-      "checklist-based"
+      "checklist-based",
+      "description"
     ],
     "kw_answer": [
       "providing"
@@ -1796,10 +1819,11 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Mr. Test đã kiểm thử các ứng dụng di động được 5 năm và đạt được kết quả tốt hơn trong thời gian ngắn hơn những ứng dụng khác. Tuy nhiên, trong vài tháng, anh ấy đã không sửa đổi các trường hợp kiểm thử tự động hiện có và không tạo bất kỳ trường hợp kiểm thử mới nào. Điều này dẫn đến ngày càng ít lỗi được tìm thấy khi thực hiện kiểm thử. Mr. Test KHÔNG tuân thủ nguyên tắc kiểm tra nào?",
     "explanation_vi": "Đây là nguyên tắc số 5 — “pesticide paradox” (nghịch lý thuốc trừ sâu): nếu cứ lặp lại mãi cùng một bộ test, đến lúc chúng sẽ không còn tìm ra defect mới; muốn tiếp tục hiệu quả phải rà soát, cập nhật test case và dữ liệu, viết thêm test mới ⇒ (c). (a) “kiểm thử phụ thuộc ngữ cảnh” nói về việc test khác nhau giữa các loại hệ thống — không liên quan. (b) và (d) đều là nguyên tắc đúng của kiểm thử nhưng không phải nguyên tắc mà Mr. Test đã vi phạm trong tình huống này.",
     "kw_stem": [
-      "NOT"
+      "NOT",
+      "applications"
     ],
     "kw_answer": [
-      "find"
+      "Repeating"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -1852,7 +1876,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Hệ thống báo cáo và kiểm soát tốc độ có các đặc điểm sau: nếu bạn lái xe với tốc độ 50 km/h hoặc chậm hơn thì sẽ không có gì xảy ra; nếu lái xe nhanh hơn 50 km/h nhưng không nhanh hơn 55 km/h sẽ bị cảnh cáo; nếu lái xe nhanh hơn 55 km/h nhưng không nhanh hơn 60 km/h sẽ bị phạt; nếu bạn lái xe nhanh hơn 60 km/h, giấy phép lái xe của bạn sẽ bị treo. Tốc độ có sẵn cho hệ thống dưới dạng một giá trị nguyên. Tập hợp giá trị nào có khả năng xảy ra nhất (km/h) được xác định bằng phân tích giá trị biên, trong đó chỉ các giá trị trên ranh giới của các lớp tương đương được chọn?",
     "explanation_vi": "Trên miền số nguyên có 4 phân vùng: ≤50; 51–55; 56–60; ≥61. BVA 2 giá trị (two- value BVA) chọn giá trị biên và giá trị liền kề thuộc phân vùng bên cạnh tại mỗi ranh giới: ranh giới 50/51 → chọn 50 và 51; ranh giới 55/56 → chọn 55 và 56; ranh giới 60/61 → chọn 60 và 61 ⇒ tập {50, 51, 55, 56, 60, 61} = (d). (a) chứa 49, 54, 59 — không phải giá trị biên (biên dưới của vùng kế tiếp là 51, 56, 61, không phải 49, 54, 59; 0 chỉ là giá trị tùy chọn của biên dưới cùng). (b) chỉ có 3 biên trên, thiếu các giá trị sát biên. (c) chứa 49, 54 và 62 — sai vị trí biên.",
     "kw_stem": [
-      "boundary value analysis"
+      "boundary value analysis",
+      "characteristics"
     ],
     "kw_answer": [
       "50, 51, 55, 56, 60, 61"
@@ -1962,7 +1987,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Giai đoạn PLANNING của quy trình review gồm: xác định phạm vi, ước lượng effort và khung thời gian, chọn người tham gia và phân vai, ĐỊNH NGHĨA entry/exit criteria (với các loại review hình thức như inspection) và KIỂM TRA entry criteria đã được thỏa mãn ⇒ (c). (a) thu thập metrics đánh giá hiệu quả thuộc giai đoạn Fixing & Reporting/cải tiến quy trình. (b) giải đáp thắc mắc của người tham gia thuộc Initiate Review (kick-off). (d) đối chiếu phát hiện với exit criteria thuộc giai đoạn Issue Communication and Analysis (review meeting).",
     "kw_stem": [
       "activities",
-      "review"
+      "review",
+      "carried"
     ],
     "kw_answer": [
       "entry criteria"
@@ -2017,7 +2043,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "So sánh theo TEST BASIS: component testing lấy cơ sở từ detailed design, đặc tả component, mô hình dữ liệu, mã nguồn; system testing lấy cơ sở từ đặc tả yêu cầu (SRS), use case, quy trình nghiệp vụ, báo cáo phân tích rủi ro ⇒ (b) đúng. (a) sai ở vế sau: kiểm thử “giao diện giữa các component và tương tác giữa các phần” là INTEGRATION testing, không phải system testing. (c) sai: component testing cũng có thể kiểm thử phi chức năng (hiệu năng của module, robustness…). (d) sai: component testing thường do DEVELOPER thực hiện; system testing thường do đội kiểm thử độc lập — không phải “người dùng”.",
     "kw_stem": [
       "component testing",
-      "system testing"
+      "system testing",
+      "comparing"
     ],
     "kw_answer": [
       "design specifications"
@@ -2072,7 +2099,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Các vai trò chuẩn trong một formal review theo syllabus: Author (tác giả), Management (quản lý), Facilitator/Moderator (điều phối), Review leader (trưởng review), Reviewers (người review) và Scribe/Recorder (thư ký ghi biên bản). Phương án (d) liệt kê đúng 5 vai trò trong bộ này. Developer, Tester, Designer là CHỨC DANH dự án — những người này có thể ĐÓNG vai reviewer, nhưng bản thân chức danh đó không phải vai trò của quy trình review, nên (a), (b), (c) đều sai.",
     "kw_stem": [
       "roles",
-      "review"
+      "review",
+      "formal"
     ],
     "kw_answer": [
       "Scribe"
@@ -2126,7 +2154,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Kiểm thử có thể là một phần của Đảm bảo Chất lượng theo cách nào?",
     "explanation_vi": "QA hướng về quy trình: quy trình tốt — trong đó kiểm thử được thực hiện đúng đắn — tạo niềm tin rằng sản phẩm đạt chất lượng. Kiểm thử đóng góp vào QA bằng cách phát hiện defect để sửa trước khi phát hành, qua đó GIẢM RỦI RO phần mềm chất lượng kém ⇒ (b). (a) làm cho yêu cầu đủ chi tiết là việc của kỹ nghệ yêu cầu/BA (review có thể hỗ trợ nhưng không phải bản chất đóng góp của testing vào QA). (c) bảo đảm tuân thủ chuẩn/quy trình là việc của audit/QA process, không phải của testing. (d) số test case ĐÃ CHẠY không đo được chất lượng phần mềm.",
     "kw_stem": [
-      "Quality Assurance"
+      "Quality Assurance",
+      "way"
     ],
     "kw_answer": [
       "Testing reduces"
@@ -2180,7 +2209,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây cung cấp định nghĩa về thuật ngữ “test case (ca kiểm thử)”?",
     "explanation_vi": "Theo Glossary, test case là tập hợp gồm điều kiện tiên quyết (preconditions), đầu vào, hành động (nếu có), kết quả mong đợi và hậu điều kiện (postconditions), được phát triển dựa trên các test condition ⇒ (b). Các phương án còn lại là định nghĩa của khái niệm khác: (a) là equivalence partition (phân vùng tương đương); (c) là testware (sản phẩm công việc của quy trình kiểm thử); (d) là test oracle (nguồn xác định kết quả mong đợi).",
     "kw_stem": [
-      "test case"
+      "test case",
+      "definition"
     ],
     "kw_answer": [
       "test conditions"
@@ -2291,7 +2321,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Ràng buộc phụ thuộc: TC1 và TC3 phải chạy sau TC4; TC5 phải chạy sau TC2; TC6 phải chạy sau TC5. (b) sai vì TC5 chạy trước TC2. (d) sai vì TC1, TC3 chạy trước TC4. Còn lại (a) và (c) đều hợp lệ về phụ thuộc, nhưng (c) tôn trọng độ ưu tiên tốt hơn: sau TC4 (bắt buộc chạy đầu), hai test ưu tiên High là TC3 và TC1 được chạy ngay, rồi mới đến chuỗi TC2 (Low) → TC5 (Low) → TC6 (Medium) vốn bị ràng buộc phụ thuộc kéo theo. (a) đẩy hai test High xuống sau các test Low dù không có ràng buộc nào bắt buộc như vậy.",
     "kw_stem": [
       "test execution",
-      "dependencies"
+      "dependencies",
+      "schedules"
     ],
     "kw_answer": [
       "TC4 – TC3"
@@ -2348,7 +2379,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Entry criteria là điều kiện phải thỏa để BẮT ĐẦU một hoạt động kiểm thử: (3) môi trường kiểm thử hiệu năng đã được thiết kế, dựng và xác minh — tính sẵn sàng của môi trường; (5) đặc tả thiết kế đã được review và chỉnh sửa — tính sẵn sàng của test basis; (6) component đã qua unit test — tính sẵn sàng của test item để vào mức kiểm thử tiếp theo. Exit criteria là điều kiện để KẾT THÚC: (1) ngân sách (kể cả dự phòng) đã dùng hết; (2) 96% test đã chạy và phần còn lại đưa ra ngoài phạm vi — mức độ hoàn thành theo kế hoạch; (4) không còn defect critical và chỉ còn 2 defect high — ngưỡng chất lượng. Vậy Entry {3, 5, 6}, Exit {1, 2, 4} ⇒ (d).",
     "kw_stem": [
       "entry criteria",
-      "exit criteria"
+      "exit criteria",
+      "categorizes"
     ],
     "kw_answer": [
       "3, 5, 6"
@@ -2568,7 +2600,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Mô tả nào sau đây về phạm vi quyết định là ĐÚNG?",
     "explanation_vi": "Decision coverage = số decision outcome (nhánh ra của các điểm quyết định: if, switch/case, điều kiện lặp…) đã được thực thi chia cho tổng số decision outcome ⇒ (d). (a) mô tả path coverage — mạnh hơn nhiều và thường bất khả thi. (b) “business flows” không phải khái niệm white-box ở mức mã nguồn. (c) quá hẹp: decision không chỉ gồm câu lệnh “if”, và định nghĩa tính theo tỷ lệ outcome được thực thi chứ không chỉ đếm if đạt cả hai nhánh.",
     "kw_stem": [
-      "decision coverage"
+      "decision coverage",
+      "descriptions"
     ],
     "kw_answer": [
       "proportion"
@@ -2622,7 +2655,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây TỐT NHẤT mô tả khái niệm đằng sau việc đoán lỗi?",
     "explanation_vi": "Error guessing là kỹ thuật dựa trên kinh nghiệm: tester dự đoán lỗi/defect/failure dựa trên hiểu biết về cách ứng dụng đã vận hành trước đây, các loại lỗi điển hình mà lập trình viên hay mắc, và các defect từng gặp ở những ứng dụng tương tự ⇒ (c). (a) nhầm sang góc nhìn “lỗi người dùng thao tác” (gần với usability). (b) quá hẹp — không đòi hỏi bản thân tester từng là developer; kinh nghiệm dùng ở đây là về defect nói chung. (d) “làm lại nhanh công việc phát triển” không phải nội dung của kỹ thuật này.",
     "kw_stem": [
-      "error guessing"
+      "error guessing",
+      "concept"
     ],
     "kw_answer": [
       "typical mistakes"
@@ -2676,7 +2710,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây cung cấp mô tả TỐT NHẤT về kiểm thử thăm dò (exploratory testing)?",
     "explanation_vi": "Trong exploratory testing, các test không được thiết kế trước toàn bộ mà được thiết kế – thực thi – đánh giá ĐỘNG trong lúc tester tìm hiểu test item, dùng kết quả của các test trước để định hướng test tiếp theo ⇒ (b). (a) không phải định nghĩa chuẩn. (c) mô tả lệch về session-based test management (phiên có time-box dùng test charter) và gán sai “kết hợp checklist-based”. (d) là định nghĩa CHUNG của experience-based testing — đúng cho cả nhóm kỹ thuật, nên không phải mô tả TỐT NHẤT riêng cho exploratory.",
     "kw_stem": [
-      "exploratory testing"
+      "exploratory testing",
+      "description"
     ],
     "kw_answer": [
       "test item"
@@ -2733,7 +2768,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Theo quy trình kiểm thử: (2) xác định test data cần thiết để hỗ trợ test case thuộc TEST DESIGN (A) — thiết kế test case và xác định dữ liệu cần có; (3) sắp thứ tự ưu tiên test procedure và TẠO test data thuộc TEST IMPLEMENTATION (B) — chuẩn bị mọi thứ để chạy; (4) phân tích các sai lệch (discrepancies) để xác định nguyên nhân thuộc TEST EXECUTION (C) — so sánh kết quả thực tế với mong đợi và phân tích; (1) nhập change request cho các defect còn mở thuộc TEST COMPLETION (D) — xử lý các việc còn tồn khi đóng chu kỳ kiểm thử. Vậy A-2, B-3, C-4, D-1 ⇒ (a).",
     "kw_stem": [
       "test",
-      "tasks"
+      "tasks",
+      "matches"
     ],
     "kw_answer": [
       "A – 2, B – 3, C – 4, D – 1"
@@ -2787,7 +2823,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Trường hợp nào sau đây là ví dụ về sự cố của hệ thống điều khiển hành trình trên ô tô?",
     "explanation_vi": "Failure là hành vi sai lệch quan sát được KHI HỆ THỐNG VẬN HÀNH: xe đang giữ tốc độ cài đặt mà ngừng giữ tốc độ khi người dùng chỉnh âm lượng radio là biểu hiện sai ra bên ngoài ⇒ (c). Các phương án còn lại là defect (khiếm khuyết nằm trong sản phẩm công việc): (a) quên đổi tên biến sau copy-paste — defect trong mã (xuất phát từ error của developer); (b) mã thừa phát chuông báo khi lùi — defect trong mã; (d) đặc tả thiết kế ghi sai tốc độ — defect trong tài liệu.",
     "kw_stem": [
-      "failure"
+      "failure",
+      "control"
     ],
     "kw_answer": [
       "radio volume"
@@ -2847,7 +2884,7 @@ window.ISTQB_QUESTIONS = [
       "model"
     ],
     "kw_answer": [
-      "HIGH → CHARGE → TRICKLE"
+      "WAIT → TRICKLE → CHARGE → HIGH → CHARGE → TRICKLE → WAIT → OFF → WAIT"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -2899,7 +2936,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Metrics-based = ước lượng dựa trên số đo của các dự án TƯƠNG TỰ TRƯỚC ĐÂY hoặc các giá trị điển hình — lấy trung bình chi phí kiểm thử ghi nhận từ nhiều dự án cũ làm ngân sách là đúng tinh thần đó ⇒ (d). (a) sai: số liệu lấy từ dự án trước nên ước lượng có TRƯỚC khi kiểm thử bắt đầu, không phải đợi chạy rồi mới có. (b) sai: expert-based dựa trên kinh nghiệm của người CHỦ NHIỆM các tác vụ kiểm thử hoặc chuyên gia kiểm thử, không phải “nhóm người dùng chuyên gia của khách hàng” đề xuất ngân sách. (c) bóp méo expert-based: không phải chỉ các test manager dự đoán, mà là chủ nhiệm tác vụ/chuyên gia liên quan.",
     "kw_stem": [
       "test",
-      "approaches"
+      "approaches",
+      "estimation"
     ],
     "kw_answer": [
       "costs recorded"
@@ -3009,7 +3047,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Theo phân vai review chính thức: MANAGER quyết định việc thực hiện review, phân bổ thời gian/nguồn lực trong kế hoạch dự án ⇒ (a) đúng. (b) sai: đảm bảo cuộc họp review vận hành hiệu quả và hòa giải các bên là việc của FACILITATOR (moderator); review leader chịu trách nhiệm tổng thể, quyết định ai tham gia, tổ chức khi nào/ở đâu. (c) sai: scribe chỉ ghi nhận issue/ ý kiến trong họp; người SỬA defect là author. (d) sai: theo dõi hiệu quả chi phí là trách nhiệm quản lý (manager), không phải moderator.",
     "kw_stem": [
       "CORRECTLY",
-      "review"
+      "review",
+      "responsibility"
     ],
     "kw_answer": [
       "Manager"
@@ -3063,10 +3102,11 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Câu nào sau đây phản ánh ĐÚNG giá trị của kiểm thử tĩnh (static testing)?",
     "explanation_vi": "Giá trị của kiểm thử tĩnh: phát hiện sớm defect với chi phí thấp, và tìm được những loại khiếm khuyết mà kiểm thử động khó/không phát hiện (ví dụ code không bao giờ được thực thi, vi phạm chuẩn code, lỗ hổng bảo mật tiềm ẩn) — static analysis tìm ra defect trong mã mà nếu chỉ chạy dynamic testing có thể bỏ sót ⇒ (d). (a) tự mâu thuẫn: review tốt phải GIẢM thời gian phát triển/kiểm thử tổng thể, không phải tăng. (b) sai bản chất: giá trị nằm ở phát hiện SỚM, không phải “dễ phát hiện muộn hơn”. (c) gán nhầm lợi ích: giảm sót yêu cầu và cải thiện giao tiếp là lợi ích của REVIEW (con người), không phải của static analysis (công cụ phân tích mã).",
     "kw_stem": [
-      "static testing"
+      "static testing",
+      "CORRECTLY"
     ],
     "kw_answer": [
-      "find coding"
+      "dynamic testing"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -3118,7 +3158,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Use case mô tả tương tác giữa actor và hệ thống theo hành vi cơ bản (basic/main), các biến thể ngoại lệ (exceptional/alternative) và hành vi lỗi (error handling); test case sinh từ use case phải phủ các hành vi này ⇒ (a). (b) nhầm sang kiểm thử tích hợp thành phần — use case testing nhìn ở mức hành vi hệ thống với actor. (c) nhầm sang usability testing. (d) áp khái niệm decision coverage (white-box mức mã) vào luồng nghiệp vụ — không phải cách chuẩn mô tả việc suy dẫn test từ use case.",
     "kw_stem": [
       "test",
-      "case"
+      "case",
+      "derived"
     ],
     "kw_answer": [
       "defined basic"
@@ -3232,7 +3273,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "(1) “Độ phủ đo theo cấu trúc được chọn của test object” và (2) “kiểm tra quá trình xử lý BÊN TRONG test object” là đặc trưng của WHITE-BOX. (4) “kiểm tra sai lệch so với YÊU CẦU” và (5) “user story được dùng làm test basis” là đặc trưng của BLACK-BOX (dựa trên đặc tả). (3) “test dựa trên xác suất xuất hiện defect và phân bố của chúng” là EXPERIENCE-BASED (điển hình là error guessing dựa trên kinh nghiệm về nơi defect hay tụ). Vậy Black {4, 5}, White {1, 2}, Experience {3} ⇒ (a).",
     "kw_stem": [
       "matches",
-      "figure"
+      "figure",
+      "descriptions"
     ],
     "kw_answer": [
       "4, 5; White"
@@ -3288,7 +3330,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn đã được yêu cầu tham gia đánh giá dựa trên danh sách kiểm tra đoạn trích sau từ đặc tả yêu cầu đối với hệ thống thư viện (xem hình). Mục nhập danh sách kiểm tra của bạn yêu cầu bạn xem lại đặc tả để phát hiện sự không nhất quán giữa các yêu cầu riêng lẻ (tức là xung đột giữa các yêu cầu). Điều nào sau đây xác định ĐÚNG sự mâu thuẫn giữa các cặp yêu cầu?",
     "explanation_vi": "Xét từng cặp: (6) thủ thư nhận phản hồi trong 5 giây MÂU THUẪN với (15) “hệ thống phải phản hồi MỌI người dùng trong 3 giây” (thủ thư cũng là người dùng) → 6–15 là xung đột. (9) bị phạt nếu không trả sách trong 3 tuần MÂU THUẪN với (11) được mượn miễn phí tối đa 4 tuần → 9–11 là xung đột (tuần thứ 4 vừa “miễn phí hợp lệ” vừa “bị phạt”). (6–10) KHÔNG xung đột vì áp cho hai nhóm người dùng khác nhau (thủ thư 5 giây, người mượn 3 giây — mâu thuẫn chỉ nảy sinh khi so với yêu cầu chung 15). (7–12) không xung đột: giới hạn mượn 3 cuốn và quyền đặt trước sách đang được mượn là hai chuyện độc lập. Vậy chỉ 6–15 và 9–11 ⇒ (b).",
     "kw_stem": [
-      "checklist-based"
+      "checklist-based",
+      "specification"
     ],
     "kw_answer": [
       "6–15, 9–11"
@@ -3343,7 +3386,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Lợi ích cốt lõi của kiểm thử độc lập: người kiểm thử độc lập nhìn thấy những loại failure khác với developer nhờ khác biệt về thiên kiến nhận thức, và có thể XÁC MINH, THÁCH THỨC các giả định mà các bên đã đặt ra khi đặc tả và hiện thực hệ thống ⇒ (d). (a) sai nguyên tắc: chất lượng là trách nhiệm của CẢ NHÓM/tổ chức, đẩy hết cho test team là một nhược điểm (developer mất ý thức chất lượng). (b) sai: đội bên ngoài không tự động miễn nhiễm áp lực tiến độ, và đây không phải lợi ích được syllabus nêu. (c) mô tả sự CÔ LẬP — chính là rủi ro/nhược điểm của độc lập (mất hợp tác, chậm phản hồi), không phải lợi ích.",
     "kw_stem": [
       "explains",
-      "testing"
+      "testing",
+      "independent"
     ],
     "kw_answer": [
       "specifications contain"
@@ -3399,7 +3443,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Ứng dụng nhà thông minh đo nhiệt độ trung bình trong nhà và cung cấp phản hồi về mức độ thân thiện với môi trường dựa trên phạm vi thể hiện trong hình. Bằng cách sử dụng phân tích giá trị biên (chỉ các giá trị tối thiểu và tối đa), bộ đầu vào kiểm thử nào sau đây cung cấp mức bao phủ ranh giới cao nhất?",
     "explanation_vi": "Các phân vùng (làm tròn đến 1°C): ≤10; 11–15; 16–19; 20–22; ≥23. Với BVA 2 giá trị, tập giá trị biên là {10, 11, 15, 16, 19, 20, 22, 23} (8 biên). Đếm số biên mà mỗi phương án chạm: (a) 11, 20, 22, 23 → 4 (0 không phải biên vì đề không cho cận dưới). (b) 15, 19, 23 → 3 (9 và 100 không phải biên). (c) 10, 16, 19, 22, 23 → 5 biên — cao nhất ⇒ (c). (d) 15, 19, 22 → 3 (14, 18, 21 là giá trị giữa phân vùng). Lưu ý: không phương án nào phủ đủ 8 biên; câu hỏi chỉ yêu cầu mức phủ CAO NHẤT.",
     "kw_stem": [
-      "boundary value analysis"
+      "boundary value analysis",
+      "environmental"
     ],
     "kw_answer": [
       "10°C, 16°C, 19°C, 22°C, 23°C"
@@ -3454,7 +3499,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Một trong các mục tiêu điển hình của kiểm thử theo syllabus là TÌM defect và failure (bên cạnh: đánh giá chất lượng, phòng ngừa defect, xây dựng niềm tin, cung cấp thông tin cho quyết định…) ⇒ (a). (b) kế hoạch DỰ ÁN không phải test object của kiểm thử phần mềm. (c) “kiểm thử toàn diện/đầy đủ” là bất khả thi (nguyên tắc 2: exhaustive testing is impossible) nên không thể là mục tiêu. (d) so sánh kết quả thực tế với mong đợi là một HOẠT ĐỘNG/bước trong thực thi kiểm thử, không phải mục tiêu của kiểm thử.",
     "kw_stem": [
       "typical",
-      "testing"
+      "testing",
+      "objective"
     ],
     "kw_answer": [
       "To find defects and failures"
@@ -3508,7 +3554,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Nhiệm vụ nào sau đây có nhiều khả năng được người quản lý kiểm thử thực hiện nhất?",
     "explanation_vi": "Viết test summary report dựa trên thông tin thu thập trong quá trình kiểm thử là nhiệm vụ điển hình của TEST MANAGER (cùng với lập kế hoạch, giám sát – kiểm soát, khởi tạo phân tích/thiết kế/thực thi, ra quyết định release theo exit criteria…) ⇒ (a). Ba phương án còn lại là nhiệm vụ điển hình của TESTER: (b) review test do người khác viết; (c) chuẩn bị/thu thập test data; (d) phân tích – review – đánh giá test basis về khả năng kiểm thử.",
     "kw_stem": [
-      "test manager"
+      "test manager",
+      "performed"
     ],
     "kw_answer": [
       "summary reports"
@@ -3618,7 +3665,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Syllabus khẳng định: có thể thực hiện BẤT KỲ test type nào (functional, non- functional, white-box, change-related) ở BẤT KỲ test level nào ⇒ (c). Ví dụ white-box ở mức hệ thống: đo độ phủ menu/luồng màn hình hoặc độ phủ quy trình nghiệp vụ. Các phương án (a), (b), (d) đều áp đặt giới hạn không tồn tại — white-box không hề bị bó hẹp ở component/integration, và functional/non-functional không bị giới hạn ở mức nào.",
     "kw_stem": [
       "test",
-      "levels"
+      "levels",
+      "types"
     ],
     "kw_answer": [
       "perform functional"
@@ -3672,7 +3720,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Theo kết quả của việc phân tích rủi ro, nhiều kiểm thử đang được hướng tới các khu vực của hệ thống được kiểm thử, nơi kiểm thử ban đầu tìm thấy nhiều lỗi hơn mức trung bình. Nguyên tắc kiểm thử nào sau đây đang được áp dụng?",
     "explanation_vi": "Nguyên tắc “defects cluster together”: một số ít module thường chứa phần lớn defect — sự tụ defect quan sát được từ kiểm thử ban đầu là cơ sở dự báo rủi ro để TẬP TRUNG thêm nỗ lực kiểm thử vào đúng các vùng đó ⇒ (d). (a) pesticide paradox nói về việc test lặp lại mãi sẽ hết tìm ra lỗi mới, dẫn tới phải làm mới test — ngược hướng với tình huống. (b) bối cảnh ảnh hưởng cách kiểm thử — không liên quan trực tiếp. (c) “hết lỗi không có nghĩa hệ thống dùng được” — bàn về giá trị sản phẩm, không phải phân bổ nỗ lực theo mật độ defect.",
     "kw_stem": [
-      "risk analysis"
+      "risk analysis",
+      "principles"
     ],
     "kw_answer": [
       "Defects cluster together"
@@ -3785,7 +3834,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Kiểm tra bảng quyết định đang được thực hiện trên một hệ thống tăng tốc. Hai test case (ca kiểm thử) đã được tạo cho quy tắc R1 và R4 và bốn test case (ca kiểm thử) bổ sung DT1–DT4 được đưa ra (xem hình). Hai trường hợp kiểm thử bổ sung nào sẽ đạt được phạm vi bao phủ đầy đủ của bảng quyết định hoàn chỉnh, khi kết hợp với các trường hợp kiểm thử đã được tạo cho R1 và R4?",
     "explanation_vi": "Bảng quyết định đầy đủ với 2 điều kiện nhị phân (Speed > 50?; School Zone?) có 4 rule: R1 = (T, T), R2 = (T, F), R3 = (F, T), R4 = (F, F). Đã có test cho R1 và R4, còn thiếu R2 và R3. Ánh xạ các test bổ sung: DT1 (Speed 55, School Zone T) → (T, T) = R1 — đã phủ; DT2 (44, T) → (F, T) = R3 — MỚI; DT3 (66, T) → (T, T) = R1 — đã phủ; DT4 (77, F) → (T, F) = R2 — MỚI. Vậy cần DT2 và DT4 ⇒ (b).",
     "kw_stem": [
-      "Decision table testing"
+      "Decision table testing",
+      "additional"
     ],
     "kw_answer": [
       "DT2, DT4"
@@ -3841,7 +3891,7 @@ window.ISTQB_QUESTIONS = [
     "kw_stem": [
       "testing",
       "performed",
-      "attributes"
+      "specifications"
     ],
     "kw_answer": [
       "Integration testing"
@@ -4064,10 +4114,11 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây TỐT NHẤT xác định mức độ rủi ro?",
     "explanation_vi": "Định nghĩa chuẩn: mức rủi ro (risk level) được xác định bởi SỰ KẾT HỢP giữa xác suất xảy ra sự kiện không mong muốn (likelihood) và tác động/thiệt hại kỳ vọng của sự kiện đó (impact) ⇒ (c). Lưu ý syllabus dùng chữ “combination” chứ không ấn định công thức cộng hay nhân cụ thể. (a), (d) sai vì cộng/nhân gộp mọi tình huống thành một con số là vô nghĩa về mặt khái niệm — risk level xét theo TỪNG rủi ro; (b) lủng củng và thu hẹp tác động về “thiệt hại tài chính”, đồng thời nhân “likelihood” với “chance” là trùng lặp.",
     "kw_stem": [
-      "risk level"
+      "risk level",
+      "defines"
     ],
     "kw_answer": [
-      "expected impact"
+      "impact"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -4121,7 +4172,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Theo phân loại công cụ của syllabus: (1) đo hiệu năng & phân tích động ↔ (B) dynamic analysis tools — nhóm “tool support for performance measurement and dynamic analysis”. (2) thực thi test & ghi log ↔ (A) code COVERAGE tools — công cụ đo độ phủ nằm trong nhóm “tool support for test execution and logging”. (3) quản lý kiểm thử và testware ↔ (D) DEFECT management tools — thuộc nhóm “management of testing and testware”. (4) thiết kế test ↔ (C) test DATA preparation tools — thuộc nhóm “tool support for test design and implementation”. Vậy 1-B, 2-A, 3-D, 4-C ⇒ (c).",
     "kw_stem": [
       "test",
-      "tools"
+      "tools",
+      "figure"
     ],
     "kw_answer": [
       "1 – B, 2 – A, 3 – D, 4 – C"
@@ -4175,10 +4227,11 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây có nhiều khả năng được sử dụng làm lý do nhất để sử dụng một dự án thí điểm để giới thiệu một công cụ vào tổ chức?",
     "explanation_vi": "Các mục tiêu của PILOT PROJECT theo syllabus: học sâu về công cụ; đánh giá công cụ KHỚP thế nào với quy trình và thực hành hiện có, xác định những gì cần thay đổi; quyết định cách dùng/lưu trữ/quản lý chuẩn; đánh giá lợi ích so với chi phí ⇒ (d) đúng nguyên văn một mục tiêu. (b) và (c) — đánh giá tính năng so với yêu cầu, tránh trùng công cụ sẵn có, đánh giá vendor (hỗ trợ, đào tạo) — là việc của giai đoạn LỰA CHỌN công cụ TRƯỚC khi pilot. (a) nhu cầu đào tạo/coaching là yếu tố thành công khi TRIỂN KHAI rộng, không phải lý do chạy pilot.",
     "kw_stem": [
-      "pilot project"
+      "pilot project",
+      "organization"
     ],
     "kw_answer": [
-      "tool fits"
+      "existing processes"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -4286,7 +4339,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây TỐT NHẤT mô tả cách tiếp cận dịch chuyển sang trái trong kiểm thử?",
     "explanation_vi": "Shift-left là cách gọi khác của nguyên tắc “kiểm thử sớm”: đưa các hoạt động kiểm thử/đảm bảo chất lượng lên SỚM hơn trong vòng đời — ví dụ review đặc tả từ góc nhìn tester, viết test trước khi lập trình (TDD), dùng static analysis và CI với kiểm thử tự động ⇒ (b). (a) sai: không thể (và không cần) dồn toàn bộ THỰC THI test lên đầu dự án — shift-left là dịch chuyển trọng tâm, không đảo lộn trình tự. (c) sai: kiểm thử tĩnh bổ sung chứ không thay thế kiểm thử động. (d) sai: shift-left không có nghĩa là đẩy hết trách nhiệm kiểm thử cho developer. Lưu ý của syllabus: shift-left có thể tốn thêm effort ở giai đoạn sớm nhưng tiết kiệm lớn ở giai đoạn sau.",
     "kw_stem": [
-      "shift-left"
+      "shift-left",
+      "testing"
     ],
     "kw_answer": [
       "quality assurance"
@@ -4340,7 +4394,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Từ góc độ kiểm thử, điều nào sau đây là lợi ích của DevOps?",
     "explanation_vi": "DevOps thúc đẩy CI/CD: mỗi lần commit, pipeline tự build và chạy các bộ test tự động, cho phản hồi NHANH về chất lượng mã — đây là lợi ích cốt lõi đối với kiểm thử ⇒ (b). (a) sai: kiểm thử thủ công (đặc biệt exploratory và kiểm thử hướng người dùng) vẫn cần thiết; tự động hóa không xóa bỏ nhu cầu đó. (c) sai ngược tinh thần DevOps — Dev và Ops (và tester) hợp tác chặt hơn, không tách rời. (d) sai: DevOps càng cần test pyramid để giữ đa số test ở tầng thấp (nhanh, rẻ), tránh dồn hết lên system/E2E gây chậm pipeline. Rủi ro đi kèm DevOps mà syllabus nêu: công sức thiết lập và BẢO TRÌ hạ tầng tự động hóa.",
     "kw_stem": [
-      "DevOps"
+      "DevOps",
+      "perspective"
     ],
     "kw_answer": [
       "CI/CD"
@@ -4395,7 +4450,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "TDD đúng như (a): viết test (mức component) TRƯỚC, viết mã cho test chạy đạt, rồi tái cấu trúc (refactor) — chu trình red–green–refactor. (b) sai: BDD diễn đạt hành vi bằng ngôn ngữ tự nhiên có cấu trúc Given/When/Then mà CẢ các bên phi kỹ thuật đọc được, sau đó mới chuyển thành test tự động. (c) sai: ATDD suy dẫn test từ ACCEPTANCE CRITERIA của user story trong phiên làm việc cộng tác TRƯỚC khi hiện thực, không phải từ mã nguồn sau khi code xong. (d) sai: cả ba đều là cách tiếp cận TEST-FIRST — “ví dụ về hành vi mong muốn viết trước, dẫn dắt việc lập trình”.",
     "kw_stem": [
       "test-first",
-      "development"
+      "development",
+      "approaches"
     ],
     "kw_answer": [
       "automated component"
@@ -4503,7 +4559,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Trong quá trình cộng tác viết câu chuyện của người dùng, “3C” trong câu chuyện của người dùng tượng trưng cho điều gì?",
     "explanation_vi": "User story tốt được xây dựng quanh 3 C: CARD — phương tiện (thẻ) mô tả ngắn gọn user story (thường theo mẫu “As a… I want… so that…”); CONVERSATION — cuộc trao đổi giữa các bên (nghiệp vụ – phát triển – kiểm thử) làm rõ phần mềm sẽ được dùng thế nào; CONFIRMATION — các acceptance criteria dùng để xác nhận story hoàn thành ⇒ (b). Việc viết user story CỘNG TÁC (ví dụ dùng brainstorming, mind mapping với đủ ba góc nhìn) giúp bảo đảm story độc lập, đàm phán được, có giá trị, ước lượng được, nhỏ và KIỂM THỬ ĐƯỢC (INVEST).",
     "kw_stem": [
-      "collaborative user story"
+      "collaborative user story",
+      "stand"
     ],
     "kw_answer": [
       "Card, Conversation, Confirmation"
@@ -4613,10 +4670,11 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Hai chiều phân loại độc lập: TEST TYPE và TEST LEVEL. Kiểm thử HIỆU NĂNG (performance) đánh giá đặc tính chất lượng “hệ thống vận hành tốt thế nào” — thuộc NON- FUNCTIONAL testing. Mục tiêu tìm nghẽn cổ chai mạng ở GIAO DIỆN GIỮA CÁC COMPONENT — tức tập trung vào tương tác/giao tiếp giữa các thành phần — là đặc trưng của INTEGRATION test level ⇒ (b). Câu này cũng minh họa nguyên tắc: mọi test type đều có thể thực hiện ở mọi test level (non-functional không hề bị giới hạn ở mức hệ thống).",
     "kw_stem": [
       "running",
-      "test"
+      "test",
+      "performance"
     ],
     "kw_answer": [
-      "non-functional test during the integration"
+      "A non-functional test during the integration test level"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -4719,7 +4777,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Trong khoảng thời gian tăng cường dự án kéo dài, một tài liệu kiến ​​trúc hệ thống sẽ được gửi đến nhiều người tham gia dự án, thông báo về một cuộc đánh giá kỹ thuật ngoài kế hoạch trước đó sẽ diễn ra sau một tuần. Không có điều chỉnh nào được thực hiện đối với danh sách nhiệm vụ được giao của người tham gia. Chỉ dựa trên thông tin này, yếu tố nào sau đây dẫn đến sự thành công của việc xem xét bị BỊ THIẾU?",
     "explanation_vi": "Yếu tố thành công của review bị thiếu ở đây là THỜI GIAN CHUẨN BỊ: review đột xuất, chỉ báo trước một tuần, trong giai đoạn tăng ca căng thẳng, và khối lượng công việc được giao của người tham gia KHÔNG được điều chỉnh — nghĩa là họ không được cấp thời gian để đọc tài liệu và review cá nhân ⇒ (b). (a) không có dấu hiệu technical review là loại không phù hợp cho tài liệu kiến trúc — ngược lại rất phù hợp. (c) “đo lường để đánh giá TÁC GIẢ” không phải yếu tố thành công — syllabus còn cảnh báo KHÔNG dùng kết quả review để đánh giá cá nhân. (d) cuộc họp chưa diễn ra nên chưa thể kết luận nó được điều hành tốt hay không.",
     "kw_stem": [
-      "technical review"
+      "technical review",
+      "architecture"
     ],
     "kw_answer": [
       "Adequate time to prepare"
@@ -4829,7 +4888,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Một dòng tóm tắt defect tốt phải KHÁCH QUAN, cô đọng, nêu được bản chất failure và tác động lên các bên liên quan: (d) nói rõ giao dịch chuyển tiền thông thường làm rớt phiên khách hàng và trễ khả dụng khi kết nối lại — đủ bản chất lẫn tác động ⇒ (d). (a) chỉ là chi tiết kỹ thuật mức log, người đọc không thấy được tác động nghiệp vụ. (b) mang tính quy kết, cảm tính (“developers have introduced…”, “seriously upset”) — vi phạm nguyên tắc viết defect report trung lập, khách quan. (c) quá mơ hồ (“slow”, “flaky”), không mô tả được failure cụ thể nào.",
     "kw_stem": [
       "defect report",
-      "failure"
+      "failure",
+      "availability"
     ],
     "kw_answer": [
       "customer session"
@@ -4941,7 +5001,7 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Bảng quyết định có 3 cột: cột 1 (Account/password okay = N) → không hiển thị lịch sử bay, không cho đổi thưởng; cột 2 (Y, điểm không đủ) → hiển thị lịch sử, không cho đổi; cột 3 (Y, đủ điểm) → hiển thị và cho đổi. Bình thường mỗi cột cần tối thiểu 1 test = 3 test. Nhưng điều kiện “Account/password okay = N” của cột 1 lại gồm HAI phân vùng tương đương: (i) tài khoản không hợp lệ; (ii) tài khoản hợp lệ nhưng mật khẩu sai — nên cột 1 cần 2 test để phủ đủ phân vùng. Tổng tối thiểu = 2 + 1 + 1 = 4 ⇒ (c).",
     "kw_stem": [
       "decision table",
-      "Consider"
+      "Account/password"
     ],
     "kw_answer": [
       "4"
@@ -5050,7 +5110,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Trước phiên lập kế hoạch lặp lại, bạn đang nghiên cứu câu chuyện của người dùng và các tiêu chí chấp nhận của nó, rút ​​ra các điều kiện kiểm thử và các test case (ca kiểm thử) liên quan từ câu chuyện của người dùng, như một cách áp dụng nguyên tắc QA và kiểm thử sớm. Bạn đang áp dụng kỹ thuật kiểm tra nào?",
     "explanation_vi": "Kỹ thuật BLACK-BOX (dựa trên hành vi) suy dẫn test từ TEST BASIS như tài liệu yêu cầu, đặc tả, use case, USER STORY và acceptance criteria — đúng như hoạt động mô tả ⇒ (b). (a) white-box dựa trên phân tích kiến trúc, thiết kế chi tiết, cấu trúc bên trong hoặc mã nguồn — chưa tồn tại/không được dùng ở đây. (c) experience-based dựa trên kinh nghiệm của tester/developer/người dùng để quyết định test gì — không phải nguồn suy dẫn chính ở tình huống này. (d) error guessing là một kỹ thuật con của experience-based, càng không đúng.",
     "kw_stem": [
-      "acceptance criteria"
+      "acceptance criteria",
+      "conditions"
     ],
     "kw_answer": [
       "Black-box"
@@ -5162,7 +5223,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "TEST APPROACH (chiến lược/cách tiếp cận kiểm thử) trong test plan là nơi mô tả CÁCH kiểm thử sẽ được tiến hành — bao gồm việc tích hợp phân tích rủi ro sản phẩm vào từng iteration, cách dùng kết quả rủi ro để định hướng kiểm thử ⇒ (b). (a) scope xác định CÁI GÌ được test/không được test, không mô tả quy trình phân tích rủi ro. (c) metrics nêu số đo dùng để giám sát, không phải nơi định nghĩa quy trình. (d) quản lý cấu hình test object là chủ đề hỗ trợ khác, không liên quan.",
     "kw_stem": [
       "risk analysis",
-      "product risk"
+      "product risk",
+      "iteration"
     ],
     "kw_answer": [
       "Approach of testing"
@@ -5217,7 +5279,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Có 3 phân vùng tương đương: quá nhỏ không hợp lệ (≤ 0.4), hợp lệ (0.5 – 25.0), quá lớn không hợp lệ (≥ 25.1). Tập TỐI THIỂU phủ đủ phân vùng cần đúng 3 giá trị — mỗi phân vùng một giá trị: 0.2 (không hợp lệ thấp), 0.9 (hợp lệ), 29.5 (không hợp lệ cao) ⇒ (c). (a) chỉ 2 giá trị, bỏ sót phân vùng không-hợp-lệ-thấp. (b) phủ đủ 3 phân vùng nhưng dùng 4 giá trị biên — không TỐI THIỂU (đây là bộ giá trị của BVA 2 điểm). (d) chỉ phủ 1 phân vùng hợp lệ.",
     "kw_stem": [
       "testing",
-      "field"
+      "field",
+      "inexpensive"
     ],
     "kw_answer": [
       "0.2, 0.9, 29.5"
@@ -5382,7 +5445,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Hãy xem xét các hoạt động kiểm tra và cách truy xuất nguồn gốc có thể giúp kiểm tra như trong hình. Điều nào sau đây TỐT NHẤT phù hợp với từng hoạt động kiểm thử về cách truy xuất nguồn gốc có thể hỗ trợ hoạt động đó?",
     "explanation_vi": "(1) Chọn regression test ↔ (D) phân tích tác động của thay đổi — truy vết cho biết thay đổi chạm tới yêu cầu/test nào để chọn bộ regression. (2) Đánh giá mức độ HOÀN THÀNH việc thực thi test ↔ (B) làm cho việc kiểm thử KIỂM TOÁN ĐƯỢC (auditable) — dấu vết yêu cầu ↔ test ↔ kết quả chứng minh mọi thứ đã được chạy. (3) Xác định user story nào còn defect mở ↔ (A) tăng tính dễ hiểu của báo cáo trạng thái kiểm thử bằng cách đưa vào trạng thái của các mục test basis (user story kèm defect của nó). (4) Đánh giá số test trên mỗi yêu cầu có tương xứng mức rủi ro không ↔ (C) cung cấp thông tin đánh giá CHẤT LƯỢNG QUY TRÌNH kiểm thử. Vậy 1D, 2B, 3A, 4C ⇒ (d).",
     "kw_stem": [
-      "traceability"
+      "traceability",
+      "Consider"
     ],
     "kw_answer": [
       "1D, 2B, 3A, 4C"
@@ -5492,7 +5556,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Danh sách “thông lệ tốt về giao diện người dùng” rút từ sách đóng vai trò một CHECKLIST — tập các test condition được duyệt lần lượt trên từng màn hình/trường dữ liệu — đúng định nghĩa CHECKLIST-BASED testing ⇒ (c). (a) sai: cuốn sách chỉ là hướng dẫn tổng quát, không phải tài liệu yêu cầu/đặc tả/use case/user story của hệ thống nên không phải specification-based. (b) sai: hoạt động có danh mục định trước và duyệt tuần tự, không phải khám phá tự do theo test charter. (d) sai: các test không nhắm vào dự đoán lỗi/failure có thể xảy ra mà dựa trên hiểu biết về điều quan trọng với người dùng.",
     "kw_stem": [
       "test suite",
-      "list"
+      "list",
+      "user-interface"
     ],
     "kw_answer": [
       "Checklist-based"
@@ -5546,7 +5611,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Đối với cùng một trường đơn đặt hàng số lượng lớn trong thương mại điện tử (đơn hàng hợp lệ nhỏ nhất 0,5 đơn vị, đơn hàng hợp lệ lớn nhất 25,0 đơn vị, độ chính xác 0,1 đơn vị), giá trị nào sau đây là tập hợp các giá trị đầu vào bao gồm các giá trị biên sử dụng phân tích giá trị biên hai điểm?",
     "explanation_vi": "Ba phân vùng: không hợp lệ thấp (≤ 0.4), hợp lệ (0.5 – 25.0), không hợp lệ cao (≥ 25.1); độ chính xác 0.1. BVA 2 điểm lấy: giá trị biên của phân vùng hợp lệ và giá trị sát ngay bên kia biên — tại biên dưới: 0.4 và 0.5; tại biên trên: 25.0 và 25.1 — đúng 4 giá trị của (c) ⇒ (c). (a) không chứa giá trị biên nào (chỉ phủ phân vùng). (b) là bộ BVA 3 ĐIỂM (thêm 0.6 và 24.9 phía trong mỗi biên) — thừa so với yêu cầu 2 điểm. (d) cả 4 giá trị đều nằm trong phân vùng hợp lệ, thiếu hẳn các giá trị không hợp lệ sát biên.",
     "kw_stem": [
-      "boundary value analysis"
+      "boundary value analysis",
+      "e-commerce"
     ],
     "kw_answer": [
       "0.4, 0.5, 25.0, 25.1"
@@ -5601,7 +5667,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Phần mềm bị SỬA ĐỔI (do yêu cầu thay đổi), nên tester cần cả hai vế: kiểm tra hành vi mới/đã sửa hoạt động đúng VÀ kiểm tra các phần không đổi không bị ảnh hưởng ngoài ý muốn — tập hợp này gọi chung là CHANGE-RELATED testing (gồm confirmation testing và regression testing) ⇒ (d) là đáp án bao trùm, đầy đủ nhất. (a) hoặc (b) riêng lẻ đều chỉ là một nửa công việc. (c) functional đúng là sẽ tham gia (hành vi mới mang tính chức năng) nhưng không phản ánh được bản chất “kiểm thử do THAY ĐỔI” — trọng tâm của tình huống.",
     "kw_stem": [
       "Agile",
-      "tests"
+      "tests",
+      "appropriately"
     ],
     "kw_answer": [
       "Change-related tests"
@@ -5768,7 +5835,7 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Sơ đồ có 7 chuyển trạng thái: (T1) thẻ không hợp lệ — vòng tự quay về Waiting for customer; (T2) thẻ hợp lệ → Waiting for fuel type; (T3) hủy/timeout từ Waiting for fuel type → về đầu; (T4) bấm chọn loại xăng → Waiting for pumping; (T5) hủy/timeout từ Waiting for pumping → về đầu; (T6) khách bơm → Pumping; (T7) bơm xong/in hóa đơn → về đầu. Mỗi test phải xuất phát từ trạng thái đầu và KẾT THÚC ngay khi một chuyển đưa về trạng thái đầu, nên: Test 1 = T1; Test 2 = T2→T3; Test 3 = T2→T4→T5; Test 4 = T2→T4→T6→T7. Bốn test phủ đủ 7/7 chuyển ⇒ (a). Đáp án (b) 7 là số CHUYỂN, không phải số test; (c) 1 test không thể vì mỗi lần chạm trạng thái đầu là test phải dừng.",
     "kw_stem": [
       "state transition diagram",
-      "Consider"
+      "credit-card-only"
     ],
     "kw_answer": [
       "4"
@@ -5877,7 +5944,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn đang làm tester (kiểm thử viên) trong một nhóm Agile và đã tham gia hơn hai chục phiên sàng lọc câu chuyện người dùng với chủ sở hữu sản phẩm và nhà phát triển khi bắt đầu mỗi lần lặp. Khi các bài đánh giá trở nên hiệu quả hơn trong việc phát hiện các lỗi trong câu chuyện của người dùng và chủ sở hữu sản phẩm thành thạo hơn trong việc sửa các lỗi đó, bạn và nhóm nhận thấy rằng tốc độ của nhóm, như được hiển thị trong biểu đồ burndown của bạn, đã bắt đầu tăng lên. Lợi ích nào sau đây của kiểm thử tĩnh (static testing) có liên quan TRỰC TIẾP NHẤT đến tốc độ tăng lên của nhóm?",
     "explanation_vi": "Velocity là thước đo NĂNG SUẤT PHÁT TRIỂN của nhóm (khối lượng story hoàn thành mỗi iteration). Review user story hiệu quả giúp loại defect trong yêu cầu từ sớm, nhờ đó developer ít phải làm lại, hoàn thành nhiều story hơn — lợi ích của kiểm thử tĩnh gắn TRỰC TIẾP nhất với hiện tượng này là TĂNG NĂNG SUẤT PHÁT TRIỂN ⇒ (c). (b) và (d) đều là lợi ích có thật của kiểm thử tĩnh (giảm chi phí kiểm thử, giảm tổng chi phí chất lượng) nhưng chúng thể hiện ở CHI PHÍ, không phải ở chỉ số velocity. (a) sai hẳn — tăng tổng chi phí chất lượng không phải lợi ích.",
     "kw_stem": [
-      "static testing"
+      "static testing",
+      "participated"
     ],
     "kw_answer": [
       "development productivity"
@@ -5932,7 +6000,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Bàn phím chỉ cho nhập chữ số (không nhập được số âm), nên có 3 phân vùng: 0.0 — không có giao dịch bán; 0.1 – 50.0 — lượng bán hợp lệ; ≥ 50.1 — lượng không hợp lệ. Bộ TỐI THIỂU cần đúng 1 giá trị/phân vùng: 0.0, 20.0, 60.0 ⇒ (a). (b) thiếu phân vùng không hợp lệ (> 50.0). (c) phủ đủ nhưng dùng 2 giá trị cho phân vùng hợp lệ (0.1 và 50.0) — không tối thiểu. (d) là bộ giá trị BVA 3 điểm quanh hai biên (kèm −0.1 không thể nhập), hoàn toàn không phải bộ tối thiểu theo phân vùng.",
     "kw_stem": [
       "testing",
-      "input"
+      "input",
+      "unattended"
     ],
     "kw_answer": [
       "0.0, 20.0, 60.0"
@@ -6097,7 +6166,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Trong một cuộc đánh giá chính thức, vai trò của người tham gia điều hành cuộc họp kiểm tra là gì?",
     "explanation_vi": "Người điều hành cuộc họp review chính thức (đặc biệt là INSPECTION) là FACILITATOR — còn gọi là moderator: đảm bảo cuộc họp vận hành hiệu quả, hòa giải các quan điểm, giữ không khí thảo luận an toàn ⇒ (a). (c) sai: trong inspection, author KHÔNG được dẫn dắt cuộc họp (khác với walkthrough, nơi author là người dẫn). (b) “programmer” không phải vai trò trong quy trình review. (d) project manager có thể là “manager” quyết định tổ chức review và cấp nguồn lực, nhưng không phải người điều hành cuộc họp.",
     "kw_stem": [
-      "inspection"
+      "inspection",
+      "participant"
     ],
     "kw_answer": [
       "Facilitator"
@@ -6151,7 +6221,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây là thước đo kiểm thử phổ biến thường được sử dụng để giám sát CẢ việc chuẩn bị kiểm thử và thực hiện kiểm thử?",
     "explanation_vi": "Trạng thái test case là số đo dùng được ở CẢ HAI giai đoạn: khi CHUẨN BỊ, nó theo dõi tỷ lệ test case đã được thiết kế/hiện thực/sẵn sàng; khi THỰC THI, nó theo dõi số test đã chạy — đạt/rớt/bị chặn/bỏ qua ⇒ (a). (b) tỷ lệ tìm/sửa defect chỉ có ý nghĩa từ khi bắt đầu THỰC THI (mới phát sinh defect động). (c) tiến độ chuẩn bị môi trường chỉ thuộc giai đoạn chuẩn bị. (d) chi phí ước tính để tìm defect kế tiếp là số đo giai đoạn cuối thực thi (đánh giá điểm dừng), không dùng cho chuẩn bị.",
     "kw_stem": [
-      "test execution"
+      "test execution",
+      "preparation"
     ],
     "kw_answer": [
       "Test case status"
@@ -6260,7 +6331,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Một tiếng chuông điện thoại nhất thời khiến lập trình viên mất tập trung, khiến lập trình viên mã hóa không đúng logic để kiểm tra ranh giới trên của biến đầu vào. Sau đó, trong quá trình kiểm tra hệ thống, người kiểm tra nhận thấy rằng trường đầu vào này chấp nhận các giá trị đầu vào không hợp lệ. Logic được mã hóa không đúng để kiểm tra ranh giới trên là:",
     "explanation_vi": "Chuỗi nhân quả chuẩn: root cause/error → defect → failure. Tiếng chuông điện thoại gây phân tâm là ROOT CAUSE (điều kiện dẫn tới sai sót); hành động sai của lập trình viên trong lúc phân tâm là ERROR (sai lầm của con người); ĐOẠN LOGIC KIỂM TRA BIÊN TRÊN BỊ VIẾT SAI nằm trong mã nguồn là DEFECT — khiếm khuyết trong sản phẩm công việc ⇒ (d); còn việc trường nhập liệu CHẤP NHẬN giá trị không hợp lệ mà tester quan sát thấy khi chạy hệ thống là FAILURE.",
     "kw_stem": [
-      "system testing"
+      "system testing",
+      "momentarily"
     ],
     "kw_answer": [
       "The defect"
@@ -6315,7 +6387,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Một lợi ích của tính độc lập trong kiểm thử: tester độc lập có thể XÁC MINH, THÁCH THỨC hoặc bác bỏ các GIẢ ĐỊNH mà các bên liên quan đưa ra trong quá trình đặc tả và hiện thực hệ thống. Ở đây developer và product owner đang hiểu acceptance criterion theo hai cách khác nhau (mỗi bên mang một giả định riêng) và tester là người phát hiện, nêu vấn đề ra phiên refinement ⇒ (d). (a) “nhận diện các loại failure khác nhau” áp dụng cho kiểm thử động, không phải tình huống review yêu cầu. (b) trách nhiệm chất lượng thuộc về CẢ NHÓM, không phải lợi ích của độc lập. (c) đúng là defect được loại sớm, nhưng đó là lợi ích của KIỂM THỬ TĨNH nói chung — điểm đặc trưng cho TÍNH ĐỘC LẬP ở đây là việc chất vấn giả định.",
     "kw_stem": [
       "project",
-      "situation"
+      "situation",
+      "interpretation"
     ],
     "kw_answer": [
       "Challenging stakeholder"
@@ -6369,7 +6442,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Hãy xem xét một ứng dụng di động cho phép khách hàng truy cập và quản lý tài khoản ngân hàng của họ. Một câu chuyện của người dùng vừa được thêm vào để kiểm tra tài khoản mạng xã hội và hồ sơ ngân hàng của khách hàng để đưa ra lời chúc được cá nhân hóa vào ngày sinh nhật và các cột mốc cá nhân khác. Kỹ thuật kiểm tra nào sau đây mà LẬP TRÌNH có thể sử dụng trong quá trình kiểm tra đơn vị mã để đảm bảo bao phủ các tình huống trong đó lời chào lẽ ra phải xảy ra và trong đó lời chào KHÔNG được phép xảy ra?",
     "explanation_vi": "Yêu cầu phủ CẢ HAI nhánh của quyết định “có hiển thị lời chúc hay không” — đúng bản chất DECISION TESTING: thiết kế test đi theo các luồng điều khiển xuất phát từ điểm quyết định, bảo đảm mỗi decision outcome (true/false) đều được thực thi ⇒ (d). (a) statement testing chỉ cần chạy hết các câu lệnh — nhánh “KHÔNG chúc” có thể không chứa câu lệnh nào nên có thể đạt 100% statement mà chưa hề test trường hợp không chúc. (b) exploratory khó bảo đảm/ đo mức phủ này nếu charter không nêu rõ. (c) state transition phù hợp khi phản ứng phụ thuộc TRẠNG THÁI/LỊCH SỬ trước đó; ở đây quyết định chỉ dựa vào việc ngày hiện tại có trùng cột mốc hay không.",
     "kw_stem": [
-      "NOT"
+      "NOT",
+      "personalized"
     ],
     "kw_answer": [
       "Decision testing"
@@ -6423,7 +6497,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Một ứng dụng hàng loạt đã được sản xuất không thay đổi trong hơn hai năm. Nó chạy qua đêm mỗi tháng một lần để tạo ra các báo cáo được gửi qua email cho khách hàng. Đối với mỗi khách hàng, ứng dụng sẽ xem xét từng tài khoản và liệt kê mọi giao dịch trên tài khoản đó trong tháng trước, sử dụng cấu trúc vòng lặp lồng nhau: khách hàng (vòng ngoài), tài khoản của từng khách hàng (vòng giữa) và giao dịch của từng tài khoản (vòng trong). Một đêm nọ, ứng dụng hàng loạt chấm dứt sớm, không gửi được báo cáo qua e-mail cho một số khách hàng khi nó gặp một khách hàng có tài khoản không có giao dịch nào trong tháng trước - một tình huống rất bất thường chưa từng xảy ra trước đây. Trong khi sửa lỗi, lập trình viên yêu cầu bạn đề xuất một kỹ thuật kiểm thử có hiệu quả đối với loại lỗi này. Kỹ thuật kiểm thử nào sau đây có nhiều khả năng phát hiện được lỗi cơ bản nhất?",
     "explanation_vi": "Defect nằm ở tình huống vòng lặp trong (danh sách giao dịch) được thực thi KHÔNG LẦN NÀO. Với cấu trúc lặp: statement coverage chỉ đòi các câu lệnh TRONG thân vòng lặp được chạy — tức luôn test trường hợp “có lặp”, không bắt buộc test trường hợp “bỏ qua vòng lặp”; còn DECISION coverage yêu cầu điều kiện lặp phải nhận CẢ hai kết cục: có vào thân lặp VÀ không vào (0 lần lặp) — chính là trường hợp tài khoản không có giao dịch ⇒ (a). (c) checklist dựa trên kinh nghiệm/tri thức sẵn có, khó dẫn đến điều kiện hiếm này. (d) error guessing CÓ THỂ đoán ra nếu ai đó nghi ngờ giả định “luôn có ít nhất một giao dịch”, nhưng chỉ decision testing BẢO ĐẢM điều kiện đó được kiểm.",
     "kw_stem": [
-      "defect"
+      "defect",
+      "transactions"
     ],
     "kw_answer": [
       "Decision testing"
@@ -6535,7 +6610,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Ràng buộc: 01.002 phụ thuộc 01.001; 01.003 và 01.004 cùng phụ thuộc 01.002. Do chuỗi phụ thuộc, thứ tự bắt buộc là 01.001 → 01.002 → {01.003, 01.004}; hai test cuối cùng có cùng mức ưu tiên 1 nên chạy trước–sau đều được. (b) 01.001, 01.002, 01.004, 01.003 thỏa cả phụ thuộc lẫn ưu tiên ⇒ (b). (a) và (d) chứa test case 01.005 không tồn tại (và (d) còn bỏ sót 01.003). (c) đảo ngược hoàn toàn thứ tự phụ thuộc — chạy 01.003, 01.004 khi các test tiền đề chưa chạy.",
     "kw_stem": [
       "test execution",
-      "dependencies"
+      "dependencies",
+      "restaurant"
     ],
     "kw_answer": [
       "01.001, 01.002, 01.004, 01.003"
@@ -6590,7 +6666,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "CTFL v4.0 định nghĩa NĂM test level, trong đó mức tích hợp được tách đôi so với syllabus 2018: component testing; COMPONENT INTEGRATION testing (tích hợp giữa các component); system testing; SYSTEM INTEGRATION testing (tích hợp giữa các hệ thống, hoặc với dịch vụ/hệ thống bên ngoài); acceptance testing ⇒ (a). (b) dùng các tên không chuẩn (alpha/beta là HÌNH THỨC của acceptance testing, không phải level riêng). (c) sai vì maintenance testing không phải một test level — đó là kiểm thử thực hiện trong bối cảnh bảo trì, dùng lại các level/type sẵn có. (d) liệt kê toàn test type và cách tiếp cận, không phải level.",
     "kw_stem": [
       "lists",
-      "syllabus"
+      "syllabus",
+      "defined"
     ],
     "kw_answer": [
       "component integration testing"
@@ -6645,7 +6722,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "v4.0 chỉ rõ: trong Agile, DEFINITION OF READY (DoR) đóng vai trò ENTRY CRITERIA — tập điều kiện một user story phải thỏa để nhóm có thể BẮT ĐẦU làm/kiểm thử nó (ví dụ: có acceptance criteria rõ ràng, đã ước lượng, phụ thuộc đã xử lý); còn DEFINITION OF DONE (DoD) đóng vai trò EXIT CRITERIA — tập điều kiện để tuyên bố hạng mục HOÀN THÀNH (ví dụ: code đã review, test tự động chạy đạt, độ phủ đạt ngưỡng, tài liệu cập nhật) ⇒ (a). (b) đảo ngược. (c) burndown chart và velocity là công cụ theo dõi tiến độ, không phải tiêu chí vào/ra. (d) test charter/test log thuộc exploratory testing và ghi nhận thực thi.",
     "kw_stem": [
       "entry criteria",
-      "exit criteria"
+      "exit criteria",
+      "typically"
     ],
     "kw_answer": [
       "Ready (entry"
@@ -6700,7 +6778,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "v4.0 nêu ba chiến lược ưu tiên hóa test case: RISK-BASED — chạy trước các test phủ những RỦI RO quan trọng nhất (theo kết quả phân tích rủi ro); COVERAGE-BASED — chạy theo thứ tự đạt độ phủ nhanh nhất (mỗi test kế tiếp tăng thêm độ phủ nhiều nhất — biến thể “additional coverage”); REQUIREMENTS-BASED — chạy trước các test gắn với YÊU CẦU có độ ưu tiên cao nhất do các bên liên quan gán. Tình huống mô tả đúng requirements-based ⇒ (c). (d) “dependency-based” không phải một chiến lược trong syllabus — các phụ thuộc (kỹ thuật/logic) chỉ là RÀNG BUỘC có thể buộc điều chỉnh thứ tự ưu tiên mong muốn.",
     "kw_stem": [
       "prioritization",
-      "test case"
+      "test case",
+      "stakeholders"
     ],
     "kw_answer": [
       "Requirements-based prioritization"
@@ -6755,7 +6834,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Wideband Delphi là kỹ thuật ước lượng DỰA TRÊN ĐỒNG THUẬN của nhóm chuyên gia: mỗi người ước lượng độc lập, sau đó so sánh — thảo luận — ước lượng lại đến khi hội tụ. PLANNING POKER là biến thể của Wideband Delphi phổ biến trong Agile, dùng bộ bài (thường theo dãy Fibonacci) để mỗi thành viên ra ước lượng đồng thời rồi thảo luận các chênh lệch ⇒ (a). (b) mô tả kỹ thuật NGOẠI SUY (extrapolation) dựa trên số đo lịch sử, không phải planning poker. (c) bịa đặt — Wideband Delphi dựa trên phán đoán chuyên gia, không có “chi phí chuẩn ngành trên mỗi test case”. (d) phản tinh thần kỹ thuật: sức mạnh nằm ở TRÍ TUỆ TẬP THỂ của cả nhóm.",
     "kw_stem": [
       "test",
-      "techniques"
+      "techniques",
+      "estimation"
     ],
     "kw_answer": [
       "consensus-based estimation"
@@ -6866,7 +6946,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Rủi ro nào sau đây là rủi ro về sản phẩm? (Xem hình để biết danh sách rủi ro a–e.)",
     "explanation_vi": "Product risk là rủi ro về CHẤT LƯỢNG của sản phẩm bàn giao: (a) phần mềm giao đi dễ hỏng (failure-prone) — chất lượng sản phẩm; (b) phần mềm không thực hiện đúng chức năng dự kiến — chất lượng sản phẩm; (e) tính toàn vẹn và chất lượng dữ liệu kém — chất lượng sản phẩm. Project risk là rủi ro với NĂNG LỰC THỰC HIỆN dự án: (c) thiếu nhân sự kiểm thử — vấn đề nguồn lực; (d) môi trường kiểm thử không sẵn sàng đúng hạn — vấn đề môi trường/tiến độ. Vậy product risks = {a, b, e} ⇒ (c).",
     "kw_stem": [
-      "list"
+      "list",
+      "See"
     ],
     "kw_answer": [
       "a, b and e"
@@ -6920,7 +7001,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây KHÔNG phải là tiêu chí đầu vào điển hình?",
     "explanation_vi": "Ước lượng mật độ defect hoặc số đo độ tin cậy là các NGƯỠNG CHẤT LƯỢNG dùng làm EXIT criteria (điều kiện để kết thúc kiểm thử và đánh giá mức độ hoàn thành), không phải điều kiện để bắt đầu ⇒ (a) không phải entry criterion. Ba phương án còn lại đều là entry criteria điển hình — các điều kiện “sẵn sàng” phải thỏa trước khi bắt đầu một hoạt động/mức kiểm thử: (b) công cụ kiểm thử sẵn sàng trong môi trường; (c) môi trường kiểm thử khả dụng và sẵn sàng; (d) mã có thể kiểm thử được đã sẵn có.",
     "kw_stem": [
-      "NOT"
+      "NOT",
+      "typical"
     ],
     "kw_answer": [
       "reliability measures"
@@ -6974,7 +7056,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây TỐT NHẤT mô tả cách tiếp cận có phương pháp đối với kỹ thuật kiểm tra đoán lỗi?",
     "explanation_vi": "Cách tiếp cận CÓ PHƯƠNG PHÁP của error guessing (thường gọi là FAULT ATTACK): tester giàu kinh nghiệm lập DANH SÁCH các defect/failure có thể có, rồi thiết kế và chạy các test nhằm làm bộc lộ chúng nếu defect thật sự tồn tại trong mã ⇒ (b). (a) là mô tả của EXPLORATORY testing. (c) là CHECKLIST-BASED testing. (d) ngược bản chất — error guessing dựa trên KINH NGHIỆM (về ứng dụng đã vận hành thế nào, developer hay mắc lỗi gì, defect từng gặp ở hệ thống tương tự), không phải giao cho người thiếu kinh nghiệm đoán mò. (Xem thêm khái niệm nền của error guessing tại Câu 9 – Đề 2.)",
     "kw_stem": [
-      "error guessing"
+      "error guessing",
+      "methodical"
     ],
     "kw_answer": [
       "list"
@@ -7029,7 +7112,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "EQUIVALENCE PARTITIONING suy dẫn test từ đặc tả hành vi (phân chia miền dữ liệu thành các phân vùng được xử lý như nhau) — thuộc nhóm BLACK-BOX ⇒ (d). (a) decision coverage và (c) statement coverage là các tiêu chí ĐỘ PHỦ của kỹ thuật WHITE-BOX (dựa trên cấu trúc mã). (b) error guessing thuộc nhóm EXPERIENCE-BASED (dựa trên kinh nghiệm), là nhóm thứ ba, không phải black-box.",
     "kw_stem": [
       "test design",
-      "black-box"
+      "black-box",
+      "technique"
     ],
     "kw_answer": [
       "Equivalence partitioning"
@@ -7086,10 +7170,11 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Đoạn mã có một quyết định (If X > Y) với CẢ HAI nhánh đều chứa câu lệnh (nhánh true: Print dòng 4; nhánh false/else: Print dòng 6). Statement coverage: để thực thi được cả dòng 4 lẫn dòng 6 buộc phải chạy cả hai nhánh → tối thiểu 2 test (ví dụ X>Y và X≤Y). Decision coverage: quyết định phải nhận cả hai kết cục true/false → cũng 2 test. Vậy SC = 2, DC = 2 ⇒ (c). Lưu ý: nếu KHÔNG có nhánh else chứa lệnh thì 1 test đã đủ 100% statement (nhưng decision vẫn cần 2) — đó là bẫy của phương án (b).",
     "kw_stem": [
       "statement coverage",
-      "decision coverage"
+      "decision coverage",
+      "respectively"
     ],
     "kw_answer": [
-      "2, Decision coverage = 2"
+      "Statement coverage = 2, Decision coverage = 2"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -7140,7 +7225,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Kiểm thử beta thường được thực hiện ở đâu và bởi ai?",
     "explanation_vi": "BETA testing (field testing) là hình thức acceptance testing do KHÁCH HÀNG hoặc khách hàng tiềm năng thực hiện tại ĐỊA ĐIỂM CỦA CHÍNH HỌ, trên môi trường thực tế của họ ⇒ (b). Đối chiếu: ALPHA testing cũng do người dùng/khách hàng tiềm năng (hoặc đội độc lập) thực hiện nhưng tại ĐỊA ĐIỂM của tổ chức phát triển — đó là nội dung của phương án (d)/(c). (a) mô tả kiểm thử nội bộ bởi đội độc lập, không phải beta.",
     "kw_stem": [
-      "beta testing"
+      "beta testing",
+      "performed"
     ],
     "kw_answer": [
       "locations"
@@ -7194,7 +7280,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây có thể là lý do dẫn đến lỗi trong mã phần mềm?",
     "explanation_vi": "Defect được đưa VÀO mã do ERROR của con người, và các nguyên nhân điển hình gây error gồm: ÁP LỰC THỜI GIAN, sự mệt mỏi/mất tập trung, thiếu kinh nghiệm/kỹ năng, hiểu lầm yêu cầu, độ phức tạp của hệ thống… Vội vàng cho kịp hạn bàn giao mã đúng là áp lực thời gian ⇒ (b). (a) và (c) sai bản chất: kiểm thử kém chỉ khiến defect KHÔNG BỊ PHÁT HIỆN, chứ không TẠO RA defect trong mã. (d) ưu tiên kiểm thử tĩnh cũng không phải nguyên nhân sinh defect — kiểm thử tĩnh còn giúp phát hiện defect sớm hơn.",
     "kw_stem": [
-      "defect"
+      "defect",
+      "introducing"
     ],
     "kw_answer": [
       "tight deadline"
@@ -7248,7 +7335,9 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây KHÔNG đúng về việc kiểm tra và chất lượng?",
     "explanation_vi": "Phát biểu SAI là (c): syllabus khẳng định kiểm thử NÊN được tích hợp như MỘT TRONG các hoạt động đảm bảo chất lượng (QA) — kiểm thử đóng góp vào chất lượng, tính độc lập của kiểm thử không đồng nghĩa tách nó khỏi hệ thống QA ⇒ (c). Ba phương án còn lại đều đúng: (a) kiểm thử (được thiết kế đúng) tìm thấy ít hoặc không có defect làm tăng niềm tin vào chất lượng; (b) test được thiết kế tốt và ĐẠT sẽ giảm mức rủi ro tổng thể của hệ thống; (d) phân tích nguyên nhân gốc defect của các dự án khác giúp cải tiến quy trình (bài học kinh nghiệm — một phần của QA).",
     "kw_stem": [
-      "NOT"
+      "NOT",
+      "quality",
+      "regarding"
     ],
     "kw_answer": [
       "quality assurance"
@@ -7360,7 +7449,7 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Mã có hai quyết định lồng nhau: D1 — thanh toán bằng tiền mặt? (2 kết cục); D2 — là Việt Nam Đồng? (2 kết cục, chỉ đạt tới được khi D1 = true). Để phủ decision coverage: cần D2 = true và D2 = false → 2 test đều phải có D1 = true (tiền mặt-VND: “Accept”; tiền mặt-ngoại tệ: “Exchange”); cộng thêm 1 test D1 = false (thanh toán thẻ: “Pay by Credit Card”). Không thể ít hơn vì hai kết cục của D2 buộc phải nằm ở hai test khác nhau và cả hai đều chưa phủ được D1 = false. Tối thiểu = 3 ⇒ (b).",
     "kw_stem": [
       "decision coverage",
-      "payment"
+      "handling"
     ],
     "kw_answer": [
       "3"
@@ -7414,7 +7503,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây KHÔNG đúng về các số liệu cần được thu thập trong và khi kết thúc cấp độ kiểm tra để đánh giá quá trình kiểm tra?",
     "explanation_vi": "Theo syllabus, số đo được thu thập trong và cuối mỗi test level nhằm đánh giá BA khía cạnh: (1) sự PHÙ HỢP của các MỤC TIÊU kiểm thử đặt ra cho level đó; (2) sự PHÙ HỢP của CÁCH TIẾP CẬN kiểm thử đã dùng; (3) HIỆU QUẢ của việc kiểm thử so với mục tiêu. Phương án (d) — “đánh giá mức độ tester dự đoán defect dựa trên kinh nghiệm” — không thuộc danh sách này và cũng đi ngược nguyên tắc không dùng số đo kiểm thử để đánh giá cá nhân ⇒ (d).",
     "kw_stem": [
-      "NOT"
+      "NOT",
+      "collected"
     ],
     "kw_answer": [
       "testers anticipated"
@@ -7523,7 +7613,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Một ứng dụng phần mềm đã không chính xác khi giảm giá 50% cho tổng số lần mua hàng của khách hàng khi số tiền mua vượt quá 100 USD. Thông qua một cuộc kiểm toán, người ta đã phát hiện ra rằng mức chiết khấu lẽ ra chỉ là 5%. Phân tích nguyên nhân gốc rễ đã phát hiện ra rằng các yêu cầu đã nêu sai 50% thay vì 5% trong trường hợp này. Phát biểu nào sau đây là đúng?",
     "explanation_vi": "Chuỗi nhân quả: ROOT CAUSE (lý do khiến người viết yêu cầu ghi nhầm 50% thay vì 5% — ví dụ thiếu hiểu biết nghiệp vụ, thiếu review) → DEFECT (con số 50% sai trong TÀI LIỆU YÊU CẦU, được cài vào mã đúng theo yêu cầu sai) → EFFECT/FAILURE (khách hàng nhận chiết khấu sai khi hệ thống vận hành). Vậy chiết khấu sai cho khách là HẬU QUẢ, còn nguyên nhân dẫn đến lỗi trong yêu cầu là ROOT CAUSE ⇒ (c). (a) gọi nhầm hậu quả là root cause. (b) sai: mã cài đúng theo yêu cầu — defect nằm ở YÊU CẦU, không phải code. (d) đảo ngược: yêu cầu sai là DEFECT chứ không phải effect.",
     "kw_stem": [
-      "root cause"
+      "root cause",
+      "incorrectly"
     ],
     "kw_answer": [
       "customer discount"
@@ -7577,7 +7668,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây liên quan đến hoạt động “sửa chữa và báo cáo” điển hình của một cuộc rà soát chính thức?",
     "explanation_vi": "Hoạt động FIXING AND REPORTING của quy trình review gồm: tạo defect report cho các phát hiện cần sửa, author sửa defect, TRAO ĐỔI defect với người/nhóm sở hữu sản phẩm liên quan, GHI NHẬN TRẠNG THÁI CẬP NHẬT của defect (trong review chính thức), thu thập số đo, kiểm tra exit criteria và chấp nhận work product khi đạt ⇒ (a). Các phương án còn lại thuộc hoạt động khác: (b) và (c) thuộc ISSUE COMMUNICATION AND ANALYSIS (trao đổi, phân tích issue, gán chủ sở hữu và trạng thái); (d) thuộc INDIVIDUAL REVIEW (ghi nhận defect tiềm ẩn, khuyến nghị, câu hỏi khi review cá nhân).",
     "kw_stem": [
-      "fixing and reporting"
+      "fixing and reporting",
+      "relates"
     ],
     "kw_answer": [
       "formal reviews"
@@ -7631,7 +7723,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây KHÔNG phải là rủi ro khi sử dụng các công cụ kiểm tra?",
     "explanation_vi": "“Tính nhất quán và khả năng lặp lại cao hơn” là LỢI ÍCH của việc dùng công cụ (công cụ thực hiện cùng thao tác theo cùng cách mỗi lần chạy), không phải rủi ro ⇒ (c). Ba phương án còn lại đều là rủi ro điển hình được syllabus liệt kê: (a) đánh giá thấp thời gian/chi phí/công sức để đạt lợi ích đáng kể và BỀN VỮNG; (b) kỳ vọng phi thực tế về công cụ (xem công cụ là “thuốc tiên”); (d) sao nhãng việc quản lý phiên bản các test asset trong công cụ.",
     "kw_stem": [
-      "NOT"
+      "NOT",
+      "tools"
     ],
     "kw_answer": [
       "Greater consistency"
@@ -7740,7 +7833,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây mô tả các kỹ thuật thiết kế ca kiểm thử dựa trên cấu trúc?",
     "explanation_vi": "Kỹ thuật STRUCTURE-BASED (white-box) suy dẫn test một cách hệ thống từ CẤU TRÚC BÊN TRONG của test object — mã nguồn đã bàn giao, kiến trúc, thiết kế chi tiết ⇒ (c). (a) “từ mô hình của hệ thống” mô tả các kỹ thuật SPECIFICATION-BASED/black-box (mô hình hình thức hoặc phi hình thức của hành vi). (b) và (d) “từ kinh nghiệm của tester/developer” mô tả nhóm EXPERIENCE-BASED.",
     "kw_stem": [
-      "test case"
+      "test case",
+      "structure-based"
     ],
     "kw_answer": [
       "delivered code"
@@ -7794,7 +7888,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Công cụ nào sau đây cần thiết cho việc lưu trữ và quản lý phiên bản của phần mềm kiểm tra và phần mềm liên quan, đặc biệt khi định cấu hình nhiều môi trường phần cứng/phần mềm (về phiên bản hệ điều hành, trình biên dịch, trình duyệt)?",
     "explanation_vi": "Công cụ QUẢN LÝ CẤU HÌNH (configuration management) lưu trữ và quản lý PHIÊN BẢN của testware cùng các phần mềm liên quan — đặc biệt cần thiết khi phải duy trì nhiều cấu hình môi trường phần cứng/phần mềm khác nhau (phiên bản hệ điều hành, trình biên dịch, trình duyệt…), bảo đảm truy vết được test nào chạy trên phiên bản/cấu hình nào ⇒ (d). (a) test management tool quản lý test case/tiến độ/báo cáo; (b) requirements management tool quản lý yêu cầu và truy vết; (c) incident (defect) management tool quản lý vòng đời defect — đều không đảm nhiệm quản lý phiên bản đa môi trường.",
     "kw_stem": [
-      "testware"
+      "testware",
+      "hardware/software"
     ],
     "kw_answer": [
       "Configuration management tools"
@@ -7960,7 +8055,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "(A) ĐÚNG: technical review tập trung đạt ĐỒNG THUẬN về nội dung KỸ THUẬT của chính tài liệu; việc đối chiếu chặt chẽ với tài liệu cấp cao hơn/tài liệu liên quan bằng rules và checklist là đặc trưng của INSPECTION, nên technical review ít chú trọng khía cạnh đó hơn. (C) ĐÚNG: các bước tiến hành (lập kế hoạch, review cá nhân, họp, sửa chữa, theo dõi) về cơ bản giống inspection, nhưng MỤC TIÊU khác — thảo luận, ra quyết định kỹ thuật, đánh giá phương án thay vì quy trình phát hiện defect chính thức tối đa. (B) SAI: technical review không có bước kiểm tra entry chính thức là do quy trình ÍT HÌNH THỨC HƠN inspection, chứ không phải “vì tài liệu chưa sẵn sàng” — lý do nêu ra là ngụy biện. Vậy A, C đúng; B sai ⇒ (d).",
     "kw_stem": [
       "technical review",
-      "inspection"
+      "inspection",
+      "higher-level"
     ],
     "kw_answer": [
       "A and C are true; B is false"
@@ -8236,7 +8332,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "V-model định nghĩa các TEST LEVEL gắn với từng giai đoạn phát triển: COMPONENT testing (ứng với thiết kế chi tiết), integration testing (ứng với thiết kế kiến trúc), system testing (ứng với đặc tả hệ thống) và acceptance testing (ứng với yêu cầu). Trong các phương án chỉ có component testing là một test level của V-model ⇒ (d). (a), (b), (c) đều là NHÓM KỸ THUẬT thiết kế test (white-box, black-box, experience-based) — chúng phân loại CÁCH suy dẫn test, không phải các mức kiểm thử của mô hình vòng đời.",
     "kw_stem": [
       "test",
-      "V-model"
+      "V-model",
+      "levels"
     ],
     "kw_answer": [
       "Component testing"
@@ -8348,7 +8445,7 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Mã có BA quyết định ĐỘC LẬP, tuần tự (không else): D1: Time < 12; D2: Time > 12; D3: Time = 12. Ba điều kiện này loại trừ lẫn nhau — với một giá trị Time bất kỳ, đúng MỘT quyết định nhận true và hai quyết định kia nhận false. Muốn D1 = true cần một test Time < 12 (vd 11); muốn D2 = true cần một test Time > 12 (vd 13); muốn D3 = true cần một test Time = 12 — ba kết cục true bắt buộc nằm ở BA test khác nhau. Với đúng 3 test đó, mỗi quyết định cũng đã nhận đủ kết cục false từ hai test còn lại → 100% decision coverage với tối thiểu 3 test ⇒ (c).",
     "kw_stem": [
       "decision coverage",
-      "three"
+      "if-statements"
     ],
     "kw_answer": [
       "3"
@@ -8404,7 +8501,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Kiểm tra đoạn mã trong hình (một khối IF Tuổi > 18 chứa IF Giới tính = “Nam” … ELSE …, theo sau là một IF CustomerCountry <> “Việt Nam” … ELSE … riêng biệt). Cần ít nhất bao nhiêu test case (ca kiểm thử) để bao quát phạm vi quyết định?",
     "explanation_vi": "Có ba quyết định: D1 (Age > 18) — 2 kết cục; D2 (Gender = “Male”) — lồng bên trong nhánh true của D1, 2 kết cục; D3 (Country ≠ “Vietnam”) — độc lập phía sau, 2 kết cục. Hai kết cục của D2 buộc phải nằm ở hai test khác nhau và CẢ HAI đều cần D1 = true; thêm ít nhất một test D1 = false. Ba test đủ dùng, ví dụ: T1 (Age 25, Male, nước ngoài) → D1=T, D2=T, D3=T; T2 (Age 30, Female, Việt Nam) → D1=T, D2=F, D3=F; T3 (Age 15, bất kỳ, bất kỳ) → D1=F, D3 đã đủ hai kết cục từ T1/T2. Tối thiểu = 3 ⇒ (b).",
     "kw_stem": [
-      "decision coverage"
+      "decision coverage",
+      "CustomerCountry"
     ],
     "kw_answer": [
       "3 test cases"
@@ -8460,7 +8558,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây là đặc trưng nhất của kiểm thử dựa trên cấu trúc (hộp trắng)? (Xem hình để biết các câu (i)–(iv).)",
     "explanation_vi": "(i) “Thông tin về CÁCH PHẦN MỀM ĐƯỢC XÂY DỰNG được dùng để suy dẫn test case” — đúng bản chất white-box (dựa trên cấu trúc/mã). (ii) “Có thể ĐO statement coverage và/hoặc decision coverage cho các test case hiện có” — đúng: độ phủ cấu trúc là thước đo đặc trưng của white-box, kể cả để đánh giá bộ test được thiết kế bằng kỹ thuật khác. (iii) “Kiến thức và kinh nghiệm của con người được dùng để suy dẫn test” — đặc trưng của EXPERIENCE- BASED. (iv) “Test được suy dẫn từ MÔ HÌNH hoặc ĐẶC TẢ của hệ thống” — đặc trưng của SPECIFICATION-BASED (black-box). Vậy (i) và (ii) ⇒ (d).",
     "kw_stem": [
-      "white-box"
+      "white-box",
+      "characteristic"
     ],
     "kw_answer": [
       "(i) and (ii)"
@@ -8678,7 +8777,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Theo CTFL v4.0, phân tích rủi ro bao gồm hai hoạt động chính. Cặp nào sau đây đúng?",
     "explanation_vi": "v4.0 tách bạch: RISK ANALYSIS (phân tích rủi ro) = RISK IDENTIFICATION (nhận diện rủi ro — tạo danh sách rủi ro bằng brainstorming, workshop, phỏng vấn, phân tích nhân–quả…) + RISK ASSESSMENT (đánh giá rủi ro — phân loại, xác định likelihood và impact, tính risk level, xếp ưu tiên và đề xuất cách xử lý) ⇒ (b). Còn RISK CONTROL (kiểm soát rủi ro) gồm risk mitigation (giảm thiểu) và risk monitoring (giám sát) — đó là nội dung của phương án (a), thuộc bước SAU phân tích. (c) là hai lựa chọn đáp ứng rủi ro; (d) không phải thuật ngữ của syllabus.",
     "kw_stem": [
-      "risk analysis"
+      "risk analysis",
+      "consists"
     ],
     "kw_answer": [
       "risk assessment"
@@ -8734,7 +8834,7 @@ window.ISTQB_QUESTIONS = [
     "kw_stem": [
       "project",
       "technique",
-      "estimates"
+      "organization's"
     ],
     "kw_answer": [
       "Estimation based on ratios"
@@ -8844,7 +8944,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "v4.0 xếp GIAO TIẾP vào nhóm kỹ năng thiết yếu của tester và nêu rõ cách truyền đạt thông tin “tiêu cực” (defect, kết quả xấu): trình bày SỰ VIỆC khách quan, xem defect là lời phê bình đối với SẢN PHẨM CÔNG VIỆC chứ không phải đối với TÁC GIẢ; bắt đầu bằng tinh thần hợp tác thay vì đối đầu; nhấn mạnh LỢI ÍCH của việc tìm ra defect (sản phẩm tốt hơn, tiết kiệm chi phí về sau) ⇒ (a). (b) né giao tiếp trực tiếp đi ngược tinh thần cộng tác. (c) làm mềm đến mức sai lệch sự thật vi phạm tính khách quan. (d) leo thang mọi defect lên quản lý cấp cao phá hoại quan hệ làm việc.",
     "kw_stem": [
       "According",
-      "stakeholders"
+      "stakeholders",
+      "communicate"
     ],
     "kw_answer": [
       "communicate defects"
@@ -8953,7 +9054,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Khác biệt CĂN BẢN nằm ở TEST BASIS và góc nhìn: system testing xác minh hệ thống so với ĐẶC TẢ — tức theo cách đội phát triển/tổ chức phát triển diễn giải yêu cầu; acceptance testing đánh giá hệ thống theo NHU CẦU, KỲ VỌNG và cách hiểu của KHÁCH HÀNG/NGƯỜI DÙNG (nghiệp vụ thực tế, tiêu chí chấp nhận) để ra quyết định chấp nhận ⇒ (b). (a) chỉ là khác biệt về môi trường, không phải bản chất (system testing cũng nên chạy trên môi trường giống production). (c) sai: CẢ HAI mức đều kiểm cả chức năng lẫn phi chức năng. (d) sai hoàn toàn — acceptance không phải regression của system testing.",
     "kw_stem": [
       "acceptance testing",
-      "system testing"
+      "system testing",
+      "alternatives"
     ],
     "kw_answer": [
       "developers' interpretation"
@@ -9007,7 +9109,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây là sự khác biệt giữa nội dung của đặc tả ca kiểm thử và đặc tả quy trình kiểm thử?",
     "explanation_vi": "TEST CASE specification mô tả TỪNG test case: điều kiện tiên quyết, đầu vào, hành động và KẾT QUẢ MONG ĐỢI; còn TEST PROCEDURE specification mô tả TRÌNH TỰ HÀNH ĐỘNG để thực thi test — thứ tự các bước, thứ tự chạy các test case (kể cả thủ công lẫn tự động) ⇒ (d). (a) sai: test procedure áp dụng cho cả thực thi thủ công; kịch bản tự động (test script) chỉ là dạng “test procedure bằng ngôn ngữ máy”. (b) sai: hai khái niệm khác nhau rõ ràng. (c) gán nhầm đặc điểm của procedure cho test case.",
     "kw_stem": [
-      "test case"
+      "test case",
+      "specification"
     ],
     "kw_answer": [
       "procedure specification specifies"
@@ -9117,7 +9220,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Ưu tiên số một của dự án là GIỮ ĐÚNG NGÀY hoàn thành thực thi kiểm thử (trễ là bị phạt). Lợi ích của kỹ thuật tĩnh đánh trúng mối quan tâm đó là GIẢM CHI PHÍ VÀ THỜI GIAN KIỂM THỬ: defect bị loại từ sớm qua review/phân tích tĩnh khiến giai đoạn kiểm thử động ít failure hơn, ít vòng sửa–test lại hơn, do đó thực thi kiểm thử nhanh hơn và dễ về đích đúng hạn ⇒ (d). (a) và (b) là lợi ích có thật nhưng gián tiếp với mục tiêu “đúng ngày thực thi kiểm thử”. (c) giảm chi phí hỗ trợ SAU PHÁT HÀNH — xảy ra sau ngày bàn giao nên không thuyết phục được ban quản lý đang lo về deadline.",
     "kw_stem": [
       "test execution",
-      "priority"
+      "priority",
+      "completion"
     ],
     "kw_answer": [
       "Reduced testing cost and time"
@@ -9174,7 +9278,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Ràng buộc phụ thuộc: 4←1, 3←4, 8←3, 9←3, 10←9, 6←5, 7←2. Ưu tiên: High = 3, 5, 7, 10; Medium = 2, 4, 6, 8, 9; Low = 1. Kiểm từng phương án: (a) chạy 3 đầu tiên nhưng 3 phụ thuộc 4 (chưa chạy) — vi phạm. (b) chạy 7 khi 2 chưa chạy, chạy 4 khi 1 chưa chạy — vi phạm. (c) chạy 6 khi 5 chưa chạy — vi phạm. (d) 1→4→3 (thỏa chuỗi tiền đề của test High số 3), 5 (High), 2→7 (mở khóa test High số 7), 9→10 (mở khóa test High số 10), rồi 6, 8 (Medium) — mọi phụ thuộc đều thỏa và các test High được chạy sớm nhất có thể sau tiền đề của chúng ⇒ (d). Test Low số 1 buộc phải chạy đầu vì là gốc của chuỗi 1→4→3→{8, 9→10}.",
     "kw_stem": [
       "test execution",
-      "dependencies"
+      "dependencies",
+      "prioritisation"
     ],
     "kw_answer": [
       "1, 4, 3, 5, 2, 7, 9, 10, 6, 8"
@@ -9228,7 +9333,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây được bao gồm như một phần của kiểm thử tĩnh (static testing)?",
     "explanation_vi": "Kiểm thử tĩnh gồm hai nhánh: REVIEW các work product (inspection, walkthrough, technical review, informal review — do con người xem xét) và STATIC ANALYSIS (phân tích các sản phẩm phần mềm bằng CÔNG CỤ, không thực thi mã) ⇒ (a) gói đúng cả hai nhánh. (b) chứa “execution of the software” — thực thi là kiểm thử ĐỘNG. (c) “so sánh kết quả mong đợi với thực tế” chỉ tồn tại khi CHẠY phần mềm — thuộc kiểm thử động. (d) “simulation” là chạy mô phỏng (động) và “defect tracking” là hoạt động quản lý defect, không phải kiểm thử tĩnh.",
     "kw_stem": [
-      "static testing"
+      "static testing",
+      "included"
     ],
     "kw_answer": [
       "Inspection"
@@ -9282,7 +9388,9 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Lựa chọn thay thế nào sau đây mô tả chính xác việc kiểm thử hệ thống?",
     "explanation_vi": "System testing quan tâm đến HÀNH VI TOÀN HỆ THỐNG end-to-end và bao gồm CẢ kiểm thử chức năng LẪN phi chức năng (hiệu năng, độ tin cậy, usability…) ⇒ (c). (a) và (b) đều cắt xén phạm vi sai — đặc tính phi chức năng phải được KIỂM THỬ ĐỘNG ở mức hệ thống chứ không thể chỉ “xác nhận qua review”. (d) quá hẹp: test basis của system testing còn gồm use case, quy trình nghiệp vụ, đặc tả rủi ro…, và tester giỏi còn phát hiện cả hành vi ngoài đặc tả (yêu cầu ngầm định).",
     "kw_stem": [
-      "system testing"
+      "system testing",
+      "alternatives",
+      "correctly"
     ],
     "kw_answer": [
       "functional as"
@@ -9391,7 +9499,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "KHÔNG THỂ tìm thấy lỗi nào sau đây bằng kỹ thuật kiểm thử dựa trên cấu trúc (hộp trắng)? (A) Bộ nhớ bị rò rỉ; (B) Cấu trúc dữ liệu được sử dụng trước khi khởi tạo; (C) Các tính năng chỉ được triển khai một phần; (D) Chia cho số 0.",
     "explanation_vi": "Kỹ thuật structure-based suy dẫn test từ MÃ ĐÃ CÓ — chúng chỉ kiểm được những gì ĐÃ ĐƯỢC HIỆN THỰC. Tính năng mới hiện thực MỘT PHẦN nghĩa là phần còn thiếu KHÔNG TỒN TẠI trong mã: không có câu lệnh/nhánh nào để phủ, nên độ phủ cấu trúc dù đạt 100% cũng không phát hiện được sự THIẾU HỤT so với đặc tả — loại defect “omission” này chỉ lộ ra khi so với test basis (kỹ thuật black-box) ⇒ (c). Ngược lại, (A) rò rỉ bộ nhớ, (B) dùng cấu trúc dữ liệu trước khi khởi tạo, (D) chia cho 0 đều nằm TRONG mã hiện có — các test white-box thực thi đủ đường đi có thể kích hoạt/phát hiện chúng (kết hợp công cụ phân tích).",
     "kw_stem": [
-      "white-box"
+      "white-box",
+      "initialization"
     ],
     "kw_answer": [
       "C"
@@ -9445,7 +9554,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây là ví dụ về nhiệm vụ liên quan NHẤT đến hoạt động thiết kế kiểm thử?",
     "explanation_vi": "TEST DESIGN trả lời câu hỏi “test THẾ NÀO”: cụ thể hóa test condition thành test case, xác định test data cần thiết, THIẾT KẾ MÔI TRƯỜNG kiểm thử và NHẬN DIỆN HẠ TẦNG, CÔNG CỤ cần dùng (bao gồm công cụ thực thi và tự động hóa) ⇒ (c). (a) NẠP dữ liệu vào môi trường là việc của TEST IMPLEMENTATION (chuẩn bị mọi thứ sẵn sàng để chạy). (b) cập nhật lịch dự án là việc quản lý dự án. (d) ghi nhận trạng thái test case hằng ngày phục vụ báo cáo thuộc TEST MONITORING.",
     "kw_stem": [
-      "test design"
+      "test design",
+      "associated"
     ],
     "kw_answer": [
       "test automation"
@@ -9500,7 +9610,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Phát biểu SAI là (d): nó gán cho REGULATION acceptance testing định nghĩa của USER acceptance testing. Regulation (regulatory/contract & regulation) acceptance testing kiểm tra sự TUÂN THỦ các QUY ĐỊNH bắt buộc — của chính phủ, pháp luật, an toàn — đúng như phương án (e) mô tả ⇒ (d). Các phương án còn lại đều đúng: (a) site acceptance (một dạng operational/site AT) xác nhận hệ thống — gồm cả phần cứng lẫn phần mềm — đáp ứng nhu cầu và khớp quy trình nghiệp vụ tại nơi triển khai; (b) là định nghĩa chuẩn của acceptance testing; (c) UAT xác nhận “fitness for use” từ góc nhìn nghiệp vụ của người dùng. (Câu này có 5 phương án a–e theo đề gốc.)",
     "kw_stem": [
       "acceptance testing",
-      "NOT"
+      "NOT",
+      "descriptions"
     ],
     "kw_answer": [
       "Regulation acceptance"
@@ -9609,7 +9720,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Khi nào nên sử dụng kiểm thử cấu trúc (hộp trắng)?",
     "explanation_vi": "Kỹ thuật cấu trúc áp dụng được ở MỌI test level (statement/decision coverage ở component; phủ luồng gọi giữa module ở integration; phủ menu/luồng nghiệp vụ ở system…), nhưng vai trò TỐT NHẤT của chúng là BỔ SUNG SAU các kỹ thuật specification-based: sau khi thiết kế test từ đặc tả, dùng số đo độ phủ cấu trúc để phát hiện phần mã CHƯA được test rồi thiết kế thêm test — vì tự thân cấu trúc mã không cho biết kết quả mong đợi ⇒ (b). Các phương án còn lại đều giới hạn sai phạm vi (“chỉ/chủ yếu/bắt buộc ở một mức”). (Tham khảo thêm Câu 28 – Đề 2 về việc mọi loại kiểm thử dùng được ở mọi mức, và Câu bổ sung 10 – Đề 3 về giá trị của white-box.)",
     "kw_stem": [
-      "white-box"
+      "white-box",
+      "structural"
     ],
     "kw_answer": [
       "specification-based techniques"
@@ -9775,7 +9887,9 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Lựa chọn thay thế nào sau đây mô tả quản lý sự cố KHÔNG chính xác?",
     "explanation_vi": "“Định nghĩa và hiện thực YÊU CẦU PHẦN MỀM MỚI” thuộc quy trình QUẢN LÝ THAY ĐỔI/phát triển yêu cầu — hoàn toàn nằm ngoài incident (defect) management ⇒ (c) là phát biểu sai. Ba phương án còn lại mô tả đúng: (a) dữ liệu incident cung cấp SỐ ĐO phản ánh chất lượng sản phẩm (mật độ defect, xu hướng tìm/sửa); (b) muốn quản lý được thì mọi vấn đề/fault/failure phải được GHI NHẬN (đăng ký) với đầy đủ thông tin; (d) quy trình xử lý incident bao gồm phân tích và ĐỀ XUẤT phương án sửa fault (hoặc các cách xử lý khác), theo dõi đến khi đóng.",
     "kw_stem": [
-      "NOT"
+      "NOT",
+      "alternatives",
+      "management"
     ],
     "kw_answer": [
       "software requirements"
@@ -9939,7 +10053,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Báo cáo tổng kết kiểm thử TƯỜNG THUẬT và ĐÁNH GIÁ những gì đã/chưa làm: rủi ro gắn với các defect chưa xử lý (a), phạm vi không được kiểm thử kèm lý do (b), bài học kinh nghiệm cho dự án tương lai (d) — đều là nội dung điển hình. Còn việc PHÂN TÍCH LỢI ÍCH KINH TẾ của việc tiếp tục kiểm thử quá ngày kế hoạch (c) là một phân tích quyết định quản lý (bài toán chi phí – lợi ích, thuộc quản trị dự án/quyết định release), không phải nội dung chuẩn của test summary report ⇒ (c). (Đối chiếu Câu 18 phía trên: tiêu chí đạt/rớt cũng không thuộc báo cáo — nó thuộc test plan.)",
     "kw_stem": [
       "test summary report",
-      "NOT"
+      "NOT",
+      "typically"
     ],
     "kw_answer": [
       "continuing testing"
@@ -9993,7 +10108,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây là cách quản lý cấu hình hỗ trợ kiểm thử?",
     "explanation_vi": "Quản lý cấu hình bảo đảm mọi item (test object, test basis, testware) được ĐỊNH DANH DUY NHẤT, kiểm soát phiên bản, ghi nhận thay đổi và truy vết lẫn nhau — nhờ đó biết CHÍNH XÁC phiên bản nào đã được test bằng bộ test phiên bản nào, tái lập được kết quả ⇒ (c). (a) hoang đường — CM không định vị defect. (b) phủ nhận sạch trơn vai trò của CM. (d) CM không bảo đảm mã đã được unit test — đó là việc của quy trình kiểm thử/entry criteria (CM chỉ có thể lưu bằng chứng). (Tham khảo Câu 21 – Đề 4 về công cụ CM và Câu 27 – Đề 3 về hậu quả khi CM lỏng lẻo.)",
     "kw_stem": [
-      "configuration management"
+      "configuration management",
+      "way"
     ],
     "kw_answer": [
       "tested item"
@@ -10106,7 +10222,7 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Các câu lệnh cần phủ: CustomerPotential := 1.000 (cần Age > 18); ProductSet := \"Technique\" (cần Age > 18 VÀ Male); ProductSet := \"Clothes\" (cần Age > 18 VÀ không Male); International := \"No\" (cần Country = Vietnam); International := \"Yes\" (cần Country ≠ Vietnam). Hai lệnh gán ProductSet loại trừ nhau nên tối thiểu phải 2 test; và 2 test là ĐỦ, ví dụ: T1 (Age 25, Male, Vietnam) phủ CustomerPotential + \"Technique\" + \"No\"; T2 (Age 30, Female, Nhật) phủ \"Clothes\" + \"Yes\" ⇒ (b). Lưu ý: 100% STATEMENT không đòi Age ≤ 18 (nhánh false của IF không chứa câu lệnh) — đó là điểm khác với decision coverage (Câu 35 – Đề 4 dùng đoạn mã tương tự cần 3 test cho decision).",
     "kw_stem": [
       "statement coverage",
-      "block"
+      "containing"
     ],
     "kw_answer": [
       "2"
@@ -10162,7 +10278,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bảng quyết định trong hình phản ánh cơ cấu định giá của câu lạc bộ gôn đối với phí đánh gôn và tiền thuê xe buggy/xe đẩy. Kết quả mong đợi của mỗi test case (ca kiểm thử) sau đây là gì? TC1 – Paul không phải là thành viên chính thức, là chủ Thẻ khách hàng thân thiết và yêu cầu chơi 18 lỗ bằng xe buggy/xe đẩy. TC2 – Cheryl không phải là thành viên chính thức, không có Thẻ khách hàng thân thiết và yêu cầu chơi 9 lỗ bằng xe buggy/xe đẩy.",
     "explanation_vi": "TC1 (không phải hội viên đầy đủ, CÓ Loyalty Card, 18 hố, yêu cầu buggy) khớp RULE 3: phí sân £18 + buggy được phép với giá £5 → tổng £23 gồm cả thuê buggy. TC2 (không hội viên, KHÔNG Loyalty Card, 9 hố, yêu cầu buggy) khớp RULE 7 (điều kiện buggy là “don't care”): phí sân £16, nhưng hành động “Buggy/Cart allowed” = N → KHÔNG được thuê buggy → tổng chỉ £16. Vậy TC1 = £23 có buggy, TC2 = £16 không buggy ⇒ (d). Bẫy của (a): dùng phí £18 nhưng quên cộng £5 buggy; của (c): tưởng khách không thẻ vẫn được thuê buggy.",
     "kw_stem": [
-      "decision table"
+      "decision table",
+      "buggy/cart"
     ],
     "kw_answer": [
       "TC1 – £23 total charge including buggy hire; TC2 – £16 total charge but no buggy allowed"
@@ -10216,7 +10333,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Nỗ lực kiểm tra có thể phụ thuộc vào một số yếu tố. Điều nào sau đây có khả năng ảnh hưởng nhất đến lượng nỗ lực cần thiết?",
     "explanation_vi": "Các nhóm yếu tố ảnh hưởng công sức kiểm thử: đặc điểm SẢN PHẨM (độ phức tạp, chất lượng đặc tả, yêu cầu chất lượng), đặc điểm QUY TRÌNH phát triển, đặc điểm CON NGƯỜI, và KẾT QUẢ KIỂM THỬ — trong đó SỐ LƯỢNG DEFECT dự kiến và KHỐI LƯỢNG LÀM LẠI (rework) tác động trực tiếp và mạnh nhất: càng nhiều defect thì càng nhiều chu kỳ báo lỗi – sửa – confirmation test – regression test ⇒ (a). (b) trách nhiệm rõ ràng là yếu tố quy trình giúp GIẢM lãng phí chứ không quyết định khối lượng; (c) tỷ lệ dev:tester ảnh hưởng tiến độ/phân bổ chứ không phải tổng effort cần thiết; (d) công cụ lập lịch của PM hầu như không đổi công sức kiểm thử.",
     "kw_stem": [
-      "impact"
+      "impact",
+      "required"
     ],
     "kw_answer": [
       "rework required"
@@ -10380,7 +10498,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Phương án nào CHỈ chứa các khiếm khuyết có thể được phát hiện bằng phân tích tĩnh?",
     "explanation_vi": "Các defect ĐIỂN HÌNH mà static analysis (phân tích mã không thực thi) phát hiện: vi phạm chuẩn lập trình, tham chiếu biến có giá trị chưa xác định, mã chết/không thể đạt tới, lỗ hổng bảo mật, biến khai báo nhưng không dùng, giao diện không nhất quán giữa các module, cấu trúc quá phức tạp — phương án (b) chỉ gồm các mục thuộc danh sách này ⇒ (b). Các phương án còn lại đều lẫn defect chỉ bộc lộ khi CHẠY chương trình với các luồng song song: DEADLOCK và RACE CONDITION là vấn đề thời-gian-thực-thi, cần kiểm thử động/phân tích động để phát hiện — (a) chứa race conditions, (c) chứa deadlocks, (d) chứa cả hai.",
     "kw_stem": [
-      "static analysis"
+      "static analysis",
+      "alternative"
     ],
     "kw_answer": [
       "coding standards"
@@ -10490,7 +10609,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Kiểm thử theo hướng rủi ro (risk-based testing) dùng kết quả PHÂN TÍCH RỦI RO SẢN PHẨM để định hướng gần như mọi quyết định kiểm thử: xác định PHẠM VI và MỨC ĐỘ KỸ LƯỠNG của kiểm thử (vùng rủi ro cao test sâu hơn), lựa chọn TEST LEVEL và TEST TYPE cần thực hiện, chọn KỸ THUẬT và MỨC ĐỘ PHỦ, ƯU TIÊN HÓA test case (rủi ro cao chạy trước), và cả việc đề xuất các hoạt động ngoài kiểm thử để giảm rủi ro ⇒ (b). (a), (d) thu hẹp vô lý vai trò của phân tích rủi ro; (c) sai — risk register là ĐẦU VÀO của test plan, không thay thế được kế hoạch.",
     "kw_stem": [
       "risk analysis",
-      "product risk"
+      "product risk",
+      "According"
     ],
     "kw_answer": [
       "prioritization"
@@ -10544,7 +10664,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "CTFL v4.0 phân biệt giữa báo cáo tiến độ kiểm tra và báo cáo hoàn thành kiểm tra. Phát biểu nào sau đây là ĐÚNG?",
     "explanation_vi": "v4.0 phân biệt rõ theo THỜI ĐIỂM và MỤC ĐÍCH: TEST PROGRESS REPORT được lập ĐỊNH KỲ TRONG khi kiểm thử đang diễn ra (nội dung: giai đoạn báo cáo, tiến độ so với kế hoạch, trở ngại, số liệu test/defect, rủi ro mới, kế hoạch kỳ tới) để hỗ trợ KIỂM SOÁT liên tục; TEST COMPLETION REPORT được lập khi một CHẶNG kiểm thử KẾT THÚC (một test level, một iteration, một release — khi exit criteria đã thỏa), TỔNG KẾT và ĐÁNH GIÁ toàn bộ: kiểm thử đã thực hiện, sai lệch so với kế hoạch, hiệu quả, bài học ⇒ (a). (b) sai — đối tượng đọc tùy bên liên quan, được điều chỉnh theo người nhận; (c) nhầm tần suất của progress report; (d) phủ nhận khác biệt.",
     "kw_stem": [
-      "test completion"
+      "test completion",
+      "distinguishes"
     ],
     "kw_answer": [
       "exit criteria"
@@ -10764,7 +10885,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Miền đầu vào là số năm thâm niên ≥ 0 (giao diện chặn giá trị âm nên KHÔNG có phân vùng âm không hợp lệ). Quy tắc thưởng chia miền này thành BỐN phân vùng, mỗi phân vùng được xử lý khác nhau: [0, 2) → 0%; [2, 5) → 10%; [5, 10) → 25%; [10, ∞) → 35%. Vậy cần 4 phân vùng tương đương ⇒ (c). Bẫy thường gặp: đếm thêm phân vùng “số âm” thành 5 — sai vì đề nói rõ giao diện không cho nhập giá trị âm, tức giá trị đó không thể xảy ra.",
     "kw_stem": [
       "Company",
-      "bonus"
+      "bonus",
+      "equivalence"
     ],
     "kw_answer": [
       "Four equivalence partitions"
@@ -10929,7 +11051,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Ba loại kiểm thử xuất hiện trong tình huống: (1) FUNCTIONAL testing — kiểm thử hành vi xử lý mất kết nối mạng khi nhận dữ liệu (hệ thống phải xử lý được, không crash); (2) CONFIRMATION testing — chạy lại để XÁC NHẬN bản sửa lỗi hoạt động (“to verify the fix”); (3) STRUCTURAL testing — dùng SỐ ĐO ĐỘ PHỦ (100% statement coverage) và thiết kế thêm test để đạt độ phủ rộng hơn (“ensure more extensive coverage”) — đúng cách dùng white-box để đo và bổ sung độ phủ ⇒ (c). PERFORMANCE testing (thời gian đáp ứng, thông lượng) không hề được nhắc đến — loại (a) và (d).",
     "kw_stem": [
       "statement coverage",
-      "test suite"
+      "test suite",
+      "disconnected"
     ],
     "kw_answer": [
       "confirmation testing, structural"
@@ -11093,7 +11216,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Ba mục tiêu hợp lệ của defect report theo syllabus: cung cấp cho developer và các bên liên quan THÔNG TIN về vấn đề để nhận diện, cô lập và sửa chữa (a); cung cấp cho test manager phương tiện THEO DÕI CHẤT LƯỢNG hệ thống và tiến độ kiểm thử (d); cung cấp Ý TƯỞNG CẢI TIẾN quy trình phát triển và kiểm thử (b). Dùng defect report làm công cụ ĐÁNH GIÁ NĂNG LỰC TESTER (c) không phải mục tiêu hợp lệ — đi ngược nguyên tắc không dùng dữ liệu kiểm thử để đánh giá cá nhân, và sẽ bóp méo hành vi báo lỗi ⇒ (c).",
     "kw_stem": [
       "defect",
-      "NOT"
+      "NOT",
+      "objective"
     ],
     "kw_answer": [
       "tester competence"
@@ -11148,7 +11272,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Đây là định nghĩa đặc trưng của MAINTENANCE TESTING — kiểm thử khi hệ thống ĐANG VẬN HÀNH bị thay đổi (sửa lỗi, cải tiến, thay đổi môi trường, chuyển đổi): nó gồm kiểm thử phần thay đổi VÀ REGRESSION TESTING trên các phần KHÔNG thay đổi; PHẠM VI được quyết định bởi ba yếu tố: mức RỦI RO của thay đổi, KÍCH THƯỚC hệ thống hiện có và KÍCH THƯỚC của thay đổi ⇒ (a). (b) interoperability là kiểm thử khả năng tương tác giữa các hệ thống; (c) re-testing (confirmation) chỉ kiểm lại defect đã sửa; (d) structural là nhóm kỹ thuật white-box.",
     "kw_stem": [
       "regression testing",
-      "NOT"
+      "NOT",
+      "includes"
     ],
     "kw_answer": [
       "Maintenance testing"
@@ -11258,7 +11383,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Phát biểu SAI là (c): syllabus khuyến nghị NGƯỢC LẠI — TESTER là những reviewer có giá trị: họ đóng góp góc nhìn kiểm thử vào tài liệu (yêu cầu, thiết kế), phát hiện sớm vấn đề, đồng thời hiểu sản phẩm để chuẩn bị test sớm hơn ⇒ (c). Ba phương án còn lại là các yếu tố thành công chuẩn của review: mỗi review có MỤC TIÊU rõ ràng được định trước (a); chọn ĐÚNG NGƯỜI phù hợp mục tiêu review — có chuyên môn, đại diện các góc nhìn (b); defect tìm thấy được CHÀO ĐÓN và nêu một cách KHÁCH QUAN — văn hóa không đổ lỗi (d).",
     "kw_stem": [
       "success",
-      "reviews"
+      "reviews",
+      "factors"
     ],
     "kw_answer": [
       "reviewing documents"
@@ -11313,7 +11439,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Trình tự triển khai công cụ được khuyến nghị: bắt đầu bằng DỰ ÁN PILOT (học công cụ, đánh giá độ khớp, quyết định cách dùng chuẩn, đánh giá chi phí – lợi ích) → ĐIỀU CHỈNH QUY TRÌNH cho khớp với công cụ → ĐÀO TẠO người dùng → TRIỂN KHAI TĂNG DẦN (stepwise/incremental rollout) sang các nhóm còn lại → KÈM CẶP, HUẤN LUYỆN liên tục (coaching/mentoring) → THEO DÕI CHI PHÍ VÀ LỢI ÍCH thu được ⇒ (d) nêu đúng, đủ và gọn chuỗi này. (a) và (b) chèn thêm các bước không thuộc khuyến nghị chuẩn (xây bộ rules/standards riêng, viết FAQ, chỉnh sửa công cụ); (c) thiếu hẳn đào tạo và coaching — hai yếu tố thành công quan trọng.",
     "kw_stem": [
       "project",
-      "alternatives"
+      "alternatives",
+      "organization"
     ],
     "kw_answer": [
       "processes, training"
@@ -11367,7 +11494,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây KHÔNG đúng về phát triển lặp lại tăng dần?",
     "explanation_vi": "Phát biểu (b) mô tả V-MODEL — mô hình TUẦN TỰ thể hiện quan hệ giữa từng giai đoạn phát triển với mức kiểm thử tương ứng — chứ không phải mô hình lặp-tăng trưởng ⇒ (b). Ba phát biểu còn lại đúng với iterative-incremental: hệ thống được xây qua CHUỖI CHU KỲ NGẮN gồm xác định yêu cầu – thiết kế – xây dựng – kiểm thử (a); trong MỖI iteration, phần tăng trưởng được kiểm thử ở NHIỀU test level (component, integration, system…) (c); và REGRESSION testing ngày càng quan trọng từ iteration thứ hai trở đi vì mỗi phần mới có thể ảnh hưởng các phần đã bàn giao (d).",
     "kw_stem": [
-      "NOT"
+      "NOT",
+      "iterative-incremental"
     ],
     "kw_answer": [
       "model demonstrates"
@@ -11421,10 +11549,12 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Lựa chọn thay thế nào sau đây có chứa rủi ro DỰ ÁN điển hình cần được người quản lý kiểm tra xem xét?",
     "explanation_vi": "PROJECT risk gồm ba nhóm: vấn đề TỔ CHỨC (thiếu kỹ năng/nhân sự, vấn đề con người, thái độ với kiểm thử…), vấn đề KỸ THUẬT của quá trình thực hiện (yêu cầu không được định nghĩa đúng, CHẤT LƯỢNG THẤP của thiết kế – mã – dữ liệu cấu hình – test data – các test, môi trường không sẵn sàng…), và vấn đề NHÀ CUNG CẤP (bên thứ ba giao trễ, phá sản…). Phương án (d) gộp đúng ba nhóm này ⇒ (d). Các phương án còn lại đều LẪN product risk: “vùng phức tạp/dễ hỏng trong SẢN PHẨM bàn giao” (a, b) và “vùng có khả năng failure trong phần mềm” (c) là rủi ro về chất lượng sản phẩm.",
     "kw_stem": [
-      "test manager"
+      "test manager",
+      "alternatives",
+      "PROJECT"
     ],
     "kw_answer": [
-      "organizational factors"
+      "test data"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -11533,10 +11663,11 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "SCRIBE (người ghi chép) có nhiệm vụ TẬP HỢP các defect tiềm ẩn, câu hỏi, điểm mở được tìm thấy trong hoạt động review cá nhân và ghi nhận thông tin mới trong cuộc họp review ⇒ (b). Các cặp còn lại ghép sai: REVIEW LEADER chịu trách nhiệm chung, quyết định ai tham gia, thời gian – địa điểm (không phải người TẠO ra tài liệu — đó là AUTHOR); AUTHOR tạo và SỬA work product (việc “tìm defect” là của REVIEWER); FACILITATOR/moderator điều hành cuộc họp hiệu quả, hòa giải quan điểm (không sửa defect — đó là việc của author).",
     "kw_stem": [
       "CORRECTLY",
-      "review"
+      "review",
+      "responsibilities"
     ],
     "kw_answer": [
-      "individual review"
+      "Scribe"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -11641,7 +11772,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây KHÔNG phải là mục tiêu của việc viết báo cáo sự cố/lỗi hiệu quả?",
     "explanation_vi": "Bug report hiệu quả nhằm giúp người khác HIỂU và TÁI HIỆN vấn đề: mô tả CÁCH TÁI HIỆN failure (a); phân tích, RÚT GỌN về số bước tối thiểu để tái hiện — càng ngắn gọn càng dễ chẩn đoán (b); viết ĐẦY ĐỦ, DỄ HIỂU và KHÔNG CÔNG KÍCH — phê bình sản phẩm chứ không phê bình con người (c). Còn CHỈ CÁCH SỬA lỗi (d) KHÔNG phải mục tiêu của bug report: chẩn đoán nguyên nhân và quyết định cách sửa là việc của developer (debugging); tester chỉ cung cấp thông tin khách quan về failure ⇒ (d).",
     "kw_stem": [
-      "NOT"
+      "NOT",
+      "problem/bug"
     ],
     "kw_answer": [
       "Illustrating"
@@ -11695,7 +11827,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Đâu là lời giải thích SAU về các công cụ phân tích tĩnh?",
     "explanation_vi": "Phát biểu SAI là (b): CODE COVERAGE (độ phủ mã) chỉ đo được khi THỰC THI test — đó là việc của COVERAGE MEASUREMENT tool trong kiểm thử ĐỘNG; công cụ phân tích tĩnh không chạy chương trình nên không đo được độ phủ, và cũng không có số đo “hiệu quả của kiểm thử tĩnh” ⇒ (b). Ba phát biểu còn lại đúng về static analysis tool: đo ĐỘ PHỨC TẠP của mã (ví dụ cyclomatic complexity) (a); tìm defect theo các MẪU (pattern) đã biết trong mã — biến chưa gán, mã chết, lỗ hổng bảo mật (c); kiểm tra mức TUÂN THỦ CHUẨN LẬP TRÌNH (coding rules/standards) (d).",
     "kw_stem": [
-      "static analysis"
+      "static analysis",
+      "explanation"
     ],
     "kw_answer": [
       "static testing"
@@ -11749,7 +11882,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Lựa chọn thay thế nào sau đây có chứa rủi ro SẢN PHẨM điển hình mà người quản lý kiểm tra phải xem xét?",
     "explanation_vi": "PRODUCT risk là rủi ro về CHẤT LƯỢNG SẢN PHẨM: các VÙNG DỄ LỖI (error/failure-prone areas), KHẢ NĂNG GÂY HẠI cho người dùng (safety), các ĐẶC TÍNH SẢN PHẨM KÉM (chức năng, độ tin cậy, usability, hiệu năng…) — phương án (a) chỉ gồm các mục này ⇒ (a). Các phương án còn lại đều lẫn PROJECT risk: chất lượng thấp của yêu cầu/thiết kế/mã/test (b — vấn đề kỹ thuật của quá trình thực hiện), vấn đề chính trị và chậm trễ (c — vấn đề tổ chức/tiến độ), khó khăn khi xác định đúng yêu cầu (d — vấn đề của dự án). Đối chiếu Câu 24 phía trên (chiều ngược lại — chọn danh sách project risk).",
     "kw_stem": [
-      "test manager"
+      "test manager",
+      "PRODUCT"
     ],
     "kw_answer": [
       "product characteristics"
@@ -11803,7 +11937,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Kiểm tra chấp nhận có thể xảy ra ở nhiều cấp độ kiểm tra khác nhau, NGOẠI TRỪ điều nào sau đây?",
     "explanation_vi": "Syllabus nêu đúng BA ví dụ acceptance testing xuất hiện ở các thời điểm/mức khác nhau: sản phẩm COTS có thể được acceptance test khi CÀI ĐẶT hoặc TÍCH HỢP (d); USABILITY của một COMPONENT có thể được acceptance test ngay trong component testing (b); acceptance test cho một CẢI TIẾN CHỨC NĂNG mới có thể diễn ra TRƯỚC system testing (c). Phương án (a) — “acceptance testing sau khi thay đổi ĐÃ PHÁT HÀNH đến cộng đồng người dùng” — không thuộc danh sách này: khi phần mềm đã release, việc kiểm thử thuộc phạm trù maintenance testing chứ không phải một hình thức acceptance testing ở mức khác ⇒ (a).",
     "kw_stem": [
-      "Acceptance testing"
+      "Acceptance testing",
+      "EXCEPTION"
     ],
     "kw_answer": [
       "user community"
@@ -12026,7 +12161,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "PAIR REVIEW (review giữa hai đồng nghiệp) là một hình thức INFORMAL review — không theo quy trình chính thức → a-2. INSPECTION là loại review CHÍNH THỨC NHẤT (quy trình chuẩn, rules/checklist, entry–exit criteria, số đo) → d-1. TECHNICAL REVIEW có mục tiêu gồm ĐÁNH GIÁ CHẤT LƯỢNG work product, tạo đồng thuận kỹ thuật và SINH Ý TƯỞNG MỚI (brainstorming giải pháp) → c-3. WALKTHROUGH có mục tiêu gồm tìm defect, CẢI THIỆN SẢN PHẨM phần mềm, cân nhắc phương án hiện thực khác, trao đổi ý tưởng và ĐÀO TẠO NGƯỜI THAM GIA (đặc biệt khi dùng để truyền đạt nội dung tài liệu) → b-4. Vậy a-2, b-4, c-3, d-1 ⇒ (a).",
     "kw_stem": [
       "Technical review",
-      "Walkthrough"
+      "Walkthrough",
+      "characteristics"
     ],
     "kw_answer": [
       "a-2; b-4; c-3; d-1"
@@ -12135,7 +12271,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây TỐT NHẤT mô tả sự khác biệt giữa đảm bảo chất lượng (QA) và kiểm thử theo CTFL v4.0?",
     "explanation_vi": "v4.0 phân biệt rõ: QUALITY ASSURANCE hướng vào QUY TRÌNH — tạo niềm tin rằng các quy trình đúng đắn được tuân thủ, từ đó PHÒNG NGỪA defect ngay từ đầu (quy trình tốt sinh sản phẩm tốt); TESTING là một hình thức của QUALITY CONTROL — hướng vào SẢN PHẨM, gồm các hoạt động (kể cả tĩnh và động) nhằm PHÁT HIỆN defect và cung cấp thông tin về mức chất lượng đạt được. Kết quả kiểm thử được cả QA lẫn QC sử dụng: QC dùng để sửa defect, QA dùng làm phản hồi cải tiến quy trình ⇒ (b). (a) đánh đồng hai khái niệm; (c) phân vai sai; (d) đảo ngược vai trò phòng ngừa – phát hiện.",
     "kw_stem": [
-      "quality assurance"
+      "quality assurance",
+      "difference"
     ],
     "kw_answer": [
       "quality control"
@@ -12299,7 +12436,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Kiểm thử tĩnh xem xét TRỰC TIẾP work product mà không cần thực thi, nên nó tìm được — dễ và rẻ hơn, thậm chí là CÁCH DUY NHẤT — các loại defect mà kiểm thử động khó/không chạm tới: defect trong TÀI LIỆU YÊU CẦU (mơ hồ, mâu thuẫn, thiếu sót, thiếu chính xác), defect thiết kế, MÃ KHÔNG THỂ ĐẠT TỚI (unreachable/dead code), VI PHẠM CHUẨN LẬP TRÌNH, lỗ hổng bảo mật dạng mẫu, sai lệch giao diện giữa các module ⇒ (b). Ngược lại (a), (c), (d) là các failure chỉ BỘC LỘ KHI CHẠY (điều kiện thời gian dài, tổ hợp đầu vào cụ thể, độ trễ mạng) — địa hạt của kiểm thử động.",
     "kw_stem": [
       "dynamic testing",
-      "static testing"
+      "static testing",
+      "According"
     ],
     "kw_answer": [
       "unreachable code"
@@ -12356,7 +12494,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Liệt kê các CÂU LỆNH trong sơ đồ: “Read p,q,r,s” (mọi đường đều qua); “P = s/P” — chỉ nằm trên nhánh true của quyết định 1 (cạnh w); “r = r*P” — chỉ nằm trên nhánh true của quyết định 2 (cạnh y). Các cạnh x và z là nhánh false, KHÔNG chứa câu lệnh nào. Đường A = v- w-y đi qua CẢ w LẪN y, tức thực thi đủ cả ba câu lệnh → MỘT MÌNH đường A đã đạt 100% statement coverage ⇒ (a). Các phương án còn lại thêm đường thừa. Lưu ý: nếu hỏi DECISION coverage thì một đường là không đủ — cần thêm đường D (v-x-z) để phủ hai kết cục false.",
     "kw_stem": [
       "statement coverage",
-      "MINIMUM"
+      "MINIMUM",
+      "consecutive"
     ],
     "kw_answer": [
       "A"
@@ -12412,7 +12551,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Cho sơ đồ chuyển đổi trạng thái trong hình (trạng thái S1–S4; chuyển đổi: X: S1→S2, Z: S2→S3, V: S3→S4, Y: S2→S4, W: S4→S2, U: S4→S4), hãy ghép các test case (ca kiểm thử) bên dưới với tập hợp các chuyển đổi trạng thái có liên quan: (i) X-Z-V-W; (ii) W-Y-U-U.",
     "explanation_vi": "Lần theo từng sự kiện trên sơ đồ: (i) X-Z-V-W: X đưa S1 → S2; Z đưa S2 → S3; V đưa S3 → S4; W đưa S4 → S2. Chuỗi trạng thái: S1 – S2 – S3 – S4 – S2. (ii) W-Y-U-U: điểm xuất phát phải là S4 (nơi duy nhất W áp dụng được): W đưa S4 → S2; Y đưa S2 → S4; U là vòng tự quay S4 → S4; U lần nữa S4 → S4. Chuỗi trạng thái: S4 – S2 – S4 – S4 – S4. Cặp kết quả này khớp phương án (a).",
     "kw_stem": [
-      "state transition diagram"
+      "state transition diagram",
+      "relevant"
     ],
     "kw_answer": [
       "(i) = S1 – S2 – S3 – S4 – S2 and (ii) = S4 – S2 – S4 – S4 – S4"
@@ -12469,7 +12609,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Tra bảng trạng thái (hàng = trạng thái hiện tại, cột = sự kiện): hàng “Display Channel 1”, cột “Off” = N — chuyển KHÔNG hợp lệ (đang xem kênh thì không tắt trực tiếp bằng Off được; phải qua Stby) ⇒ (a). Ba phương án còn lại đều hợp lệ theo bảng: “Channel 2” từ “Display Channel 1” → Display Channel 2; “Stby” từ “Live” → Standby; “Channel 2” từ “Live” → Display Channel 2. Bảng trạng thái (state table) chính là công cụ giúp nhìn thấy các chuyển KHÔNG hợp lệ — các ô N — mà sơ đồ trạng thái thường không vẽ ra.",
     "kw_stem": [
       "state",
-      "transition"
+      "transition",
+      "INVALID"
     ],
     "kw_answer": [
       "‘Off’ from ‘Display Channel 1’"
@@ -12580,7 +12721,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Dựa trên bảng quyết định bảo hiểm trong hình (Quy tắc 1: tuổi < 21, hạng A → phí bảo hiểm £100, vượt quá £2.500; Quy tắc 2: 21–29 tuổi, hạng A hoặc B → phí bảo hiểm £90, vượt quá £2.500; Quy tắc 3: 30–50 tuổi, hạng B, C hoặc D → phí bảo hiểm £70, vượt quá £500; Quy tắc 4: tuổi > 50, hạng C hoặc D → phí bảo hiểm £70, vượt quá £1.000), test case (ca kiểm thử) nào sau đây và kết quả mong đợi là HỢP LỆ?",
     "explanation_vi": "Đối chiếu từng test case với rule tương ứng: (a) 23 tuổi, hạng A → Rule 2 (21–29, A/B): premium £90, excess £2,500 — kết quả mong đợi KHỚP ⇒ (a) hợp lệ. (b) 51 tuổi, hạng C → Rule 4 (>50, C/D): premium £70 nhưng excess phải là £1,000, không phải £500 — sai. (c) 31 tuổi, hạng B → Rule 3 (30–50, B/C/D): premium £70, excess £500, không phải 90/2,500 — sai. (d) 43 tuổi, hạng D → Rule 3: excess phải là £500, không phải £1,000 — sai.",
     "kw_stem": [
-      "decision table"
+      "decision table",
+      "insurance"
     ],
     "kw_answer": [
       "23-year-old"
@@ -12802,7 +12944,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Cho bảng quyết định nâng cấp hãng hàng không trong hình (Quy tắc 1: Vàng + Thương gia → nâng cấp miễn phí lên Hạng nhất, giảm giá N/A; Quy tắc 2: Vàng + Phổ thông → nâng cấp miễn phí lên Hạng nhất, được giảm giá nâng hạng lên Hạng nhất; Quy tắc 3: Bạc + Hạng thương gia → không nâng cấp miễn phí, giảm giá nâng cấp lên Hạng nhất; Quy tắc 4: Bạc + Hạng phổ thông → nâng cấp miễn phí lên Hạng nhất, không được giảm giá), kết quả mong đợi cho mỗi test case (ca kiểm thử) sau đây là gì? P) Khách hàng thường xuyên hạng Vàng, bay ở hạng Phổ thông; Q) Khách hàng thường xuyên hạng Bạc, bay ở hạng Thương gia.",
     "explanation_vi": "P — khách Gold bay hạng Economy → khớp RULE 2: hành động gồm CẢ HAI — nâng hạng MIỄN PHÍ lên Business VÀ nâng hạng CÓ GIẢM GIÁ lên First. Q — khách Silver bay hạng Business → khớp RULE 3: KHÔNG có nâng hạng miễn phí, nhưng được đề nghị nâng hạng CÓ GIẢM GIÁ lên First. Vậy P = free lên Business + discounted lên First; Q = discounted lên First ⇒ (a). Bẫy của (b): bỏ sót hành động thứ hai của Rule 2 — với bảng quyết định, MỌI hành động có giá trị Yes trong cột rule tương ứng đều phải xuất hiện trong kết quả mong đợi.",
     "kw_stem": [
-      "decision table"
+      "decision table",
+      "discounted"
     ],
     "kw_answer": [
       "Business and"
@@ -12859,7 +13002,7 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Các câu lệnh cần phủ: alert(\"DANGER\") — cần D1 (nhiệt độ ngoài [0,100]) đúng; speed = 50 — cần D1 đúng VÀ D2 (speed > 100 and load ≤ 50) đúng; check = false — cần D1 sai. Test 1: temperature = −5, speed = 120, load = 30 → vào nhánh true của D1 và true của D2 → phủ alert + speed = 50. Test 2: temperature = 50 → nhánh else → phủ check = false. Hai test phủ đủ mọi câu lệnh; không thể 1 test vì alert/speed=50 và check=false nằm trên hai nhánh loại trừ nhau ⇒ (b). (Nếu hỏi decision coverage thì cần 3 test — thêm trường hợp D1 đúng nhưng D2 sai.)",
     "kw_stem": [
       "statement coverage",
-      "compound"
+      "temperature"
     ],
     "kw_answer": [
       "2"
@@ -12968,10 +13111,11 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Môi trường kiểm thử được thiết lập trong hoạt động nào của quy trình kiểm thử (cơ bản)?",
     "explanation_vi": "Việc DỰNG VÀ XÁC MINH MÔI TRƯỜNG kiểm thử là nhiệm vụ của TEST IMPLEMENTATION (trong quy trình 5 giai đoạn của syllabus cũ, giai đoạn này gộp chung thành “Test implementation and execution”): chuẩn bị testware, nạp test data, thiết lập môi trường sẵn sàng cho việc chạy test ⇒ (a). Giai đoạn planning & control chỉ LÊN KẾ HOẠCH về môi trường (yêu cầu, trách nhiệm); analysis & design chỉ THIẾT KẾ môi trường và nhận diện hạ tầng/công cụ cần có; evaluating exit criteria & reporting diễn ra sau khi thực thi. (Đối chiếu Câu 14 và Câu 39 – Đề 5 về ranh giới design/implementation/execution theo cách chia 7 hoạt động của bản 2018.)",
     "kw_stem": [
-      "test environment"
+      "test environment",
+      "fundamental"
     ],
     "kw_answer": [
-      "implementation and"
+      "Test implementation"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -13025,7 +13169,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Review (kiểm thử tĩnh) soi trực tiếp work product nên tìm tốt các defect “đọc ra được”: (a) SAI LỆCH SO VỚI CHUẨN (coding/documentation standards) — thấy ngay khi đối chiếu tài liệu/mã với chuẩn; (c) KHẢ NĂNG BẢO TRÌ KÉM của mã (cấu trúc rối, trùng lặp, thiếu chú thích) — chỉ lộ khi con người đọc mã, kiểm thử động không phát hiện được; (e) DEFECT TRONG YÊU CẦU (mơ hồ, mâu thuẫn, thiếu sót) — phải review tài liệu vì chưa có gì để chạy. Ngược lại (b) defect trong HIỆN THỰC giao diện và (d) HIỆU NĂNG kém chỉ bộc lộ khi THỰC THI (integration testing, performance testing). Vậy a, c, e ⇒ (a).",
     "kw_stem": [
       "dynamic testing",
-      "defect"
+      "defect",
+      "implementation"
     ],
     "kw_answer": [
       "a, c and e"
@@ -13079,7 +13224,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Trong hoạt động nào của quy trình kiểm tra (cơ bản) bạn xác định tiêu chí đầu ra (exit criteria)?",
     "explanation_vi": "EXIT CRITERIA được XÁC ĐỊNH (define) trong TEST PLANNING — lập kế hoạch quyết định “khi nào được phép dừng kiểm thử” (mức độ phủ, mật độ defect còn lại, ràng buộc thời gian/chi phí…) ⇒ (d). Bẫy của (b): giai đoạn “evaluating exit criteria and reporting” là nơi ĐÁNH GIÁ/ĐỐI CHIẾU kết quả so với exit criteria ĐÃ ĐỊNH, không phải nơi đặt ra chúng. (a) analysis & design suy dẫn test condition/test case; (c) test closure tổng kết, bàn giao testware, rút bài học. (Cùng logic với việc pass/fail criteria thuộc test plan — xem Câu 30 – Đề 1.)",
     "kw_stem": [
-      "exit criteria"
+      "exit criteria",
+      "fundamental"
     ],
     "kw_answer": [
       "Test planning and control"
@@ -13190,7 +13336,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây là đặc điểm của kiểm thử hồi quy (regression testing)? (Xem hình: i. kiểm tra hồi quy CHỈ được chạy một lần; ii. kiểm tra hồi quy được sử dụng sau khi sửa lỗi; iii. kiểm tra hồi quy thường được tự động hóa; iv. kiểm tra hồi quy không cần phải duy trì.)",
     "explanation_vi": "(ii) ĐÚNG: regression testing được chạy SAU khi có sửa đổi/bản sửa lỗi — để kiểm tra thay đổi không gây tác dụng phụ lên phần không đổi. (iii) ĐÚNG: bộ regression được chạy đi chạy lại nhiều lần và thường ổn định nên là ứng viên số một cho TỰ ĐỘNG HÓA. (i) SAI: regression không chạy “chỉ một lần” — nó lặp lại ở mỗi bản build/release/iteration. (iv) SAI: bộ regression PHẢI ĐƯỢC BẢO TRÌ liên tục — cập nhật khi hệ thống thay đổi, loại bỏ test lỗi thời, bổ sung test cho tính năng mới; bỏ bê bảo trì là một rủi ro kinh điển. Vậy ii, iii ⇒ (b).",
     "kw_stem": [
-      "regression testing"
+      "regression testing",
+      "characteristic"
     ],
     "kw_answer": [
       "ii and iii"
@@ -13245,7 +13392,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "USE CASE mô tả tương tác giữa ACTOR (người dùng hoặc hệ thống khác) với hệ thống dưới dạng các KỊCH BẢN: luồng CƠ BẢN (basic/main flow), các luồng NGOẠI LỆ/THAY THẾ (exceptional/alternative) và các hành vi LỖI (error handling). Suy dẫn test từ use case nghĩa là thiết kế test PHỦ các hành vi/kịch bản đó ⇒ (b). (a) use case chủ yếu mô tả hành vi CHỨC NĂNG, không phải nguồn cho yêu cầu phi chức năng. (c) use case testing là kỹ thuật BLACK- BOX, không phải white-box. (d) “pair testing” giữa người dùng và tester là một thực hành cộng tác, không phải cách suy dẫn test từ use case.",
     "kw_stem": [
       "test",
-      "case"
+      "case",
+      "derived"
     ],
     "kw_answer": [
       "including basic"
@@ -13302,7 +13450,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Tra bảng: hàng S4, cột D là Ô TRỐNG — không có trạng thái đích, tức sự kiện D ở trạng thái S4 là chuyển KHÔNG HỢP LỆ ⇒ (d). Ba phương án còn lại đều có ô xác định: C từ S3 → S2 (hợp lệ); E từ S4 → S4 (vòng tự quay hợp lệ); B từ S2 → S3 (hợp lệ). Đây là công dụng chính của STATE TABLE so với sơ đồ trạng thái: bảng liệt kê ĐẦY ĐỦ mọi tổ hợp trạng thái × sự kiện, làm lộ ra các chuyển không hợp lệ (ô trống/N) cần được kiểm thử tiêu cực.",
     "kw_stem": [
       "state",
-      "transition"
+      "transition",
+      "blank"
     ],
     "kw_answer": [
       "Event D from S4"
@@ -13356,7 +13505,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Lý do nào sau đây là lý do thích hợp cho việc kiểm thử bảo trì?",
     "explanation_vi": "MAINTENANCE testing chỉ diễn ra khi hệ thống ĐÃ VẬN HÀNH (in production/in the field) và có thay đổi: sửa lỗi phát hiện ngoài thực địa, nâng cấp môi trường (như HỆ ĐIỀU HÀNH mới), cải tiến theo kế hoạch, chuyển đổi hoặc loại bỏ hệ thống. “Bug phát hiện ngoài thực địa SAU KHI nâng cấp hệ điều hành” hội đủ cả hai dấu hiệu: hệ thống đang vận hành + thay đổi môi trường ⇒ (a). (b), (c), (d) đều là defect tìm thấy trong các test level TRƯỚC KHI phát hành — thuộc kiểm thử phát triển thông thường, không phải maintenance testing. (Đối chiếu Câu 15 và 19 – Đề 6.)",
     "kw_stem": [
-      "maintenance testing"
+      "maintenance testing",
+      "appropriate"
     ],
     "kw_answer": [
       "operating system"
@@ -13414,7 +13564,7 @@ window.ISTQB_QUESTIONS = [
     "kw_stem": [
       "defect report",
       "priority",
-      "Agile"
+      "additional"
     ],
     "kw_answer": [
       "Severity"
@@ -13471,7 +13621,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Muốn chạm tới Decision 2, test buộc phải qua nhánh TRUE của Decision 1, tức P ≥ Q. Cần một test P = Q (Decision 2 = true → “Draw”) và một test P > Q (Decision 2 = false → “You win”). Xét từng cặp: (b) P=36, Q=36 → P ≥ Q ✓ và P = Q → D2 true; P=37, Q=35 → P ≥ Q ✓ và P ≠ Q → D2 false — phủ CẢ HAI kết cục ⇒ (b). (a) test thứ hai (24, 25) có P < Q → rẽ “You\n\nlose”, không tới D2. (c) test thứ nhất (42, 43) có P < Q → không tới D2. (d) test thứ hai (35, 36) có P < Q → không tới D2.",
     "kw_stem": [
       "Consider",
-      "Decision"
+      "Decision",
+      "flowchart"
     ],
     "kw_answer": [
       "36, Q"
@@ -13525,7 +13676,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Câu lệnh nào mô tả chính xác việc gỡ lỗi?",
     "explanation_vi": "Phân công chuẩn giữa kiểm thử và debugging: TESTER (qua kiểm thử động) làm lộ failure và NHẬN DIỆN defect; DEVELOPER thực hiện DEBUGGING — tái hiện, ĐỊNH VỊ nguyên nhân gốc trong mã và SỬA nó; sau đó TESTER chạy CONFIRMATION testing để xác nhận bản sửa đã loại bỏ đúng defect ban đầu (kèm regression cho tác dụng phụ) ⇒ (b). (a) gán việc “định vị defect trong mã” cho tester — sai vai; (c) tương tự, tester không định vị trong mã; (d) đẩy toàn bộ cho developer, bỏ mất vai trò xác nhận độc lập của tester. (Xem quy trình debugging 3 bước theo v4.0 tại Câu bổ sung 1 – Đề 6.)",
     "kw_stem": [
-      "debugging"
+      "debugging",
+      "correctly"
     ],
     "kw_answer": [
       "developers locate"
@@ -13640,7 +13792,7 @@ window.ISTQB_QUESTIONS = [
       "test case"
     ],
     "kw_answer": [
-      "to pay in cash, no"
+      "No need to pay in cash, no free delivery"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -13692,7 +13844,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Nguyên tắc vàng: QUY TRÌNH TRƯỚC — CÔNG CỤ SAU. Tổ chức cần PHÂN TÍCH quy trình kiểm thử hiện tại (điểm mạnh, điểm yếu, cơ hội) rồi mới đánh giá liệu công cụ có hỗ trợ được quy trình đó không ⇒ (b). (a) đảo ngược: đưa công cụ vào một quy trình hỗn loạn chỉ tự động hóa sự hỗn loạn — công cụ không “ép” ra quy trình tốt. (c) sai: lựa chọn công cụ kiểm thử cần sự tham gia của các bên dùng nó (tester, test manager) và đánh giá theo nhu cầu tổ chức, không khoán trắng cho developer. (d) sai: không có loại công cụ nào “luôn phải đưa vào trước” — ROI phụ thuộc bối cảnh, và test execution tool còn đòi hỏi quy trình/kỹ năng trưởng thành.",
     "kw_stem": [
       "organization",
-      "tools"
+      "tools",
+      "considers"
     ],
     "kw_answer": [
       "assess whether"
@@ -13748,7 +13901,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bảng quyết định trong hình thể hiện cơ cấu chi phí nhiên liệu của một công ty (Quy tắc 1: cả người lái ô tô và xe máy → không thể yêu cầu; Quy tắc 2: ô tô + diesel + động cơ < 1600cc → nhóm A; Quy tắc 3: ô tô + diesel + động cơ > 1600cc → nhóm B; Quy tắc 4: ô tô + xăng + động cơ < 1600cc → nhóm C; Quy tắc 5: ô tô + xăng + động cơ > 1600cc → nhóm D; Quy tắc 6: xe máy → nhóm A). test case (ca kiểm thử) nào sau đây dựa trên bảng quyết định là HỢP LỆ? TC1: một nhân viên không phải là người lái ô tô hay xe máy cố gắng yêu cầu chi phí nhiên liệu - dự kiến: không được phép yêu cầu bồi thường. TC2: một nhân viên lái chiếc ô tô diesel 1700cc cố gắng yêu cầu — dự kiến: yêu cầu được chấp nhận ở mức C. TC3: một nhân viên đi xe máy cố gắng yêu cầu — dự kiến: yêu cầu được chấp nhận ở mức A.",
     "explanation_vi": "Đối chiếu từng test case: TC1 — không lái ô tô cũng không đi mô tô → RULE 1: “Can claim expenses” = No → kết quả mong đợi “không được phép” KHỚP ⇒ hợp lệ. TC2 — ô tô diesel 1700cc (> 1600cc) → RULE 3: band B; kết quả mong đợi ghi band C — SAI ⇒ không hợp lệ (band C thuộc Rule 4 dành cho xe XĂNG < 1600cc). TC3 — đi mô tô → RULE 6: được chấp nhận ở band A → KHỚP ⇒ hợp lệ. Vậy TC1, TC3 hợp lệ; TC2 không hợp lệ ⇒ (a).",
     "kw_stem": [
-      "decision table"
+      "decision table",
+      "motorcycle"
     ],
     "kw_answer": [
       "2 is invalid"
@@ -13861,7 +14015,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Nhiệm vụ nào sau đây là của kiểm thử? (Xem hình: i. tương tác với nhà cung cấp công cụ kiểm tra để xác định những cách tốt nhất để tận dụng công cụ kiểm tra trong dự án; ii. chuẩn bị và thu thập dữ liệu kiểm tra; iii. thực hiện kiểm tra ở tất cả các cấp độ kiểm tra, thực hiện và ghi lại các kiểm tra; iv. tạo các thông số kỹ thuật kiểm tra.)",
     "explanation_vi": "Nhiệm vụ của TESTER gồm: (ii) CHUẨN BỊ và THU THẬP TEST DATA; (iii) HIỆN THỰC test ở các test level, THỰC THI và GHI LOG kết quả; (iv) TẠO TEST SPECIFICATION (đặc tả test case/test procedure) — cả ba đều đúng. Còn (i) LÀM VIỆC VỚI NHÀ CUNG CẤP CÔNG CỤ để khai thác công cụ cho dự án là nhiệm vụ của TEST MANAGER/leader (lựa chọn công cụ, tổ chức đào tạo, quan hệ nhà cung cấp) — sai với vai tester. Vậy ii, iii, iv đúng; i sai ⇒ (b). (Đối chiếu Câu 38 – Đề 4 và Câu 12 – Đề 5 về phân vai manager/tester.)",
     "kw_stem": [
-      "test data"
+      "test data",
+      "specifications"
     ],
     "kw_answer": [
       "iv are true"
@@ -13975,10 +14130,11 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Đặc điểm của INSPECTION — loại review chính thức nhất: (i) ĐÚNG — do MODERATOR ĐƯỢC ĐÀO TẠO dẫn dắt, không phải author (khác walkthrough); (iii) ĐÚNG — có quy trình FOLLOW-UP chính thức: kiểm tra defect đã sửa, đối chiếu exit criteria, thu thập số đo; (iv) ĐÚNG — mục tiêu chính là TÌM DEFECT (tối đa hóa số defect tiềm ẩn được phát hiện). (ii) SAI — inspection BẮT BUỘC có chuẩn bị cá nhân trước cuộc họp (individual review với checklist/rules); “không cần chuẩn bị trước” là đặc điểm của informal review/walkthrough (tùy chọn). Vậy i, iii, iv đúng; ii sai ⇒ (b).",
     "kw_stem": [
       "inspection",
-      "moderator"
+      "moderator",
+      "preparations"
     ],
     "kw_answer": [
-      "true; ii"
+      "are true"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -14030,7 +14186,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Nhận diện LOẠI review: cuộc họp do chính TÁC GIẢ tài liệu dẫn dắt, có scribe riêng, mức độ hình thức TƯƠNG ĐỐI THẤP, mục tiêu tìm defect và tạo hiểu biết — đó là dấu hiệu đặc trưng của WALKTHROUGH (loại review duy nhất do author dẫn). Nhận diện KỸ THUẬT review: đánh giá tài liệu từ GÓC NHÌN CỦA CÁC BÊN LIÊN QUAN KHÁC NHAU (người dùng cuối, nghiệp vụ, vận hành…) để cải thiện usability/accessibility — đó là PERSPECTIVE-BASED READING. Vậy walkthrough + perspective-based ⇒ (b). Không phải pair review (chỉ hai người, không có cấu trúc vai trò như mô tả) và không có dấu hiệu dùng checklist.",
     "kw_stem": [
       "scribe",
-      "author"
+      "author",
+      "Additionally"
     ],
     "kw_answer": [
       "A walkthrough review type and a perspective-based review technique"
@@ -14084,7 +14241,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Câu nào sau đây nêu rõ nhất giá trị của kiểm thử tĩnh (static testing)?",
     "explanation_vi": "Giá trị cốt lõi của kiểm thử tĩnh nằm ở tính SỚM và PHÒNG NGỪA: phát hiện vấn đề ngay trong YÊU CẦU (mơ hồ, mâu thuẫn, thiếu sót) trước khi chúng lan xuống thiết kế và mã — mỗi defect yêu cầu bị chặn sớm tránh được hàng loạt defect “con cháu” ở các giai đoạn sau, với chi phí sửa rẻ hơn nhiều ⇒ (b). (a) ngược đời: kiểm thử tĩnh phát huy TRƯỚC kiểm thử động. (c) sai: hai loại tìm các PHỔ DEFECT KHÁC NHAU, bổ sung cho nhau (tĩnh tìm được defect mà động không thấy và ngược lại). (d) vô lý: review còn TĂNG CƯỜNG giao tiếp và hiểu biết chung trong nhóm — một lợi ích phụ quan trọng.",
     "kw_stem": [
-      "static testing"
+      "static testing",
+      "states"
     ],
     "kw_answer": [
       "uncovering issues"
@@ -14139,7 +14297,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Danh mục kỹ thuật của v4.0: nhóm BLACK-BOX gồm BỐN kỹ thuật — equivalence partitioning, boundary value analysis, decision table testing, state transition testing; nhóm WHITE-BOX gồm HAI kỹ thuật — statement testing (độ phủ câu lệnh) và BRANCH testing (độ phủ nhánh — thay cho “decision testing” của bản cũ); nhóm EXPERIENCE-BASED gồm BA — error guessing, exploratory testing, checklist-based testing ⇒ (a). Điểm cần lưu ý cho ai ôn bằng tài liệu cũ: USE CASE TESTING có trong syllabus 2018 (như Câu 20 của đề này) nhưng ĐÃ BỊ LOẠI khỏi danh mục kỹ thuật của v4.0.",
     "kw_stem": [
       "lists",
-      "syllabus"
+      "syllabus",
+      "techniques"
     ],
     "kw_answer": [
       "checklist-based testing"
@@ -14248,7 +14407,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Theo CTFL v4.0, nên duy trì danh sách kiểm tra được sử dụng để kiểm tra dựa trên danh sách kiểm tra như thế nào?",
     "explanation_vi": "v4.0 nhấn mạnh việc BẢO TRÌ checklist: các mục trong checklist được xây dựng từ KINH NGHIỆM — phân tích defect trong quá khứ, hiểu biết về điều quan trọng với người dùng, cách phần mềm hay hỏng — nên phải được CẬP NHẬT ĐỊNH KỲ khi có bài học mới; đồng thời checklist KHÔNG NÊN QUÁ DÀI/quá chi tiết vì sẽ đánh mất tính linh hoạt và biến kiểm thử thành việc tích ô máy móc; nguy cơ khác là các mục quen thuộc dần bị kiểm qua loa theo thời gian ⇒ (b). (a) đóng băng checklist khiến nó “mòn” theo nguyên tắc tests wear out; (c) checklist chủ yếu phục vụ con người; (d) vứt bỏ mỗi release là lãng phí tri thức tích lũy.",
     "kw_stem": [
-      "checklist-based testing"
+      "checklist-based testing",
+      "checklists"
     ],
     "kw_answer": [
       "updated regularly"
@@ -14357,10 +14517,11 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Theo CTFL v4.0, sản phẩm công việc nào có thể được kiểm tra bằng kiểm thử tĩnh (static testing)?",
     "explanation_vi": "Điểm mạnh của kiểm thử tĩnh là phạm vi áp dụng cực rộng: GẦN NHƯ MỌI work product ĐỌC ĐƯỢC đều review được — đặc tả yêu cầu (kể cả nghiệp vụ/chức năng/phi chức năng), mã nguồn, test plan/test case, hạng mục product backlog, test charter, tài liệu dự án, HỢP ĐỒNG, mô hình… Riêng STATIC ANALYSIS bằng công cụ đòi hỏi work product có CẤU TRÚC HÌNH THỨC để máy kiểm tra được (mã nguồn, mô hình hình thức) ⇒ (b). (a) sai — phần lớn giá trị của static testing nằm ở tài liệu TRƯỚC khi có mã; (c) ngược trình tự — static đi TRƯỚC dynamic; (d) sai — mã thực thi đóng gói của bên thứ ba là thứ KHÓ review nhất, không phải đối tượng điển hình.",
     "kw_stem": [
-      "static testing"
+      "static testing",
+      "products"
     ],
     "kw_answer": [
-      "product backlog"
+      "static ANALYSIS"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -14520,7 +14681,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Câu nào sau đây nhấn mạnh chính xác quan điểm của nhà phát triển và người kiểm thử về tâm lý kiểm thử? (I) Nếu nhà phát triển mắc phải một lỗi thiết kế cơ bản (ví dụ: hiểu sai về khái niệm), thì RẤT NHIỀU khả năng là họ sẽ không tìm thấy lỗi đó bằng các bài kiểm thử của riêng họ; (II) tester (kiểm thử viên) có thể quan sát đối tượng được kiểm thử mà không có thành kiến ​​- đó không phải là sản phẩm của riêng họ và những giả định cũng như hiểu lầm của nhà phát triển nói chung không giống với những giả định và hiểu lầm của tester (kiểm thử viên); (III) Người kiểm thử độc lập phải có kiến ​​thức về đối tượng được kiểm thử để tạo ra các ca kiểm thử, trong khi nhà phát triển đã có kiến ​​thức tốt về đối tượng đó, giúp tiết kiệm thời gian - do đó nên giao các hoạt động kiểm thử cho nhà phát triển; (IV) Điểm yếu của các bài kiểm thử do nhà phát triển thực hiện là các nhà phát triển có xu hướng lạc quan về phần mềm của chính họ; rủi ro là các test case (ca kiểm thử) hợp lý bị lãng quên vì nhà phát triển quan tâm đến việc phát triển hơn là kiểm thử.",
     "explanation_vi": "(I) ĐÚNG: nếu developer hiểu SAI Ý TƯỞNG NỀN TẢNG (conceptual misunderstanding), chính cách hiểu sai đó cũng chi phối các test họ tự viết — test và mã cùng sai một kiểu nên test “đạt” mà defect vẫn còn. (II) ĐÚNG: tester nhìn sản phẩm không mang thiên kiến của tác giả; giả định và hiểu lầm của họ nói chung KHÁC của developer, nhờ đó phát hiện được những gì developer bỏ qua. (IV) ĐÚNG: developer lạc quan về mã của mình và quan tâm phát triển hơn kiểm thử — dễ bỏ quên các test hợp lý. (III) SAI ở phần KẾT LUẬN: đúng là tester độc lập phải học về đối tượng test, nhưng suy ra “nên giao kiểm thử cho developer để tiết kiệm thời gian” là đánh đổi sai — cái giá của thiên kiến lớn hơn nhiều thời gian tiết kiệm. Vậy I, II, IV ⇒ (b).",
     "kw_stem": [
-      "error"
+      "error",
+      "misunderstanding"
     ],
     "kw_answer": [
       "I, II and IV"
@@ -14684,7 +14846,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Yêu cầu hệ thống nêu rõ rằng tối đa 100 người dùng có thể thực hiện giao dịch đồng thời và phản hồi được trả về trong vòng 5 giây. Bạn sẽ thực hiện loại kiểm thử (test type) phi chức năng nào để XÁC MINH yêu cầu này?",
     "explanation_vi": "Yêu cầu nêu một MỨC TẢI XÁC ĐỊNH (100 người dùng đồng thời) và một chỉ tiêu thời gian đáp ứng (≤ 5 giây) — kiểm chứng hệ thống đạt yêu cầu TẠI mức tải dự kiến chính là LOAD TESTING ⇒ (c). Phân biệt với (a) STRESS testing: đẩy hệ thống VƯỢT QUÁ giới hạn dự kiến (ví dụ 150, 200 người dùng) để xem nó suy giảm/hồi phục thế nào — không phải mục tiêu ở đây. (b) maintenance testing là kiểm thử khi hệ thống vận hành bị thay đổi — không liên quan; (d) usability đánh giá tính dễ dùng. (Đáp án in trong bộ đề gốc là “stress” — sai: kiểm chứng đúng mức tải yêu cầu là load, không phải stress.)",
     "kw_stem": [
-      "non-functional testing"
+      "non-functional testing",
+      "transactions"
     ],
     "kw_answer": [
       "Load testing"
@@ -14738,7 +14901,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây sẽ là điểm khác biệt CHÍNH giữa đánh giá ngang hàng về mã và phân tích mã tĩnh bằng cách sử dụng một công cụ?",
     "explanation_vi": "STATIC ANALYSIS bằng công cụ chỉ kiểm được những gì MÁY “đọc” được theo quy tắc hình thức: cú pháp, mẫu lỗi đã biết, vi phạm chuẩn lập trình, độ phức tạp, luồng dữ liệu — tức nhắm vào khía cạnh KỸ THUẬT của mã. PEER REVIEW do CON NGƯỜI thực hiện nên vươn xa hơn: đánh giá được cả LOGIC nghiệp vụ có đúng ý đồ không, thiết kế có hợp lý, mã có dễ hiểu/bảo trì, có khớp yêu cầu — những khía cạnh công cụ không phán xét được ⇒ (a). (b) đảo ngược: chính review của con người mới phát hiện được yêu cầu THIẾU; công cụ không biết “điều gì lẽ ra phải có”. (c) và (d) sai thuật ngữ: CẢ HAI đều tìm DEFECT trực tiếp trong work product mà không cần thực thi — failure chỉ xuất hiện trong kiểm thử động.",
     "kw_stem": [
-      "static analysis"
+      "static analysis",
+      "difference"
     ],
     "kw_answer": [
       "code technically"
@@ -14849,8 +15013,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Công ty của bạn đang phát triển một hệ thống với các quy tắc kinh doanh phức tạp và nhiều nhánh trong cấu trúc các thành phần mã của nó. Bạn cần chọn MỘT kỹ thuật hộp đen và MỘT kỹ thuật hộp trắng để thiết kế ca kiểm thử. Điều nào sau đây mang lại sự lựa chọn TỐT NHẤT?",
     "explanation_vi": "Ánh xạ nhu cầu với kỹ thuật: “QUY TẮC NGHIỆP VỤ PHỨC TẠP” (tổ hợp nhiều điều kiện → hành động) là địa bàn sở trường của DECISION TABLE TESTING — black-box; “NHIỀU NHÁNH trong cấu trúc mã” đòi hỏi phủ các kết cục rẽ nhánh — DECISION/BRANCH TESTING — white-box. Cặp (c) đáp ứng đúng cả hai vế, mỗi vế một nhóm kỹ thuật ⇒ (c). Soi các phương án khác: (a) exploratory là EXPERIENCE-BASED chứ không phải black-box, và statement testing yếu hơn decision testing với mã nhiều nhánh; (b) EP là black-box hợp lệ nhưng không chuyên trị “quy tắc nghiệp vụ phức tạp” bằng decision table; (d) gồm HAI kỹ thuật black-box (BVA + decision table) — thiếu hẳn kỹ thuật white-box theo yêu cầu. (Đáp án in trong bộ đề gốc là (d) — sai vì lý do trên.)",
     "kw_stem": [
-      "black-box",
-      "white-box"
+      "white-box",
+      "test case"
     ],
     "kw_answer": [
       "testing and decision"
@@ -14904,7 +15068,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Hệ thống tưới vườn cho phép người dùng chỉ định hai đầu vào: (1) Tần suất - số lần hệ thống được bật tự động mỗi ngày, tối thiểu một lần, tối đa 5 lần; (2) Thời lượng - thời lượng hoạt động tính bằng TOÀN BỘ phút mỗi lần bật, từ 1 đến 60. Áp dụng phân tích giá trị biên 2 giá trị, tùy chọn nào sau đây là bộ kiểm tra chính xác của các giá trị biên hợp lệ và không hợp lệ?",
     "explanation_vi": "BVA 2 ĐIỂM lấy tại mỗi biên đúng HAI giá trị: giá trị biên (hợp lệ) và giá trị sát ngoài biên (không hợp lệ), theo ĐƠN VỊ TĂNG nhỏ nhất của miền dữ liệu. Frequency ∈ [1, 5], bước 1 lần: {0, 1} và {5, 6}. Duration tính theo PHÚT NGUYÊN ∈ [1, 60] — bước tăng nhỏ nhất là 1 PHÚT, nên hàng xóm ngoài biên là 0 và 61 phút: {0, 1} và {60, 61} ⇒ (c). (a) chỉ có giá trị hợp lệ, thiếu toàn bộ biên không hợp lệ. (b) là bẫy tinh vi: dùng “59 giây” và “60 phút 1 giây” — nhưng trường chỉ nhận PHÚT NGUYÊN nên các giá trị theo giây không thể tồn tại trong miền dữ liệu. (d) thừa các giá trị 2 và 30 không phải giá trị biên.",
     "kw_stem": [
-      "boundary value analysis"
+      "boundary value analysis",
+      "automatically"
     ],
     "kw_answer": [
       "0, 1, 60"
@@ -15016,7 +15181,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Một use case hợp lệ phải tôn trọng các RÀNG BUỘC LOGIC nghiệp vụ: thông báo “sách đặt đã sẵn sàng” (7) chỉ có nghĩa SAU khi đã đặt trước (6); trả sách (5) chỉ sau khi mượn (4); xóa độc giả (3) phải là bước CUỐI (sau khi xóa thì không thao tác gì được nữa). Kiểm từng phương án: (a) gửi thông báo (7) khi CHƯA hề đặt sách (6 đứng sau 7) — vô lý. (b) trả sách (5) khi chưa mượn (4 đứng sau 5) — vô lý. (c) cập nhật thông tin độc giả (2) SAU khi đã xóa độc giả (3) — vô lý. (d) 1 thêm → 2 cập nhật → 6 đặt sách → 7 báo sẵn sàng → 4 mượn → 5 trả → 3 xóa — trình tự nhất quán trọn vòng đời ⇒ (d). Đây là tư duy xếp lịch thực thi theo PHỤ THUỘC LOGIC giữa các test case.",
     "kw_stem": [
       "test",
-      "test"
+      "test",
+      "borrower's"
     ],
     "kw_answer": [
       "1 – 2 – 6 – 7 – 4 – 5 – 3"
@@ -15070,10 +15236,11 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn đã được yêu cầu cải thiện cách sử dụng các công cụ tự động hóa kiểm thử (test automation) trong công ty của bạn. Cách tiếp cận nào sau đây là TỐT NHẤT?",
     "explanation_vi": "Thực hành tốt của tự động hóa là TÁCH “cái gì” khỏi “làm thế nào”: với KEYWORD- DRIVEN testing, hành động nghiệp vụ được biểu diễn bằng từ khóa (đăng_nhập, tạo_đơn…) và DỮ LIỆU nằm ngoài script; script chỉ là máy thông dịch. Nhờ đó khi ứng dụng đổi, chỉ sửa một chỗ; người không biết lập trình cũng thiết kế được test ⇒ (b). (a) ngược thực tiễn: tự động hóa phát huy ở REGRESSION lặp lại; tính năng MỚI biến động cao, tự động sớm tốn công bảo trì và “tìm nhiều defect nhất” là kỳ vọng sai cho automation. (c) là ANTI-PATTERN: nhét cứng dữ liệu/hành động vào script khiến mỗi thay đổi phải sửa mọi script. (d) tách kết quả mong đợi để người kiểm TAY là vứt bỏ lợi ích so sánh tự động của công cụ. (Đáp án in trong bộ đề gốc là (a) — sai.)",
     "kw_stem": [
-      "test automation"
+      "test automation",
+      "improve"
     ],
     "kw_answer": [
-      "testing approach"
+      "keyword-driven testing"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -15398,7 +15565,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bằng cách sử dụng ước tính ba điểm, tester (kiểm thử viên) đưa ra các ước tính sau cho nhiệm vụ kiểm thử: lạc quan nhất a = 6 người-ngày, rất có thể m = 9 người-ngày, bi quan nhất b = 18 người-ngày. Ước tính E cuối cùng theo công thức được sử dụng trong CTFL v4.0 là bao nhiêu?",
     "explanation_vi": "Công thức ước lượng ba điểm: E = (a + 4m + b) / 6 — trung bình CÓ TRỌNG SỐ, trong đó giá trị “khả dĩ nhất” m được nhân 4. Thay số: E = (6 + 4×9 + 18) / 6 = (6 + 36 + 18) / 6 = 60 / 6 = 10 person-days ⇒ (b). Bẫy thường gặp: (a) lấy luôn m = 9 (quên hai cận); (d) cộng thô 6 + 9 + 18 = 33 (quên chia). Ý nghĩa của công thức: kết quả bị “kéo” về phía kịch bản khả dĩ nhất nhưng vẫn phản ánh độ bất định — ở đây cận bi quan xa (18) kéo ước lượng lên 10, cao hơn m một chút. (So sánh bài tương tự với bộ số khác: Câu bổ sung 9 – Đề 2.)",
     "kw_stem": [
-      "three-point estimation"
+      "three-point estimation",
+      "according"
     ],
     "kw_answer": [
       "10 person-days"
@@ -15507,7 +15675,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Hãy xem xét một tài liệu chứa phân loại tất cả các lỗi được tìm thấy trong giai đoạn kiểm thử hệ thống và sau khi đưa vào môi trường sản xuất. Tài liệu này có thể được coi là CƠ SỞ KIỂM TRA cho loại kỹ thuật kiểm tra nào sau đây?",
     "explanation_vi": "Mỗi nhóm kỹ thuật có nguồn suy dẫn test riêng: black-box dùng ĐẶC TẢ (yêu cầu, use case); white-box dùng CẤU TRÚC (kiến trúc, mã); còn EXPERIENCE-BASED dùng TRI THỨC VÀ KINH NGHIỆM — trong đó DỮ LIỆU DEFECT/FAILURE trong quá khứ là đầu vào quý giá nhất: bảng phân loại defect từ system test và production chính là nguyên liệu cho ERROR GUESSING (đoán lỗi từ các kiểu sai đã từng xảy ra), cho các FAULT ATTACK có hệ thống và cho checklist kiểm thử ⇒ (b). (c) decision coverage chỉ là một TIÊU CHÍ ĐỘ PHỦ white-box, không phải nhóm kỹ thuật nhận tài liệu này làm cơ sở. (Đáp án in trong bộ đề gốc là (d) — sai: tài liệu defect không phải đặc tả hành vi.)",
     "kw_stem": [
-      "TEST BASIS"
+      "TEST BASIS",
+      "classification"
     ],
     "kw_answer": [
       "Experience-based testing"
@@ -15561,7 +15730,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Là giai đoạn cuối cùng của chu trình kiểm tra thiết bị nhúng, bạn đang thực hiện kiểm tra KHÁM PHÁ. Bạn quan sát thấy một số ký tự (A, X và Z) được gửi qua cổng nối tiếp không được đăng ký trên thiết bị, mặc dù lẽ ra chúng phải như vậy. Bạn nghi ngờ điều này có thể là do cấu hình sai tham số \"chẵn lẻ bit\". Bạn KHÔNG THỂ điền vào mục nào sau đây của báo cáo sự cố, dựa trên thông tin trên?",
     "explanation_vi": "Đặc trưng của exploratory testing: test KHÔNG được đặc tả trước — thiết kế và thực thi diễn ra đồng thời — nên KHÔNG TỒN TẠI mã định danh test case (test case identifier) để điền vào báo cáo ⇒ (d). Các mục còn lại đều viết được từ thông tin đã có: (a) chi tiết thiết lập — thiết bị nhúng, gửi ký tự qua cổng serial, nghi ngờ cấu hình bit parity; (b) KẾT QUẢ THỰC TẾ — các ký tự A, X, Z không được ghi nhận trên thiết bị; (c) KẾT QUẢ MONG ĐỢI — các ký tự gửi đi phải được ghi nhận. Bài này cho thấy exploratory vẫn tạo được defect report đầy đủ giá trị (thậm chí kèm giả thuyết nguyên nhân), chỉ khác là truy vết theo phiên/charter thay vì theo test case ID. (Đáp án in trong bộ đề gốc là (b) — sai hiển nhiên: actual result là điều vừa quan sát được.)",
     "kw_stem": [
-      "EXPLORATORY testing"
+      "EXPLORATORY testing",
+      "configuration"
     ],
     "kw_answer": [
       "Test case identifier"
@@ -15616,7 +15786,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Defect report tồn tại để GIÚP CHẨN ĐOÁN VÀ SỬA nhanh nhất: mọi quan sát, manh mối, giả thuyết CÓ CƠ SỞ về nguyên nhân (như ở bài trước: “nghi cấu hình bit parity”) đều nên đưa vào — ghi rõ là NHẬN ĐỊNH/GIẢ THUYẾT, tách bạch với phần sự kiện — vì nó có thể tiết kiệm cho developer hàng giờ khoanh vùng ⇒ (c). Ranh giới cần giữ: khác với việc CHỈ ĐỊNH CÁCH SỬA (không phải mục tiêu của bug report — xem Câu 30 – Đề 6), một gợi ý nguyên nhân là thông tin hỗ trợ chẩn đoán hợp lệ. (a) và (b) cứng nhắc quá mức — “khách quan” nghĩa là không phán xét con người và tách sự kiện khỏi suy đoán, chứ không cấm chia sẻ manh mối; (d) hứa hẹn sai — gợi ý nguyên nhân không bảo đảm gì về regression.",
     "kw_stem": [
       "tester",
-      "report"
+      "report",
+      "hypothesis"
     ],
     "kw_answer": [
       "observations"
@@ -15671,7 +15842,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Với ỨNG DỤNG WEB, hành vi “bấm ENTER không có phản hồi” rất thường PHỤ THUỘC TRÌNH DUYỆT (khác engine, khác xử lý sự kiện/JavaScript). Báo cáo hiện thiếu hẳn thông tin MÔI TRƯỜNG CLIENT — thiếu nó developer không thể tái hiện đáng tin: thử trên trình duyệt khác có thể không thấy lỗi và defect bị trả về “not reproducible”. Vậy bổ sung quan trọng nhất là TRÌNH DUYỆT (kèm phiên bản) đã dùng ⇒ (d). (a) phân tích tác động không phải nội dung của incident report; (b) GÁN NGƯỜI SỬA là việc của quy trình triage/quản lý defect, không phải của người báo cáo; (c) timestamp chính xác hữu ích (đối chiếu log server) nhưng kém quan trọng hơn nhiều so với thông tin môi trường phục vụ tái hiện.",
     "kw_stem": [
       "Test case",
-      "Defect"
+      "Defect",
+      "improvement"
     ],
     "kw_answer": [
       "web browser"
@@ -15725,7 +15897,9 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây KHÔNG phải là cách sử dụng hợp lệ bao phủ quyết định (nhánh)?",
     "explanation_vi": "Decision/branch coverage đo mức độ các KẾT CỤC QUYẾT ĐỊNH (điểm rẽ nhánh) đã được thực thi. Nó áp dụng được cho mọi cấu trúc có điểm quyết định: (a) một chương trình đơn lẻ — cách dùng chuẩn nhất; (b) cả LUỒNG QUY TRÌNH NGHIỆP VỤ — các điểm rẽ nhánh của quy trình cũng là “decision” có thể phủ; (d) đặt NGƯỠNG MỤC TIÊU dưới 100% (ví dụ 50%) làm exit criteria là cách dùng hợp lệ, phổ biến của mọi số đo độ phủ. Riêng (c) — kiểm tra các LỜI GỌI giữa các module — thuộc về độ phủ KHÁC (call coverage / phủ giao diện ở mức integration), không phải decision coverage: một lời gọi hàm không phải là “kết cục quyết định” ⇒ (c).",
     "kw_stem": [
-      "NOT"
+      "NOT",
+      "branch",
+      "decision"
     ],
     "kw_answer": [
       "program module"
@@ -15780,7 +15954,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Quan hệ bao hàm giữa branch và statement coverage CHỈ ĐÚNG TẠI MỨC 100%: 100% branch ⇒ 100% statement. Ở các mức MỘT PHẦN, không có bảo đảm toán học nào: 80% số nhánh được đi qua có thể tương ứng với tỷ lệ câu lệnh bất kỳ — ví dụ 20% nhánh chưa phủ lại dẫn vào những khối lệnh RẤT DÀI, khiến statement coverage tụt sâu dưới 80% ⇒ test manager SAI, và exit criterion chưa thể tuyên bố đạt khi chưa đo đúng số đo đã cam kết ⇒ (a). (b) bịa ra quan hệ vô lý; (c) sai chiều — statement là tiêu chí YẾU hơn, không suy ra branch; (d) chính là ngộ nhận cần tránh: quan hệ bao hàm không “tỷ lệ hóa” được xuống dưới mức 100%. Bài học quản lý: exit criteria phải được ĐO ĐÚNG như định nghĩa, không suy diễn thay thế.",
     "kw_stem": [
       "statement coverage",
-      "BRANCH coverage"
+      "BRANCH coverage",
+      "therefore"
     ],
     "kw_answer": [
       "direct relationship"
@@ -15891,7 +16066,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Một chương trình điều khiển một công tắc bằng ba nút: “ON” bật công tắc (hoặc để nó bật); “TẮT” tắt nó đi (hoặc tắt nó đi); “Chuyển đổi” thay đổi trạng thái hiện tại. Sơ đồ trạng thái (2 trạng thái, 6 lần chuyển tiếp) và ca kiểm thử đã thực hiện được hiển thị trong hình: Nhấp vào BẬT → công tắc BẬT; Nhấp vào Chuyển đổi → TẮT; Nhấp vào BẬT → BẬT; Nhấp vào TẮT → TẮT; Nhấp vào Chuyển đổi → BẬT. Trạng thái ban đầu của switch chưa được xác định. Bao nhiêu phần trăm chuyển đổi trong sơ đồ được ĐẢM BẢO sẽ được bao phủ bởi test case (ca kiểm thử) này (tức là trong trường hợp có phạm vi bao phủ tối thiểu)?",
     "explanation_vi": "Mô hình có 6 chuyển: ON@ON, ON@OFF, OFF@ON, OFF@OFF, Toggle@ON, Toggle@OFF (mỗi nút từ mỗi trạng thái). Vì trạng thái đầu KHÔNG BIẾT, xét cả hai kịch bản — lưu ý chuỗi kết quả mong đợi (ON, OFF, ON, OFF, ON) đều thỏa trong cả hai: • Ban đầu OFF: ON (OFF→ON: phủ ON@OFF) → Toggle (ON→OFF: Toggle@ON) → ON (OFF→ON: LẶP LẠI ON@OFF) → OFF (ON→OFF: OFF@ON) → Toggle (OFF→ON: Toggle@OFF) ⇒ phủ 4/6 ≈ 66%. •\n\nBan đầu ON: ON (ON→ON: ON@ON) → Toggle (Toggle@ON) → ON (ON@OFF) → OFF (OFF@ON) → Toggle (Toggle@OFF) ⇒ 5/6 ≈ 83%. Mức ĐƯỢC BẢO ĐẢM là trường hợp tối thiểu: 4/6 ≈ 66% ⇒ (d). Cả hai kịch bản đều không chạm OFF@OFF. (Đáp án in trong bộ đề gốc là 83% — sai vì lấy kịch bản thuận lợi thay vì kịch bản tối thiểu như chính đề yêu cầu.)",
     "kw_stem": [
-      "test case"
+      "test case",
+      "minimum-coverage"
     ],
     "kw_answer": [
       "66%"
@@ -16005,7 +16181,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Ràng buộc logic quyết định khung xương: (e) PHẢI CHẠY ĐẦU vì chỉ admin mới tạo được standard user — chưa có standard user thì mọi test khác bất khả thi (loại ngay hai phương án mở màn bằng a). Kế đến (a): đăng nhập standard user và tạo customer account — vừa là re-test (từng fail) vừa TẠO DỮ LIỆU khách hàng cho các bước sau. Nhóm re-test còn lại {c, d} phải đi TRƯỚC test chưa từng fail (b); trong nhóm này, (c) tạo hóa đơn CẦN CÓ ĐƠN HÀNG tồn tại trước — nên (d) “đặt 2+ món” (re-test, sinh dữ liệu đơn hàng) chạy trước (c) dù (c) mang priority 1: PHỤ THUỘC DỮ LIỆU thắng thứ tự ưu tiên, vì không có đơn thì test hóa đơn không thể chạy. Cuối cùng là (b). Vậy e → a → d → c → b ⇒ (d). Phương án (c) sai vì xếp (b) — test chưa fail — chen TRƯỚC hai re-test c, d, vi phạm yêu cầu “re-tests first”. (Đáp án in trong bộ đề gốc là (c) — sai.)",
     "kw_stem": [
       "test execution",
-      "dependencies"
+      "dependencies",
+      "create/amend/delete"
     ],
     "kw_answer": [
       "e, a, d, c, b"
@@ -16059,7 +16236,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Một công ty tạo ra phần mềm quản lý thư viện đã giành được hợp đồng viết ứng dụng quản lý kho tại một hiệu thuốc bệnh viện lớn. Người quản lý kiểm tra quyết định rằng chính sách kiểm tra và tất cả các quy trình làm việc phải được xem xét và cập nhật để đáp ứng thách thức mới này. Điều nào sau đây là lời giải thích TỐT NHẤT cho quyết định này?",
     "explanation_vi": "Đây là nguyên tắc “TESTING IS CONTEXT DEPENDENT” vận vào quản trị kiểm thử: chuyển từ phần mềm THƯ VIỆN sang phần mềm DƯỢC BỆNH VIỆN nghĩa là bước vào lĩnh vực liên quan AN TOÀN SINH MẠNG, với chuẩn chất lượng, quy định pháp lý và HỒ SƠ RỦI RO hoàn toàn khác (sai tồn kho thuốc có thể gây hại cho bệnh nhân) — vì vậy test policy, mức độ nghiêm ngặt, độ phủ yêu cầu, chuẩn tài liệu và quy trình làm việc đều phải được RÀ SOÁT, CẬP NHẬT cho khớp bối cảnh mới ⇒ (d). (a) và (b) chỉ nhìn vào ngân sách/kích thước — không phải bản chất: một hệ nhỏ trong y tế vẫn đòi kiểm thử ngặt hơn một hệ lớn ít rủi ro; (c) là phát biểu lảng tránh, không giải thích được quyết định.",
     "kw_stem": [
-      "test manager"
+      "test manager",
+      "inventories"
     ],
     "kw_answer": [
       "quality requirements"
@@ -16333,7 +16511,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Mô hình TESTING QUADRANTS chia hoạt động kiểm thử theo hai trục: HƯỚNG CÔNG NGHỆ hay HƯỚNG NGHIỆP VỤ, và HỖ TRỢ NHÓM (định hướng phát triển) hay PHÊ PHÁN SẢN PHẨM (tìm điểm yếu). (1) unit test và component integration test tự động = Q1: technology-facing + hỗ trợ nhóm — lưới an toàn chạy liên tục trong CI. (2) usability testing và phiên exploratory = Q3: business-facing + phê phán sản phẩm — đánh giá từ góc nhìn người dùng ⇒ (a). Tham chiếu thêm: Q2 = business-facing hỗ trợ nhóm (kiểm thử chức năng từ acceptance criteria, các kịch bản BDD); Q4 = technology-facing phê phán sản phẩm (hiệu năng, bảo mật, độ tin cậy). Giá trị của mô hình: ngôn ngữ chung để bảo đảm chiến lược test cân bằng đủ bốn góc.",
     "kw_stem": [
       "exploratory testing",
-      "usability testing"
+      "TESTING QUADRANTS",
+      "technology-facing"
     ],
     "kw_answer": [
       "technology-facing"
@@ -16442,7 +16621,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Một người kiểm tra đã phát hiện ra rằng tính toán chiết khấu sai trên trang thanh toán. Nhận xét về báo cáo lỗi nào sau đây tuân theo hướng dẫn giao tiếp của CTFL v4.0 TỐT NHẤT?",
     "explanation_vi": "Giao tiếp defect hiệu quả theo v4.0: PHÊ BÌNH SẢN PHẨM, KHÔNG PHÊ BÌNH CON NGƯỜI; KHÁCH QUAN và CỤ THỂ — sự kiện, bước tái hiện, kết quả thực tế so với mong đợi kèm căn cứ (tham chiếu quy tắc 4.3), bối cảnh (build, dữ liệu), bằng chứng (ảnh chụp), và TÁC ĐỘNG kèm đề nghị mang tính XÂY DỰNG (“chặn bộ regression, mong sửa trong sprint”) — phương án (c) hội đủ ⇒ (c). (a) công kích cá nhân — phá hủy quan hệ hợp tác, chính là điều tâm lý học kiểm thử cảnh báo; (b) cường điệu mơ hồ (“hỏng hết”) — không tái hiện được, dễ bị bác; (d) trì hoãn thông tin — defect report mất giá trị khi thiếu chi tiết lúc còn nóng.",
     "kw_stem": [
-      "defect report"
+      "defect report",
+      "communication"
     ],
     "kw_answer": [
       "regression suite"
@@ -16496,10 +16676,11 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Trong quá trình KẾ HOẠCH POKER cho một nhiệm vụ kiểm thử, hầu hết các thành viên trong nhóm đều đưa ra 5 điểm câu chuyện, nhưng một tester (kiểm thử viên) có kinh nghiệm cho thấy 13. Theo phương pháp ước tính được mô tả trong CTFL v4.0, nhóm nên làm gì tiếp theo?",
     "explanation_vi": "Giá trị thật của planning poker (một dạng Wideband Delphi) nằm ở BƯỚC THẢO LUẬN sau khi lật bài: khi ước lượng phân kỳ, những người ở HAI CỰC trình bày lý lẽ — con số 13 của tester giàu kinh nghiệm có thể phản ánh một PHỨC TẠP ẨN (dữ liệu khó dựng, môi trường đặc thù, rủi ro regression) mà số đông chưa thấy; nhóm trao đổi, rồi ƯỚC LƯỢNG LẠI qua các vòng đến khi HỘI TỤ ĐỒNG THUẬN ⇒ (c). Cơ chế “giấu bài rồi lật cùng lúc” tồn tại chính là để tri thức thiểu số không bị số đông đè trước khi kịp nói. (a) vứt bỏ đúng thông tin quý nhất; (b) trung bình máy móc né tránh việc HỌC từ chênh lệch; (d) áp đặt từ bên ngoài phá hỏng cả tính chính xác lẫn cam kết của nhóm với con số.",
     "kw_stem": [
-      "PLANNING POKER"
+      "PLANNING POKER",
+      "experienced"
     ],
     "kw_answer": [
-      "hidden complexity"
+      "consensus"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -16551,7 +16732,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "v4.0 chuẩn hóa: mỗi kỹ thuật xác định các COVERAGE ITEM của nó, và ĐỘ PHỦ = số coverage item ĐÃ ĐƯỢC THỰC THI ÷ TỔNG số coverage item × 100%. Với EP, coverage item = các PHÂN VÙNG đã nhận diện (cả hợp lệ lẫn không hợp lệ). Ở đây 4 phân vùng, đã thực thi 3 (Bronze, Silver, một giá trị không hợp lệ; Gold chưa) → 3/4 = 75% ⇒ (b). Con số này lập tức chỉ ra test còn thiếu: một test cho phân vùng Gold sẽ đưa độ phủ lên 100%. (a) nhầm “có chạy test” với “phủ đủ”; (c) sai — phân vùng KHÔNG hợp lệ cũng là coverage item; (d) sai — black-box hoàn toàn đo được độ phủ theo item của test basis, chỉ khác white-box ở LOẠI item.",
     "kw_stem": [
       "equivalence partitioning",
-      "test suite"
+      "test suite",
+      "identifying"
     ],
     "kw_answer": [
       "exercised"
@@ -16606,7 +16788,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Tiêu chí phân loại của v4.0: QA hướng QUY TRÌNH — thiết lập, tuân thủ và cải tiến quy trình tốt để PHÒNG NGỪA defect; QC hướng SẢN PHẨM — các hoạt động (tĩnh lẫn động) PHÁT HIỆN defect và đo mức chất lượng đạt được. Áp vào: (1) định nghĩa và audit QUY TRÌNH phát triển → QA; (3) phân tích số đo quy trình để phòng ngừa defect tương lai → QA; (2) THỰC THI system test trên bản release candidate → QC (kiểm thử động — một hình thức QC); (4) REVIEW tài liệu thiết kế để tìm defect → QC (kiểm thử tĩnh vẫn là soi SẢN PHẨM). Vậy QA: 1, 3; QC: 2, 4 ⇒ (a). Điểm hay bị nhầm: review là “tĩnh” nhưng vẫn thuộc QC vì đối tượng là work product, không phải quy trình.",
     "kw_stem": [
       "quality assurance",
-      "quality control"
+      "quality control",
+      "organization's"
     ],
     "kw_answer": [
       "QA: 1 and 3; QC: 2 and 4"
@@ -16715,7 +16898,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Trong một công ty sản xuất sản phẩm nhỏ, các nhà phát triển chỉ kiểm tra mã của riêng họ; không có bước kiểm tra nào khác trước khi phát hành và các lỗi thoát ngày càng tăng. Công ty không thể thuê bất cứ ai mới trong quý này. Hành động nào NHẤT sẽ làm tăng mức độ độc lập của kiểm thử trong các ràng buộc hiện có?",
     "explanation_vi": "Thang ĐỘ ĐỘC LẬP của v4.0 đi từ thấp đến cao: (0) tác giả tự test — mức hiện tại của công ty; (1) NGƯỜI KHÁC TRONG CÙNG NHÓM test — chính là cross-testing ở phương án (b); (2) đội test độc lập trong tổ chức; (3) tester ngoài tổ chức. Với ràng buộc không tuyển mới, bước nhảy khả thi ngay là mức (1): đồng nghiệp KHÁC tác giả kiểm thử tính năng và peer review chéo — đưa vào một cặp mắt không mang thiên kiến của tác giả với chi phí gần bằng không ⇒ (b). (a) tác giả tự chạy lại bao nhiêu lần vẫn là mức 0 — thiên kiến không đổi; (c) trì hoãn cả năm trong khi defect đang lọt là bỏ mặc vấn đề; (d) cực đoan vô lý — bỏ kiểm thử làm mọi thứ tồi tệ hơn.",
     "kw_stem": [
-      "independence of testing"
+      "independence of testing",
+      "constraints"
     ],
     "kw_answer": [
       "Introduce cross-testing"
@@ -16769,7 +16953,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Tập hợp các phương pháp thực hành nào sau đây TỐT NHẤT minh họa cách tiếp cận dịch chuyển sang trái được mô tả trong CTFL v4.0?",
     "explanation_vi": "SHIFT-LEFT nghĩa là kéo hoạt động kiểm thử/phản hồi chất lượng về PHÍA TRÁI (sớm hơn) trên dòng thời gian dự án. Các thực hành tiêu biểu mà v4.0 liệt kê: REVIEW đặc tả yêu cầu ngay từ góc nhìn kiểm thử; viết test TRƯỚC khi lập trình (test-first); dùng CI để mỗi lần commit đều tự động chạy component test và PHÂN TÍCH TĨNH; thực hiện kiểm thử PHI CHỨC NĂNG sớm ở mức component khi khả thi — đúng trọn gói phương án (a). Lưu ý v4.0: shift-left không có nghĩa bỏ quên giai đoạn sau, và có thể đòi thêm effort đào tạo/công cụ lúc đầu nhưng tiết kiệm lớn về sau. (b) là shift-RIGHT tiêu cực (dồn cuối); (c) là thuê ngoài — không liên quan; (d) chỉ kiểm sau khi lên production — muộn nhất có thể.",
     "kw_stem": [
-      "shift-left"
+      "shift-left",
+      "illustrates"
     ],
     "kw_answer": [
       "non-functional testing"
@@ -17043,10 +17228,11 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Phát biểu nào sau đây về phân vùng tương đương theo CTFL v4.0 là ĐÚNG?",
     "explanation_vi": "Các tính chất nền tảng của EP theo v4.0: phân vùng được suy ra từ test basis sao cho mọi phần tử TRONG CÙNG một phân vùng được hệ thống XỬ LÝ NHƯ NHAU; các phân vùng phải là tập KHÔNG RỖNG, KHÔNG GIAO NHAU, và MỖI GIÁ TRỊ THUỘC ĐÚNG MỘT phân vùng; phân vùng chứa giá trị hợp lệ gọi là VALID partition, chứa giá trị không hợp lệ gọi là INVALID partition ⇒ (b). (a) vi phạm tính không giao nhau — nếu một giá trị thuộc hai phân vùng, khái niệm “đại diện” sụp đổ. (c) sai — có thể phân vùng cho cả đầu ra, giá trị nội bộ, điều kiện thời gian, tham số giao diện. (d) sai — một đại diện chỉ đại diện cho phân vùng CỦA NÓ, không nói gì về phân vùng khác.",
     "kw_stem": [
-      "equivalence partitioning"
+      "equivalence partitioning",
+      "according"
     ],
     "kw_answer": [
-      "called invalid"
+      "invalid values"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -17262,7 +17448,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Theo CTFL v4.0, kỹ thuật nào sau đây là điển hình để XÁC ĐỊNH RỦI RO (tạo danh sách rủi ro sản phẩm)?",
     "explanation_vi": "NHẬN DIỆN RỦI RO — bước đầu của risk analysis — dùng các kỹ thuật huy động tri thức của các bên liên quan: BRAINSTORMING (động não tập thể), WORKSHOP chuyên đề, PHỎNG VẤN các bên liên quan và chuyên gia, phân tích NHÂN – QUẢ (cause-effect), CHECKLIST rủi ro có sẵn của tổ chức, và khai thác BÀI HỌC KINH NGHIỆM/dữ liệu từ các dự án trước ⇒ (a). Càng nhiều góc nhìn tham gia, danh sách rủi ro càng đầy đủ. Sau bước này mới đến RISK ASSESSMENT (phân loại, ước lượng likelihood × impact, xếp ưu tiên — xem Câu 2 – Đề 4 và Câu 6 – Đề 6). (b), (c), (d) là kỹ thuật/hoạt động kiểm thử, không phải kỹ thuật nhận diện rủi ro.",
     "kw_stem": [
-      "list"
+      "list",
+      "IDENTIFICATION"
     ],
     "kw_answer": [
       "risk checklists"
@@ -17371,7 +17558,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Theo CTFL v4.0, quản lý cấu hình (CM) cung cấp những gì để hỗ trợ kiểm thử?",
     "explanation_vi": "v4.0: CM hỗ trợ kiểm thử bằng cách bảo đảm mọi CONFIGURATION ITEM — test item (các phần của test object), testware (test plan, test case, script, dữ liệu), báo cáo — được ĐỊNH DANH DUY NHẤT, KIỂM SOÁT PHIÊN BẢN, GHI VẾT THAY ĐỔI và LIÊN KẾT với nhau cũng như với PHIÊN BẢN của test basis; nhờ đó luôn xác định được “bộ test phiên bản nào đã chạy trên test object phiên bản nào” và TÁI LẬP được kết quả ⇒ (b). v4.0 bổ sung: trong DevOps, CM thường được tự động hóa ngay trong pipeline CI/CD. (a) CM không sửa defect; (c) CM và defect management là hai quy trình hỗ trợ khác nhau; (d) CM không sinh test case.",
     "kw_stem": [
-      "configuration management"
+      "configuration management",
+      "According"
     ],
     "kw_answer": [
       "test basis"
@@ -17425,10 +17613,11 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây là lợi ích của việc tự động hóa kiểm thử (test automation) theo CTFL v4.0?",
     "explanation_vi": "Lợi ích của tự động hóa kiểm thử theo v4.0: TIẾT KIỆM THỜI GIAN cho mỗi lần chạy — giải phóng tester để thiết kế các test MỚI, SÂU HƠN (kể cả exploratory); PHẢN HỒI NHANH hơn cho developer (đặc biệt trong CI); tính NHẤT QUÁN và LẶP LẠI ĐƯỢC của việc thực thi; số đo KHÁCH QUAN hơn (độ phủ, thống kê); giảm sai sót thao tác của con người trong công việc lặp lại ⇒ (b). (a) cực đoan sai — tự động hóa BỔ TRỢ chứ không thay thế kiểm thử thủ công/khám phá; (c) sai — bảo trì test tự động là chi phí đáng kể, chính là một RỦI RO nếu xem nhẹ; (d) công cụ không quyết định chiến lược kiểm thử.",
     "kw_stem": [
-      "test automation"
+      "test automation",
+      "according"
     ],
     "kw_answer": [
-      "objective measurement"
+      "test execution"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -17479,7 +17668,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Theo CTFL v4.0, kiểm thử phi chức năng đánh giá các đặc tính được xác định trong mô hình chất lượng ISO/IEC 25010. Danh sách nào sau đây CHỈ chứa các đặc điểm chất lượng phi chức năng từ mô hình đó?",
     "explanation_vi": "v4.0 tham chiếu mô hình chất lượng ISO/IEC 25010: ngoài FUNCTIONAL SUITABILITY (thuộc kiểm thử chức năng), các đặc tính PHI CHỨC NĂNG gồm: PERFORMANCE EFFICIENCY (hiệu năng), COMPATIBILITY (tương thích), USABILITY (khả dụng — v4.0 gọi interaction capability), RELIABILITY (tin cậy), SECURITY (bảo mật), MAINTAINABILITY (bảo trì được), PORTABILITY (khả chuyển — flexibility), SAFETY — phương án (a) chỉ gồm các đặc tính phi chức năng ⇒ (a). (b) là ba đặc tính con của FUNCTIONAL suitability — thuộc kiểm thử chức năng; (c) là các tiêu chí độ phủ white-box; (d) là các loại kiểm thử liên quan thay đổi/bảo trì, không phải đặc tính chất lượng.",
     "kw_stem": [
-      "non-functional testing"
+      "non-functional testing",
+      "characteristics"
     ],
     "kw_answer": [
       "Performance efficiency"
@@ -17534,10 +17724,11 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "v4.0 nhấn mạnh: cách truyền đạt TRẠNG THÁI KIỂM THỬ phải PHÙ HỢP VỚI NGƯỜI NHẬN và BỐI CẢNH dự án — mối quan tâm của ban quản lý khác với của developer hay khách hàng. Hình thức có thể là trao đổi TRỰC TIẾP/verbal, DASHBOARD trực tuyến, kênh liên lạc điện tử, tài liệu chính thức; trong Agile, trạng thái thường hiển thị trên TASK BOARD/burn-down chart và được cập nhật trong DAILY STAND-UP; môi trường có quy định chặt (an toàn, pháp lý) vẫn cần BÁO CÁO VĂN BẢN chính thức ⇒ (b). (a) và (c) cứng nhắc sai; (d) đi ngược vai trò giao tiếp của tester và test management role.",
     "kw_stem": [
       "According",
-      "stakeholders"
+      "stakeholders",
+      "communicated"
     ],
     "kw_answer": [
-      "Agile settings"
+      "electronic communication"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -17643,7 +17834,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Một màn hình chứa ba điều kiện Boolean độc lập (mỗi điều kiện chỉ có thể Đúng hoặc Sai). Nếu một bảng quyết định ĐẦY ĐỦ (trước khi thu gọn) được tạo cho các điều kiện này, thì bảng đó sẽ chứa bao nhiêu cột (quy tắc)?",
     "explanation_vi": "Bảng quyết định ĐẦY ĐỦ liệt kê MỌI TỔ HỢP giá trị của các điều kiện. Với n điều kiện Boolean, số cột (rule) = 2^n. Ở đây n = 3 → 2³ = 8 cột ⇒ (c). Ghi nhớ nhanh: 2 điều kiện → 4 cột; 3 → 8; 4 → 16 (tăng theo lũy thừa — vì vậy v4.0 giới thiệu kỹ thuật RÚT GỌN bảng: gộp các cột mà một điều kiện không ảnh hưởng kết quả bằng ký hiệu “–” (don't care), gọi là collapsed decision table — như bảng phí sân golf ở Câu 32 phía trên đã dùng “don't care”). (a) là số điều kiện; (b) = 2n; (d) = 3² — các cách tính sai thường gặp.",
     "kw_stem": [
-      "decision table"
+      "decision table",
+      "independent"
     ],
     "kw_answer": [
       "8"
@@ -17698,7 +17890,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "v4.0 nêu rõ đóng góp của tester ở HAI cấp lập kế hoạch: với RELEASE planning — review và làm rõ user story ở mức khái quát, ước lượng sơ bộ, xác định cách tiếp cận kiểm thử cho release; với ITERATION planning — tham gia PHÂN TÍCH RỦI RO CHI TIẾT của từng user story, ƯỚC LƯỢNG CÔNG SỨC KIỂM THỬ cho các story được chọn, đánh giá TÍNH KIỂM THỬ ĐƯỢC (testability), và TÁCH user story thành các TASK (đặc biệt là task kiểm thử) ⇒ (b). (a), (c), (d) là công việc của kinh doanh, marketing và vận hành — không phải đóng góp kiểm thử trong lập kế hoạch.",
     "kw_stem": [
       "According",
-      "planning"
+      "planning",
+      "contribution"
     ],
     "kw_answer": [
       "risk analysis"
@@ -17808,7 +18001,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "v4.0 nhóm công cụ theo hoạt động được hỗ trợ: công cụ QUẢN LÝ TESTING & TESTWARE (quản lý test, defect, yêu cầu, truy vết); công cụ KIỂM THỬ TĨNH (hỗ trợ review, PHÂN TÍCH TĨNH mã — đúng như phương án b); công cụ THIẾT KẾ & HIỆN THỰC test (model- based, sinh test data); công cụ THỰC THI TEST & ĐO ĐỘ PHỦ (chạy test tự động, coverage); công cụ KIỂM THỬ PHI CHỨC NĂNG (hiệu năng, bảo mật); công cụ DEVOPS (CI/CD pipeline, build tự động); công cụ CỘNG TÁC; công cụ hỗ trợ khả năng mở rộng/chuẩn hóa (máy ảo, container) ⇒ (b). (a) ghép đo độ phủ vào nhóm quản lý — sai (thuộc nhóm thực thi & coverage); (c) ghép quản lý yêu cầu vào nhóm thực thi — sai; (d) DevOps tools phục vụ pipeline tích hợp/giao hàng liên tục, không phải vẽ sơ đồ.",
     "kw_stem": [
       "CTFL",
-      "group"
+      "group",
+      "pairings"
     ],
     "kw_answer": [
       "supports reviews"
@@ -17917,7 +18111,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Theo CTFL v4.0, phần mềm kiểm thử được tạo ra dưới dạng sản phẩm đầu ra từ các hoạt động kiểm thử. Điều nào sau đây khớp chính xác hoạt động kiểm thử với một trong các sản phẩm công việc điển hình của nó?",
     "explanation_vi": "v4.0 liệt kê testware theo TỪNG hoạt động: test PLANNING tạo ra test plan, lịch trình, risk register, entry/exit criteria; test MONITORING AND CONTROL tạo ra test progress report, tài liệu chỉ đạo kiểm soát; test ANALYSIS tạo ra các test condition được ưu tiên hóa (và kết quả đánh giá defect của test basis); test DESIGN tạo ra test case, test charter, yêu cầu về test data và môi trường; test IMPLEMENTATION tạo ra TEST PROCEDURE, KỊCH BẢN TỰ ĐỘNG, TEST SUITE, test data, phần tử môi trường; test EXECUTION tạo ra test log, defect report; test COMPLETION tạo ra test completion report, các bài học và mục cải tiến ⇒ (b) đúng. (a), (c), (d) đều ghép sai hoạt động với sản phẩm.",
     "kw_stem": [
-      "testware"
+      "testware",
+      "According"
     ],
     "kw_answer": [
       "Test implementation"
@@ -17971,7 +18166,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Câu nào sau đây về tác động của vòng đời phát triển phần mềm đã chọn đối với việc kiểm thử là ĐÚNG?",
     "explanation_vi": "Mô hình vòng đời ảnh hưởng trực tiếp đến phạm vi, thời điểm và cách tổ chức kiểm thử. Trong phát triển LẶP/TĂNG TRƯỞNG, hệ thống lớn dần qua từng increment; mỗi thay đổi có thể phá vỡ những phần đã bàn giao trước, nên REGRESSION testing ngày càng quan trọng và cần đi kèm mỗi vòng lặp (thường phải tự động hóa) ⇒ (b). (a) sai: trong mô hình tuần tự, kiểm thử ĐỘNG của hệ thống tích hợp chỉ chạy được ở giai đoạn sau khi có phần mềm — giai đoạn yêu cầu chỉ có kiểm thử tĩnh (review) và chuẩn bị. (c) phủ nhận toàn bộ luận điểm của mục 2.1.1. (d) cực đoan sai: Agile tinh gọn tài liệu chứ không xóa bỏ tài liệu kiểm thử.",
     "kw_stem": [
-      "impact"
+      "impact",
+      "lifecycle"
     ],
     "kw_answer": [
       "regression testing"
@@ -18025,7 +18221,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Trong kiểm thử chuyển trạng thái theo CTFL v4.0, câu nào sau đây về tiêu chí bao phủ là ĐÚNG?",
     "explanation_vi": "v4.0 định nghĩa các mức phủ cho state transition testing: ALL-STATES coverage — mỗi TRẠNG THÁI được ghé ít nhất một lần (mức yếu); VALID TRANSITIONS coverage (còn gọi 0-SWITCH coverage) — mỗi CHUYỂN TRẠNG THÁI HỢP LỆ được thực thi ít nhất một lần; ALL TRANSITIONS coverage — phủ cả các chuyển KHÔNG hợp lệ được thể hiện trong bảng trạng thái. Vì mọi trạng thái (có thể đạt tới) đều là đầu mút của các chuyển hợp lệ, phủ hết chuyển hợp lệ đương nhiên ghé hết trạng thái: 100% valid transitions ⇒ 100% all-states; chiều ngược lại KHÔNG đúng ⇒ (b). (c) sai — số test thường khác nhau; (d) sai — chuyển không hợp lệ thuộc mức all TRANSITIONS coverage.",
     "kw_stem": [
-      "state transition testing"
+      "state transition testing",
+      "according"
     ],
     "kw_answer": [
       "0-switch coverage"
@@ -18135,7 +18332,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "v4.0 đơn giản hóa còn HAI vai trò chính: TEST MANAGEMENT ROLE — chịu trách nhiệm tổng thể về quy trình kiểm thử, đội kiểm thử và lãnh đạo các hoạt động kiểm thử (lập kế hoạch, giám sát – kiểm soát, hoàn tất); và TESTING ROLE — chịu trách nhiệm khía cạnh kỹ thuật/kỹ nghệ của kiểm thử (phân tích, thiết kế, hiện thực, thực thi). Syllabus lưu ý: một người có thể đảm nhận cả hai vai trò cùng lúc, và vai trò quản lý có thể do team lead, test manager, development manager… nắm giữ tùy bối cảnh ⇒ (a). (c) moderator/scribe là vai trò TRONG REVIEW, không phải vai trò kiểm thử tổng quát; (b) và (d) không phải cách phân vai của syllabus.",
     "kw_stem": [
       "CTFL",
-      "pairs"
+      "pairs",
+      "principal"
     ],
     "kw_answer": [
       "management role"
@@ -18190,7 +18388,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Product risk control gồm các cách ĐÁP ỨNG rủi ro: giảm thiểu (mitigation), chấp nhận (acceptance — có thể kèm kế hoạch dự phòng), chuyển giao (transfer, ví dụ mua bảo hiểm), né tránh (avoidance — bỏ tính năng). GIẢM THIỂU BẰNG KIỂM THỬ nghĩa là dùng chính hoạt động kiểm thử để hạ mức rủi ro: tăng cường độ và độ ưu tiên kiểm thử ở vùng rủi ro cao, chọn tester đủ kinh nghiệm, áp mức độc lập phù hợp, thực hiện review/static analysis, áp dụng kỹ thuật và mức độ phủ thích hợp, chạy regression ⇒ (b). (a) là chuyển giao rủi ro; (c) là chấp nhận rủi ro; (d) là né tránh rủi ro — cả ba đều không phải “mitigation THÔNG QUA kiểm thử”.",
     "kw_stem": [
       "risk MITIGATION",
-      "product risk"
+      "product risk",
+      "control"
     ],
     "kw_answer": [
       "priority"
@@ -18354,8 +18553,9 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây TỐT NHẤT mô tả giá trị đặc biệt của kiểm thử hộp trắng (white-box) so với kiểm thử hộp đen (black-box)?",
     "explanation_vi": "Giá trị đặc thù của white-box theo v4.0: kiểm thử black-box chỉ suy dẫn test từ ĐẶC TẢ, nên những phần mã đã được hiện thực nhưng KHÔNG được đặc tả mô tả (nhánh xử lý ngầm, code thừa, hành vi bổ sung) có thể không bao giờ được thực thi; các số đo độ phủ white-box (statement, branch) phát hiện những vùng mã chưa được test đó để bổ sung test — white-box “đo được sự thiếu hụt” mà black-box không nhìn thấy ⇒ (c). (a) vi phạm nguyên tắc 1 — kiểm thử không chứng minh được sự vắng mặt của defect (chạy hết code vẫn có thể sai so với nhu cầu). (b) sai: vẫn cần đặc tả để biết KẾT QUẢ MONG ĐỢI. (d) sai: white-box áp dụng được ở mọi test level.",
     "kw_stem": [
+      "black-box testing",
       "white-box testing",
-      "black-box testing"
+      "distinctive"
     ],
     "kw_answer": [
       "untested code"
@@ -18409,7 +18609,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Định dạng nào sau đây thường được sử dụng để viết tiêu chí chấp nhận cho câu chuyện của người dùng?",
     "explanation_vi": "Hai định dạng phổ biến để viết acceptance criteria theo syllabus: (1) HƯỚNG KỊCH BẢN (scenario-oriented) — điển hình là cấu trúc Given/When/Then của BDD; (2) HƯỚNG QUY TẮC (rule-oriented) — danh sách gạch đầu dòng các điều kiện phải thỏa hoặc bảng ánh xạ đầu vào–đầu ra ⇒ (a). Acceptance criteria là thuộc tính của user story (chữ C thứ ba — Confirmation), gắn với NHU CẦU và hành vi quan sát được, không phải chi tiết hiện thực: (b) pseudo-code và (d) danh sách module phải sửa là góc nhìn cài đặt; (c) sequence diagram là tài liệu thiết kế, không phải định dạng chuẩn của acceptance criteria.",
     "kw_stem": [
-      "acceptance criteria"
+      "acceptance criteria",
+      "commonly"
     ],
     "kw_answer": [
       "scenario-oriented format"
@@ -18572,7 +18773,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Tester (kiểm thử viên) sử dụng ước tính ba điểm để ước tính nhiệm vụ kiểm thử. Ước tính lạc quan nhất là 2 người-ngày, ước tính có khả năng xảy ra nhất là 5 người-ngày, và ước tính bi quan nhất là 14 người-ngày. Sử dụng công thức tiêu chuẩn, ước tính cuối cùng cho nhiệm vụ là gì?",
     "explanation_vi": "Three-point estimation dùng công thức trung bình có trọng số (phân phối beta/PERT): E = (a + 4m + b) / 6, với a = ước lượng lạc quan nhất, m = khả dĩ nhất, b = bi quan nhất. Thay số: E = (2 + 4×5 + 14) / 6 = (2 + 20 + 14) / 6 = 36 / 6 = 6 person-days ⇒ (b). Có thể tính thêm sai số đo bằng SD = (b − a) / 6 = (14 − 2) / 6 = 2, nghĩa là ước lượng cuối là 6 ± 2 person-days. Ba kỹ thuật ước lượng khác mà v4.0 nêu: dựa trên tỷ số (ratios), ngoại suy (extrapolation) và Wideband Delphi (bao gồm biến thể planning poker).",
     "kw_stem": [
-      "three-point estimation"
+      "three-point estimation",
+      "standard"
     ],
     "kw_answer": [
       "6 person-days"
@@ -18627,7 +18829,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Retrospective (họp nhìn lại cuối iteration/release) hỏi ba câu: điều gì thành công nên giữ? điều gì chưa ổn có thể cải thiện? cách cải thiện và giữ thành công như thế nào? Lợi ích điển hình cho kiểm thử theo syllabus: tăng hiệu lực/hiệu suất kiểm thử (ví dụ cải tiến quy trình từ bài học rút ra), tăng chất lượng testware (qua việc cùng rà soát quy trình test), gắn kết nhóm và học hỏi, cải thiện chất lượng test basis, hợp tác dev–test tốt hơn ⇒ (b). (a), (c), (d) đều sai: retrospective KHÔNG thay thế lập kế hoạch, không thay thế quản lý defect và không phải cơ chế để bỏ qua exit criteria.",
     "kw_stem": [
       "typical",
-      "testing"
+      "testing",
+      "retrospectives"
     ],
     "kw_answer": [
       "testware"
@@ -18681,10 +18884,11 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Trong quá trình KẾ HOẠCH POKER cho một nhiệm vụ kiểm thử, hầu hết các thành viên trong nhóm đều đưa ra 5 điểm câu chuyện, nhưng một tester (kiểm thử viên) có kinh nghiệm cho thấy 13. Theo phương pháp ước tính được mô tả trong CTFL v4.0, nhóm nên làm gì tiếp theo?",
     "explanation_vi": "Giá trị thật của planning poker (một dạng Wideband Delphi) nằm ở BƯỚC THẢO LUẬN sau khi lật bài: khi ước lượng phân kỳ, những người ở HAI CỰC trình bày lý lẽ — con số 13 của tester giàu kinh nghiệm có thể phản ánh một PHỨC TẠP ẨN (dữ liệu khó dựng, môi trường đặc thù, rủi ro regression) mà số đông chưa thấy; nhóm trao đổi, rồi ƯỚC LƯỢNG LẠI qua các vòng đến khi HỘI TỤ ĐỒNG THUẬN ⇒ (c). Cơ chế “giấu bài rồi lật cùng lúc” tồn tại chính là để tri thức thiểu số không bị số đông đè trước khi kịp nói. (a) vứt bỏ đúng thông tin quý nhất; (b) trung bình máy móc né tránh việc HỌC từ chênh lệch; (d) áp đặt từ bên ngoài phá hỏng cả tính chính xác lẫn cam kết của nhóm với con số.",
     "kw_stem": [
-      "PLANNING POKER"
+      "PLANNING POKER",
+      "experienced"
     ],
     "kw_answer": [
-      "hidden complexity"
+      "consensus"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -18736,7 +18940,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "v4.0 chuẩn hóa: mỗi kỹ thuật xác định các COVERAGE ITEM của nó, và ĐỘ PHỦ = số coverage item ĐÃ ĐƯỢC THỰC THI ÷ TỔNG số coverage item × 100%. Với EP, coverage item = các PHÂN VÙNG đã nhận diện (cả hợp lệ lẫn không hợp lệ). Ở đây 4 phân vùng, đã thực thi 3 (Bronze, Silver, một giá trị không hợp lệ; Gold chưa) → 3/4 = 75% ⇒ (b). Con số này lập tức chỉ ra test còn thiếu: một test cho phân vùng Gold sẽ đưa độ phủ lên 100%. (a) nhầm “có chạy test” với “phủ đủ”; (c) sai — phân vùng KHÔNG hợp lệ cũng là coverage item; (d) sai — black-box hoàn toàn đo được độ phủ theo item của test basis, chỉ khác white-box ở LOẠI item.",
     "kw_stem": [
       "equivalence partitioning",
-      "test suite"
+      "test suite",
+      "identifying"
     ],
     "kw_answer": [
       "exercised"
@@ -18791,7 +18996,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Tiêu chí phân loại của v4.0: QA hướng QUY TRÌNH — thiết lập, tuân thủ và cải tiến quy trình tốt để PHÒNG NGỪA defect; QC hướng SẢN PHẨM — các hoạt động (tĩnh lẫn động) PHÁT HIỆN defect và đo mức chất lượng đạt được. Áp vào: (1) định nghĩa và audit QUY TRÌNH phát triển → QA; (3) phân tích số đo quy trình để phòng ngừa defect tương lai → QA; (2) THỰC THI system test trên bản release candidate → QC (kiểm thử động — một hình thức QC); (4) REVIEW tài liệu thiết kế để tìm defect → QC (kiểm thử tĩnh vẫn là soi SẢN PHẨM). Vậy QA: 1, 3; QC: 2, 4 ⇒ (a). Điểm hay bị nhầm: review là “tĩnh” nhưng vẫn thuộc QC vì đối tượng là work product, không phải quy trình.",
     "kw_stem": [
       "quality assurance",
-      "quality control"
+      "quality control",
+      "organization's"
     ],
     "kw_answer": [
       "QA: 1 and 3; QC: 2 and 4"
@@ -18900,7 +19106,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Trong một công ty sản xuất sản phẩm nhỏ, các nhà phát triển chỉ kiểm tra mã của riêng họ; không có bước kiểm tra nào khác trước khi phát hành và các lỗi thoát ngày càng tăng. Công ty không thể thuê bất cứ ai mới trong quý này. Hành động nào NHẤT sẽ làm tăng mức độ độc lập của kiểm thử trong các ràng buộc hiện có?",
     "explanation_vi": "Thang ĐỘ ĐỘC LẬP của v4.0 đi từ thấp đến cao: (0) tác giả tự test — mức hiện tại của công ty; (1) NGƯỜI KHÁC TRONG CÙNG NHÓM test — chính là cross-testing ở phương án (b); (2) đội test độc lập trong tổ chức; (3) tester ngoài tổ chức. Với ràng buộc không tuyển mới, bước nhảy khả thi ngay là mức (1): đồng nghiệp KHÁC tác giả kiểm thử tính năng và peer review chéo — đưa vào một cặp mắt không mang thiên kiến của tác giả với chi phí gần bằng không ⇒ (b). (a) tác giả tự chạy lại bao nhiêu lần vẫn là mức 0 — thiên kiến không đổi; (c) trì hoãn cả năm trong khi defect đang lọt là bỏ mặc vấn đề; (d) cực đoan vô lý — bỏ kiểm thử làm mọi thứ tồi tệ hơn.",
     "kw_stem": [
-      "independence of testing"
+      "independence of testing",
+      "constraints"
     ],
     "kw_answer": [
       "Introduce cross-testing"
@@ -18955,7 +19162,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Không thể chứng minh rằng không còn lỗi nào nữa trong hệ thống đang được kiểm thử. Xem nguyên tắc kiểm tra 1\nb) Không đúng. Xem nguyên tắc kiểm thử 7\nc) Đúng. Kiểm thử tìm ra các khiếm khuyết và thất bại làm giảm mức độ rủi ro, đồng thời mang lại niềm tin cao hơn về mức chất lượng của đối tượng kiểm thử\nđ) Không đúng. Không thể kiểm tra tất cả các kết hợp đầu vào (xem nguyên tắc kiểm tra 2)",
     "kw_stem": [
       "valid",
-      "objective"
+      "objective",
+      "test"
     ],
     "kw_answer": [
       "test object"
@@ -19121,7 +19329,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn làm việc trong một nhóm phát triển ứng dụng di động để đặt đồ ăn. Trong lần lặp lại hiện tại, nhóm đã quyết định triển khai chức năng thanh toán.  Hoạt động nào sau đây là một phần của phân tích kiểm thử?",
     "explanation_vi": "A) Không đúng. Ước tính nỗ lực kiểm tra là một phần của kế hoạch kiểm tra\nb) Đúng. Đây là một ví dụ về việc xác định các điều kiện kiểm thử là một phần của phân tích kiểm thử\nc) Không đúng. Sử dụng các kỹ thuật kiểm thử để rút ra các mục bao phủ là một phần của thiết kế kiểm thử\nđ) Không đúng. Báo cáo các lỗi được tìm thấy trong quá trình kiểm thử động là một phần của quá trình thực hiện kiểm thử",
     "kw_stem": [
-      "test analysis"
+      "test analysis",
+      "functionality"
     ],
     "kw_answer": [
       "Deciding"
@@ -19236,7 +19445,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "HAI nhiệm vụ nào sau đây CHỦ YẾU thuộc vai trò kiểm thử?",
     "explanation_vi": "A) Đúng. Việc này được thực hiện bởi người kiểm tra\nb) Không đúng. Product backlog được xây dựng và duy trì bởi chủ sở hữu sản phẩm\nc) Không đúng. Việc này được thực hiện bởi nhóm phát triển\nđ) Không đúng. Đây là chức năng quản lý\nđ) Đúng. Điều này được thực hiện bởi những tester (kiểm thử viên) vì nhiệm vụ kỹ thuật của nó được thực hiện như một phần của phân tích kiểm thử.",
     "kw_stem": [
-      "TWO"
+      "TWO",
+      "belong"
     ],
     "kw_answer": [
       "Configure test environments",
@@ -19346,7 +19556,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Cách tiếp cận của cả nhóm thể hiện như thế nào trong sự tương tác giữa tester (kiểm thử viên) và đại diện doanh nghiệp?",
     "explanation_vi": "A) Không đúng. Phương pháp tự động hóa kiểm thử (test automation) được xác định bởi tester (kiểm thử viên) với sự trợ giúp của nhà phát triển và đại diện doanh nghiệp\nb) Không đúng. chiến lược kiểm thử được quyết định với sự cộng tác của các nhà phát triển\nc) Không đúng. tester (kiểm thử viên), nhà phát triển và đại diện doanh nghiệp là một phần trong cách tiếp cận của cả nhóm\nđ) Đúng. Người kiểm thử sẽ làm việc chặt chẽ với đại diện doanh nghiệp để đảm bảo đạt được mức chất lượng mong muốn. Điều này bao gồm hỗ trợ và cộng tác với họ để giúp họ tạo ra các bài kiểm tra chấp nhận phù hợp",
     "kw_stem": [
-      "whole team approach"
+      "whole team approach",
+      "interactions"
     ],
     "kw_answer": [
       "suitable acceptance"
@@ -19400,7 +19611,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Hãy xem xét quy tắc sau: “đối với mọi hoạt động SDLC đều có một hoạt động kiểm thử tương ứng”. Quy tắc này áp dụng cho những mô hình SDLC nào?",
     "explanation_vi": "A) Không đúng\nb) Không đúng\nc) Không đúng\nđ) Đúng. Quy tắc này áp dụng cho tất cả các mẫu SDLC",
     "kw_stem": [
-      "SDLC"
+      "SDLC",
+      "corresponding"
     ],
     "kw_answer": [
       "sequential, incremental"
@@ -19455,7 +19667,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Nó thường được sử dụng nhiều hơn trong phát triển theo hướng hành vi (BDD)\nb) Không đúng. Đó là mô tả về phát triển dựa trên kiểm thử (TDD)\nc) Đúng. Trong phát triển dựa trên kiểm thử chấp nhận (acceptance testing) (ATDD), các bài kiểm thử được viết từ tiêu chí chấp nhận như một phần của quy trình thiết kế\nđ) Không đúng. Nó được sử dụng trong BDD",
     "kw_stem": [
       "acceptance test-driven development",
-      "ATDD"
+      "ATDD",
+      "approach"
     ],
     "kw_answer": [
       "drive"
@@ -19732,7 +19945,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Đúng. Quản lý lỗi không kém phần tốn kém. Việc tìm kiếm và sửa lỗi sau này trong SDLC sẽ tốn kém hơn\nb) Không đúng. Đây là một lợi ích của kiểm thử tĩnh (static testing)\nc) Không đúng. Đây là một lợi ích của kiểm thử tĩnh (static testing)\nđ) Không đúng. Đây là một lợi ích của kiểm thử tĩnh (static testing)",
     "kw_stem": [
       "static testing",
-      "NOT"
+      "NOT",
+      "benefit"
     ],
     "kw_answer": [
       "SDLC"
@@ -19843,7 +20057,7 @@ window.ISTQB_QUESTIONS = [
     "kw_stem": [
       "scribe",
       "author",
-      "main"
+      "preparation"
     ],
     "kw_answer": [
       "Walkthrough"
@@ -19897,7 +20111,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Tuyên bố nào sau đây KHÔNG phải là yếu tố góp phần tạo nên sự thành công của đánh giá?",
     "explanation_vi": "A) Không đúng. Thời gian thích hợp cho mỗi cá nhân là yếu tố thành công\nb) Không đúng. Chia sản phẩm công việc thành những phần nhỏ thích hợp là một yếu tố thành công\nc) Không đúng. Tránh những hành vi có thể biểu hiện sự buồn chán, bực tức, v.v. là một yếu tố thành công\nđ) Đúng. Trong quá trình đánh giá, người ta có thể tìm thấy những khiếm khuyết chứ không phải thất bại",
     "kw_stem": [
-      "NOT"
+      "NOT",
+      "contributes"
     ],
     "kw_answer": [
       "Failures found"
@@ -19951,7 +20166,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây là đặc điểm của kỹ thuật kiểm tra dựa trên kinh nghiệm?",
     "explanation_vi": "A) Không đúng. Đây là đặc điểm chung của kỹ thuật kiểm thử hộp trắng. Điều kiện kiểm thử, trường hợp kiểm thử và dữ liệu kiểm thử được lấy từ cơ sở kiểm thử có thể bao gồm mã, kiến ​​trúc phần mềm, thiết kế chi tiết hoặc bất kỳ nguồn thông tin nào khác liên quan đến cấu trúc của phần mềm.\nb) Không đúng. Đây là đặc điểm chung của kỹ thuật kiểm thử hộp trắng. Mức độ bao phủ được đo lường dựa trên các mục được kiểm tra trong cấu trúc đã chọn và kỹ thuật kiểm tra được áp dụng cho cơ sở kiểm tra\nc) Đúng. Đây là đặc điểm chung của các kỹ thuật kiểm tra dựa trên kinh nghiệm. Kiến thức và kinh nghiệm này bao gồm việc sử dụng phần mềm dự kiến, môi trường của nó, các lỗi có thể xảy ra và việc phân bổ các lỗi đó được sử dụng để xác định các bài kiểm thử\nđ) Không đúng. Đây là đặc điểm chung của kỹ thuật kiểm thử hộp đen. Các test case (ca kiểm thử) có thể được sử dụng để phát hiện các lỗ hổng trong yêu cầu và việc thực hiện các yêu cầu, cũng như những sai lệch so với yêu cầu.",
     "kw_stem": [
-      "experience-based"
+      "experience-based",
+      "characteristic"
     ],
     "kw_answer": [
       "techniques heavily"
@@ -20005,7 +20221,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn đang kiểm thử một mẫu tìm kiếm căn hộ đơn giản chỉ có hai tiêu chí tìm kiếm: • tầng (với ba lựa chọn có thể: tầng trệt, tầng một, tầng hai trở lên) • loại vườn (với ba lựa chọn có thể: không có vườn; vườn nhỏ, vườn rộng) Mỗi ​​căn hộ ở tầng trệt đều có sân vườn, các căn hộ ở tầng cao hơn thì không. Biểu mẫu có cơ chế xác thực tích hợp sẽ không cho phép bạn sử dụng các tiêu chí tìm kiếm vi phạm quy tắc này.    Mỗi bài kiểm tra có hai giá trị đầu vào: loại sàn và loại vườn. Bạn muốn áp dụng phân vùng tương đương (EP) để bao gồm từng tầng và từng loại vườn trong kiểm thử của mình.    Số lượng test case (ca kiểm thử) tối thiểu để đạt được mức độ bao phủ 100% EP cho các phân vùng hợp lệ là bao nhiêu?",
     "explanation_vi": "Tình huống được trình bày trong câu hỏi được mô tả trong giáo trình dưới dạng bao quát “mỗi lựa chọn”.    “Khu vườn nhỏ” và “khu vườn lớn” chỉ có thể đi với “tầng trệt”, vì vậy chúng ta cần hai test case (ca kiểm thử) với “tầng trệt” bao phủ hai phân vùng “kiểu vườn” này.   Chúng tôi cần thêm hai test case (ca kiểm thử) nữa để bao gồm hai phân vùng “sàn” khác. Phân vùng “loại vườn” còn lại của “không có vườn” được bao phủ bởi các bài kiểm thử này.  Chúng ta cần tổng cộng 4 test case: TC1 (tầng trệt, sân vườn nhỏ) TC2 (tầng trệt, sân vườn rộng) TC3 (tầng 1, không có sân vườn) TC4 (tầng 2 trở lên, không có sân vườn) Như vậy:\na) Không đúng\nb) Đúng\nc) Không đúng\nđ) Không đúng",
     "kw_stem": [
-      "equivalence partitioning"
+      "equivalence partitioning",
+      "simplified"
     ],
     "kw_answer": [
       "4"
@@ -20061,7 +20278,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn đang kiểm thử một hệ thống tính điểm cuối khóa cho một học sinh nhất định.   Điểm cuối cùng được tính dựa trên kết quả cuối cùng, theo các quy tắc sau: • 0 – 50 điểm: trượt • 51 – 60 điểm: khá • 61 – 70 điểm: đạt • 71 – 80 điểm: tốt • 81 – 90 điểm: rất tốt • 91 – 100 điểm: xuất sắc Bạn đã chuẩn bị bộ trường hợp kiểm tra sau: Kết quả cuối cùng Điểm cuối cùng TC1 91 xuất sắc TC2 50 trượt TC3 81 rất tốt TC4 60 khá TC5 70 đạt yêu cầu TC6 80 tốt Phạm vi phân tích giá trị biên 2 giá trị (BVA) cho kết quả cuối cùng đạt được với các test case (ca kiểm thử) hiện có là gì?",
     "explanation_vi": "Có 12 giá trị biên cho các giá trị kết quả cuối cùng: 0, 50, 51, 60, 61, 70, 71, 80, 81, 90, 91 và 100. Các test case (ca kiểm thử) bao gồm sáu trong số đó (TC1 – 91, TC2 – 50, TC3 – 81, TC4 – 60, TC5 – 70 và TC7 – 51).   Do đó, các test case (ca kiểm thử) bao gồm 6/12 = 50%.    Như vậy:\na) Đúng\nb) Không đúng\nc) Không đúng\nđ) Không đúng",
     "kw_stem": [
-      "boundary value analysis"
+      "boundary value analysis",
+      "satisfactory"
     ],
     "kw_answer": [
       "50%"
@@ -20117,7 +20335,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Cửa hàng cho thuê xe đạp hàng ngày yêu thích của bạn vừa giới thiệu một hệ thống Quản lý quan hệ khách hàng mới và yêu cầu bạn, một trong những thành viên trung thành nhất của họ, kiểm thử nó.  Các tính năng được triển khai như sau: • Bất cứ ai cũng có thể thuê một chiếc xe đạp, nhưng các thành viên được giảm giá 20% • Tuy nhiên, nếu trễ thời hạn trả lại, khoản giảm giá sẽ không còn nữa • Sau 15 lần thuê, các thành viên sẽ nhận được một món quà: Bảng quyết định về áo phông mô tả các tính năng được triển khai như sau: Điều kiện R1 R2 R3 R4 R5 R6 R7 R8 Là thành viên T T T F F F F Đã lỡ thời hạn T F T F T F F T Lần thuê thứ 15 F F T T F F T T Hành động Giảm giá 20% X X Áo thun quà tặng X X X CHỈ dựa trên mô tả tính năng của hệ thống Quản lý quan hệ khách hàng, quy tắc nào ở trên mô tả một tình huống không thể xảy ra?",
     "explanation_vi": "A) Không đúng. Thành viên không trễ thời hạn có thể được giảm giá và nhận áo phông quà tặng sau 15 lần thuê xe đạp\nb) Không đúng. Thành viên không trễ thời hạn có thể được giảm giá nhưng không được tặng áo phông cho đến khi thuê xe đạp 15 lần\nc) Không đúng. Những người không phải là thành viên không thể được giảm giá, ngay cả khi họ chưa trễ thời hạn\nđ) Đúng. Không giảm giá khi không phải là thành viên cũng trễ thời hạn mà chỉ có thành viên mới có thể nhận được quà tặng Áo phông. Do đó, thao tác này không đúng",
     "kw_stem": [
-      "Decision table"
+      "Decision table",
+      "Relationship"
     ],
     "kw_answer": [
       "R8"
@@ -20173,7 +20392,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn kiểm tra một hệ thống có vòng đời được mô hình hóa bằng sơ đồ chuyển trạng thái được hiển thị bên dưới. Hệ thống khởi động ở trạng thái INIT và kết thúc hoạt động ở trạng thái OFF.      Số lượng test case (ca kiểm thử) TỐI THIỂU để đạt được phạm vi chuyển tiếp hợp lệ là bao nhiêu?",
     "explanation_vi": "Quá trình chuyển đổi “kiểm tra” và “lỗi” không thể xảy ra trong một trường hợp kiểm thử.  Cả hai quá trình chuyển đổi đều không thể thực hiện được.   Điều này có nghĩa là chúng tôi cần ít nhất ba test case (ca kiểm thử) để đạt được phạm vi chuyển tiếp. Ví dụ: TC1: test, done TC2: chạy, lỗi, xong TC3: chạy, tạm dừng, tiếp tục, tạm dừng, xong Như vậy:\na) Không đúng\nb) Không đúng\nc) Không đúng\nđ) Đúng",
     "kw_stem": [
-      "state transition diagram"
+      "state transition diagram",
+      "lifecycle"
     ],
     "kw_answer": [
       "3"
@@ -20228,7 +20448,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Đúng. Vì đã đạt được mức độ phủ câu lệnh (statement coverage) 100% nên mọi câu lệnh, kể cả những câu lệnh có lỗi, phải được thực thi và đánh giá ít nhất một lần.\nb) Không đúng. Phạm vi bao phủ phụ thuộc vào nội dung được kiểm thử chứ không phụ thuộc vào số lượng ca kiểm thử. Ví dụ: đối với mã “if (x==0) y=1”, một test case (ca kiểm thử) (x=0) đạt được độ phủ câu lệnh (statement coverage) 100%, nhưng hai test case (ca kiểm thử) (x=1) và (x=2) cùng nhau chỉ đạt được độ phủ câu lệnh (statement coverage) 50%\nc) Không đúng. Nếu có một vòng lặp trong mã thì có thể có vô số đường dẫn có thể có, do đó không thể thực thi tất cả các đường dẫn có thể có trong mã\nđ) Không đúng. Không thể kiểm tra toàn diện (xem phần bảy nguyên tắc kiểm tra trong giáo trình). Ví dụ: đối với mã “đầu vào x; in x” bất kỳ kiểm thử đơn lẻ nào với x tùy ý đều đạt được phạm vi bao phủ câu lệnh 100%, nhưng bao gồm một giá trị đầu vào",
     "kw_stem": [
       "statement coverage",
-      "test suite"
+      "test suite",
+      "consequence"
     ],
     "kw_answer": [
       "defect"
@@ -20337,7 +20558,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây TỐT NHẤT mô tả khái niệm đằng sau việc đoán lỗi?",
     "explanation_vi": "A) Đúng. Khái niệm cơ bản đằng sau việc đoán lỗi là người kiểm thử cố gắng đoán lỗi nào có thể do nhà phát triển tạo ra và lỗi nào có thể xảy ra trong đối tượng kiểm thử dựa trên kinh nghiệm trong quá khứ (và đôi khi là danh sách kiểm tra)\nb) Không đúng. Mặc dù người kiểm thử từng là nhà phát triển có thể sử dụng kinh nghiệm cá nhân của họ để giúp họ khi thực hiện việc đoán lỗi, nhưng kỹ thuật kiểm thử không dựa trên kiến thức phát triển trước đó.\nc) Không đúng. Đoán lỗi không phải là một kỹ thuật hữu dụng để đoán xem người dùng có thể không tương tác với test object (đối tượng kiểm thử) như thế nào\nđ) Không đúng. Việc sao chép nhiệm vụ phát triển có một số sai sót khiến nó không thực tế, chẳng hạn như người kiểm thử có kỹ năng tương đương với nhà phát triển và thời gian cần thiết để thực hiện quá trình phát triển. Đó không phải là lỗi đoán",
     "kw_stem": [
-      "error guessing"
+      "error guessing",
+      "concept"
     ],
     "kw_answer": [
       "typical errors"
@@ -20392,7 +20614,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Đây là một sản phẩm mới. Có thể bạn chưa có danh sách kiểm tra và các điều kiện kiểm tra có thể không được biết do thiếu yêu cầu\nb) Không đúng. Đây là một sản phẩm mới. Bạn có thể không có đủ thông tin để đoán lỗi chính xác\nc) Đúng. kiểm thử thăm dò (exploratory testing) hữu ích nhất khi có ít thông số kỹ thuật đã biết và/hoặc có mốc thời gian cấp bách để kiểm thử\nđ) Không đúng. Việc kiểm tra chi nhánh tốn nhiều thời gian và ban quản lý của bạn hiện đang hỏi về một số kết quả kiểm tra. Ngoài ra, kiểm thử nhánh không liên quan đến kiến ​​thức miền",
     "kw_stem": [
       "test execution",
-      "list"
+      "list",
+      "analytical"
     ],
     "kw_answer": [
       "Exploratory testing"
@@ -20446,7 +20669,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây TỐT NHẤT mô tả cách ghi lại các tiêu chí chấp nhận?",
     "explanation_vi": "A) Không đúng. Hồi tưởng được sử dụng để ghi lại các bài học kinh nghiệm và cải tiến quá trình phát triển và kiểm thử, không phải để ghi lại các tiêu chí chấp nhận\nb) Đúng. Đây là cách tiêu chuẩn để ghi lại các tiêu chí chấp nhận\nc) Không đúng. Giao tiếp bằng lời nói không cho phép ghi lại các tiêu chí chấp nhận một cách vật lý như một phần câu chuyện của người dùng (khía cạnh “thẻ” trong mô hình 3C)\nđ) Không đúng. Tiêu chí chấp nhận có liên quan đến câu chuyện của người dùng, không phải kế hoạch kiểm tra. Ngoài ra, tiêu chí chấp nhận là các điều kiện phải được đáp ứng để quyết định xem câu chuyện của người dùng đã hoàn chỉnh hay chưa. Rủi ro không phải là điều kiện như vậy",
     "kw_stem": [
-      "acceptance criteria"
+      "acceptance criteria",
+      "documented"
     ],
     "kw_answer": [
       "given/when/then"
@@ -20556,7 +20780,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Mức độ ưu tiên cho các câu chuyện của người dùng được xác định bởi đại diện doanh nghiệp cùng với nhóm phát triển\nb) Không đúng. Người kiểm tra tập trung vào cả khía cạnh chức năng và phi chức năng của hệ thống cần kiểm tra\nc) Đúng. Theo giáo trình, đây là một trong những cách mà tester (kiểm thử viên) tăng thêm giá trị cho việc lập kế hoạch lặp lại và phát hành\nđ) Không đúng. Thiết kế kiểm thử sớm không phải là một phần của kế hoạch phát hành. Thiết kế kiểm thử sớm không tự động đảm bảo việc phát hành phần mềm chất lượng",
     "kw_stem": [
       "testers",
-      "planning"
+      "planning",
+      "value"
     ],
     "kw_answer": [
       "risk assessment"
@@ -20672,7 +20897,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Nhóm của bạn sử dụng kỹ thuật ước tính ba điểm để ước tính nỗ lực kiểm thử cho một tính năng mới có rủi ro cao. Các ước tính sau đây đã được thực hiện: • Ước tính lạc quan nhất: 2 giờ người • Ước tính có khả năng nhất: 11 giờ người • Ước tính bi quan nhất: 14 giờ người Ước tính cuối cùng là gì?",
     "explanation_vi": "Trong kỹ thuật ước lượng ba điểm: E = (lạc quan + 4*rất có thể + bi quan)/6 E = (2+(4*11)+14)/6 = 10 Do đó:\na) Không đúng\nb) Không đúng\nc) Không đúng\nđ) Đúng",
     "kw_stem": [
-      "three-point estimation"
+      "three-point estimation",
+      "person-hours"
     ],
     "kw_answer": [
       "10 person-hours"
@@ -20784,7 +21010,7 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Xem xét: • Kiểm tra khả năng sử dụng nằm trong Q3 (1 – C) • Kiểm tra thành phần nằm trong Q1 (2 – A) • Kiểm tra chức năng nằm trong Q2 (3 – B) • Kiểm tra độ tin cậy nằm trong Q4 (4 – D) Như vậy:\na) Đúng\nb) Không đúng\nc) Không đúng\nđ) Không đúng",
     "kw_stem": [
       "Functional testing",
-      "Usability testing"
+      "testing quadrants"
     ],
     "kw_answer": [
       "1C, 2A, 3B, 4D"
@@ -20894,7 +21120,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Tiêu chí chấp nhận là các điều kiện được sử dụng để quyết định xem câu chuyện của người dùng đã sẵn sàng hay chưa. Họ không thể hiển thị tiến độ công việc\nb) Không đúng. báo cáo lỗi (defect report) thông báo về các khiếm khuyết. Họ không hiển thị tiến độ công việc\nc) Không đúng. Báo cáo hoàn thành kiểm thử có thể được tạo sau khi quá trình lặp kết thúc, vì vậy nó sẽ không hiển thị tiến trình liên tục trong một lần lặp\nđ) Đúng. Biểu đồ đốt cháy là biểu đồ thể hiện công việc còn lại phải làm so với thời gian còn lại. Chúng được cập nhật hàng ngày nên có thể liên tục hiển thị tiến độ công việc",
     "kw_stem": [
       "work",
-      "iteration"
+      "iteration",
+      "completed"
     ],
     "kw_answer": [
       "Burndown chart"
@@ -21058,7 +21285,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Giám sát kiểm thử bao gồm việc kiểm tra liên tục tất cả các hoạt động và so sánh tiến độ thực tế với kế hoạch kiểm thử. Kiểm soát kiểm thử bao gồm việc thực hiện các hành động cần thiết để đáp ứng các mục tiêu kiểm thử của kế hoạch kiểm thử. Không có dữ liệu kiểm thử nào được chuẩn bị trong các hoạt động này.\nb) Không đúng. Phân tích kiểm thử bao gồm phân tích cơ sở kiểm thử để xác định các điều kiện kiểm thử và ưu tiên chúng. Dữ liệu kiểm thử không được chuẩn bị trong hoạt động này.\nc) Đúng. Thiết kế và triển khai kiểm thử đều có thể bao gồm việc xác định, tạo hoặc thu thập testware (chế phẩm kiểm thử) cần thiết để thực thi kiểm thử (ví dụ: dữ liệu kiểm thử).\nđ) Không đúng. Các hoạt động hoàn thành kiểm thử diễn ra tại các mốc quan trọng của dự án (ví dụ: phát hành, kết thúc vòng lặp, hoàn thành cấp độ kiểm thử), do đó đã quá muộn để chuẩn bị dữ liệu kiểm thử.",
     "kw_stem": [
       "test",
-      "support"
+      "support",
+      "preparation"
     ],
     "kw_answer": [
       "Test design"
@@ -21112,7 +21340,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Mục nào xác định chính xác nguy cơ tiềm ẩn khi thực hiện tự động hóa kiểm thử (test automation)?",
     "explanation_vi": "A) Không đúng. tự động hóa kiểm thử (test automation) không đưa ra các hồi quy không xác định trong sản xuất\nb) Đúng. Phân bổ sai nỗ lực để duy trì phần mềm kiểm tra là một rủi ro\nc) Không đúng. Các công cụ kiểm tra phải được chọn sao cho có thể tin cậy vào chúng và phần mềm kiểm tra của chúng\nđ) Không đúng. Mục tiêu chính của tự động hóa kiểm thử (test automation) là giảm kiểm thử thủ công. Vì vậy, đây là một lợi ích, không phải là một rủi ro",
     "kw_stem": [
-      "test automation"
+      "test automation",
+      "identifies"
     ],
     "kw_answer": [
       "maintain testware"
@@ -21221,7 +21450,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Trong nhiều tổ chức phần mềm, bộ phận kiểm thử được gọi là bộ phận Đảm bảo Chất lượng (QA).  Câu này đúng hay sai và tại sao?",
     "explanation_vi": "Xem xét: Kiểm tra và đảm bảo chất lượng không giống nhau. Kiểm thử là quá trình bao gồm tất cả các hoạt động trong vòng đời phát triển phần mềm (SDLC), cả tĩnh và động, liên quan đến việc lập kế hoạch, chuẩn bị và đánh giá một thành phần hoặc hệ thống và các sản phẩm công việc liên quan để xác định rằng chúng đáp ứng các yêu cầu cụ thể, để chứng minh rằng chúng phù hợp với mục đích và để phát hiện lỗi. Đảm bảo chất lượng tập trung vào việc thiết lập, giới thiệu, giám sát, cải tiến và tuân thủ các quy trình liên quan đến chất lượng.    Như vậy:\na) Không đúng\nb) Không đúng\nc) Không đúng\nđ) Đúng",
     "kw_stem": [
-      "Quality Assurance"
+      "Quality Assurance",
+      "organizations"
     ],
     "kw_answer": [
       "detect defects"
@@ -21275,7 +21505,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Một chiếc điện thoại đổ chuông ở phòng bên cạnh khiến lập trình viên mất tập trung, khiến anh ta lập trình không đúng logic để kiểm tra ranh giới trên của biến đầu vào. Sau đó, trong quá trình kiểm tra hệ thống, người kiểm tra nhận thấy rằng trường đầu vào này chấp nhận các giá trị đầu vào không hợp lệ.    Điều nào sau đây mô tả đúng giới hạn trên được mã hóa không chính xác?",
     "explanation_vi": "A) Không đúng. Nguyên nhân sâu xa là sự mất tập trung mà lập trình viên gặp phải khi lập trình\nb) Không đúng. Chấp nhận đầu vào không hợp lệ là một thất bại\nc) Không đúng. Lỗi trong suy nghĩ khiến code bị lỗi\nđ) Đúng. Vấn đề trong mã là một lỗi",
     "kw_stem": [
-      "system testing"
+      "system testing",
+      "neighboring"
     ],
     "kw_answer": [
       "A defect"
@@ -21386,7 +21617,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây là ví dụ TỐT NHẤT về cách truy xuất nguồn gốc hỗ trợ kiểm thử?",
     "explanation_vi": "A) Không đúng. Việc thực hiện phân tích tác động sẽ không cung cấp thông tin về tính đầy đủ của các bài kiểm thử. Phân tích tác động của các thay đổi sẽ giúp lựa chọn các test case (ca kiểm thử) phù hợp để thực hiện\nb) Không đúng. Truy xuất nguồn gốc không cung cấp thông tin về mức độ rủi ro còn lại ước tính nếu các test case (ca kiểm thử) không được truy ngược lại rủi ro\nc) Đúng. Thực hiện phân tích tác động của các thay đổi giúp lựa chọn các test case (ca kiểm thử) cho kiểm thử hồi quy (regression testing)\nđ) Không đúng. Phân tích khả năng truy xuất nguồn gốc giữa cơ sở kiểm thử, đối tượng kiểm thử và trường hợp kiểm thử không giúp ích gì trong việc lựa chọn dữ liệu kiểm thử để đạt được phạm vi bao phủ giả định của đối tượng kiểm thử. Việc chọn dữ liệu kiểm thử liên quan nhiều hơn đến phân tích kiểm thử và thực thi kiểm thử chứ không phải truy xuất nguồn gốc",
     "kw_stem": [
-      "traceability"
+      "traceability",
+      "supports"
     ],
     "kw_answer": [
       "regression testing"
@@ -21440,7 +21672,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây TỐT NHẤT giải thích lợi ích của tính độc lập của kiểm thử?",
     "explanation_vi": "A) Không đúng. Chất lượng phải là trách nhiệm của mọi người làm việc trong dự án chứ không phải là trách nhiệm duy nhất của nhóm kiểm thử\nb) Không đúng. Thứ nhất, sẽ không có lợi nếu nhóm kiểm thử bên ngoài không đáp ứng thời hạn giao hàng và thứ hai, không có lý do gì để tin rằng các nhóm kiểm thử bên ngoài sẽ cảm thấy họ không cần phải đáp ứng thời hạn giao hàng nghiêm ngặt.\nc) Không đúng. Việc nhóm kiểm thử làm việc hoàn toàn cô lập là một thực tế không tốt và chúng tôi mong đợi nhóm kiểm thử bên ngoài sẽ quan tâm đến việc thay đổi các yêu cầu của dự án và giao tiếp tốt với các nhà phát triển\nđ) Đúng. Thông số kỹ thuật không bao giờ hoàn hảo, có nghĩa là nhà phát triển sẽ phải đưa ra các giả định. Một tester (kiểm thử viên) độc lập rất hữu ích ở chỗ họ có thể thách thức và xác minh các giả định cũng như diễn giải tiếp theo của nhà phát triển.",
     "kw_stem": [
-      "independence of testing"
+      "independence of testing",
+      "explains"
     ],
     "kw_answer": [
       "specifications contain"
@@ -21500,7 +21733,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn đang làm tester (kiểm thử viên) trong nhóm theo mô hình chữ V. Hoạt động nào sau đây CÓ THỂ được thực hiện trong giai đoạn đầu của SDLC?",
     "explanation_vi": "A) Không đúng.  Mã thực thi thường được tạo ở các giai đoạn sau, do đó việc thực hiện kiểm tra động không thể được thực hiện sớm trong SDLC\nb) Đúng. Trong các mô hình phát triển tuần tự, trong giai đoạn đầu, tester (kiểm thử viên) tham gia đánh giá yêu cầu, đây là một hình thức kiểm thử tĩnh (static testing).\nc) Đúng. Lập kế hoạch kiểm thử có thể được thực hiện sớm trong SDLC trước khi dự án kiểm thử bắt đầu cùng với việc phân tích kiểm thử và thiết kế kiểm thử.\nđ) Không đúng. Việc thực hiện kiểm tra chấp nhận có thể được thực hiện khi có một sản phẩm đang hoạt động. Trong các mô hình SDLC tuần tự, sản phẩm hoạt động thường được phân phối sau trong SDLC\nđ) Không đúng. Kiểm tra bảo trì khi có một sản phẩm đang hoạt động và được triển khai, việc này không được thực hiện trong giai đoạn đầu của bất kỳ SDLC nào.",
     "kw_stem": [
-      "SDLC"
+      "SDLC",
+      "performed"
     ],
     "kw_answer": [
       "Static testing",
@@ -21611,7 +21845,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Thực tế là yêu cầu về hiệu suất của hệ thống đến trực tiếp từ khách hàng và hiệu suất là quan trọng theo quan điểm kinh doanh (tức là mức độ ưu tiên cao) không làm cho các bài kiểm thử này hoạt động hiệu quả, bởi vì chúng không kiểm tra “cái gì” hệ thống làm, mà là “làm thế nào” (tức là các đơn hàng được xử lý nhanh như thế nào)\nb) Đúng. Đây là một ví dụ về kiểm thử hiệu quả hoạt động, một loại kiểm thử (test type) phi chức năng\nc) Không đúng. Từ kịch bản, chúng tôi không biết liệu việc tương tác với giao diện người dùng có phải là một phần của điều kiện kiểm thử hay không. Nhưng ngay cả khi chúng tôi làm vậy thì mục tiêu kiểm tra chính của những kiểm thử này là kiểm tra hiệu suất chứ không phải khả năng sử dụng\nđ) Không đúng. Chúng ta không cần biết cấu trúc bên trong của mã để thực hiện kiểm tra hiệu quả hoạt động. Người ta có thể thực hiện các bài kiểm tra hiệu quả hoạt động mà không cần kiến ​​thức về cấu trúc",
     "kw_stem": [
       "priority",
-      "list"
+      "list",
+      "processing"
     ],
     "kw_answer": [
       "Non-functional"
@@ -21665,7 +21900,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Chiến lược kiểm thử của tổ chức của bạn gợi ý rằng sau khi hệ thống sắp ngừng hoạt động, việc di chuyển dữ liệu sẽ được kiểm thử. Là một phần của loại kiểm thử (test type) nào, kiểm thử này có khả năng được thực hiện NHIỀU NHẤT?",
     "explanation_vi": "A) Đúng. Khi một hệ thống ngừng hoạt động, điều này có thể yêu cầu kiểm tra việc di chuyển dữ liệu, đây là một hình thức kiểm tra bảo trì\nb) Không đúng. Kiểm tra hồi quy xác minh xem một bản sửa lỗi có vô tình ảnh hưởng đến hành vi của các phần khác của mã hay không, nhưng bây giờ chúng ta đang nói về việc di chuyển dữ liệu sang một hệ thống mới\nc) Không đúng. Kiểm tra tính di động tập trung vào việc chuyển hệ thống sang môi trường khác\nđ) Không đúng. Kiểm thử tích hợp tập trung vào sự tương tác giữa các thành phần và/hoặc hệ thống, không tập trung vào việc di chuyển dữ liệu. Ngoài ra, nó không phải là một loại bài kiểm tra mà là một cấp độ kiểm tra.",
     "kw_stem": [
-      "migration"
+      "migration",
+      "organization"
     ],
     "kw_answer": [
       "Maintenance testing"
@@ -21720,7 +21956,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Chỉ mã thực thi của bên thứ ba mới không thể được xem xét.    Như vậy:\na) Không đúng\nb) Không đúng c) Đúng\nđ) Không đúng",
     "kw_stem": [
       "acceptance criteria",
-      "list"
+      "list",
+      "Third-party"
     ],
     "kw_answer": [
       "iii, and"
@@ -21774,10 +22011,11 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Quyết định câu nào sau đây (i-v) là đúng cho kiểm thử tĩnh (static testing).  Tôi.  Các hành vi bên ngoài bất thường sẽ dễ dàng được xác định hơn bằng kiểm thử này ii.  Những khác biệt so với tiêu chuẩn mã hóa sẽ dễ dàng được phát hiện hơn với kiểm thử này iii.  Nó xác định các lỗi do lỗi gây ra khi chạy phần mềm iv.  Mục tiêu kiểm thử của nó là xác định các lỗi càng sớm càng tốt. v. Việc thiếu phạm vi bảo hiểm cho các yêu cầu bảo mật quan trọng sẽ dễ dàng được tìm thấy và sửa chữa hơn",
     "explanation_vi": "Hãy xem xét: i. Những hành vi này có thể dễ dàng được phát hiện khi phần mềm đang chạy.  Do đó, kiểm thử động (dynamic testing) sẽ được sử dụng để xác định chúng ii. Đây là một ví dụ về sai lệch so với tiêu chuẩn, là một khiếm khuyết điển hình có thể dễ dàng phát hiện hơn bằng kiểm thử tĩnh (static testing) iii. Nếu phần mềm được thực thi trong quá trình kiểm thử thì đó là kiểm thử động iv. Xác định các lỗi càng sớm càng tốt là mục tiêu kiểm thử của cả kiểm thử tĩnh và kiểm thử động v. Đây là một ví dụ về các lỗ hổng trong khả năng truy xuất nguồn gốc hoặc phạm vi bao phủ của cơ sở kiểm thử, đây là một lỗi điển hình dễ dàng được tìm thấy hơn với kiểm thử tĩnh. Do đó:\na) Không đúng\nb) Không đúng\nc) Không đúng\nđ) Đúng",
     "kw_stem": [
-      "static testing"
+      "static testing",
+      "Discrepancies"
     ],
     "kw_answer": [
-      "ii, iv, v"
+      "ii, iv"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -21884,7 +22122,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Đây là nhiệm vụ của người lãnh đạo đánh giá\nb) Đúng. Đây là nhiệm vụ của cơ quan quản lý trong việc xem xét chính thức\nc) Không đúng. Đây là nhiệm vụ của người điều hành\nđ) Không đúng. Đây là nhiệm vụ của người ghi chép",
     "kw_stem": [
       "task",
-      "review"
+      "review",
+      "management"
     ],
     "kw_answer": [
       "Deciding what is to be reviewed"
@@ -21938,7 +22177,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Hệ thống bảo quản rượu sử dụng thiết bị điều khiển để đo nhiệt độ tế bào rượu T (được đo bằng °C, làm tròn đến độ gần nhất) và cảnh báo người dùng nếu nhiệt độ lệch khỏi giá trị tối ưu là 12, theo các quy tắc sau: • nếu T = 12, hệ thống sẽ thông báo “nhiệt độ tối ưu” • nếu T < 12, hệ thống sẽ thông báo “nhiệt độ quá thấp!”  • nếu T > 12, hệ thống sẽ thông báo “nhiệt độ quá cao!”  Bạn muốn sử dụng phân tích giá trị biên 3 điểm (BVA) để xác minh hoạt động của thiết bị điều khiển. Đầu vào kiểm thử là nhiệt độ tính bằng °C do thiết bị cung cấp.    Bộ đầu vào kiểm thử TỐI THIỂU đạt được 100% phạm vi mong muốn là gì?",
     "explanation_vi": "Có ba phân vùng tương đương: {..., 10, 11}, {12} và {13, 14, ...}.  Các giá trị biên là 11, 12 và 13. Trong phân tích giá trị biên ba điểm cho mỗi ranh giới, chúng ta cần kiểm tra ranh giới và cả các lân cận của nó, vì vậy: • đối với 11 chúng ta kiểm tra 10, 11, 12 • đối với 12 chúng ta kiểm tra 11, 12, 13 • đối với 13 chúng ta kiểm tra 12, 13, 14 Tổng cộng chúng ta cần kiểm tra 10, 11, 12, 13, và 14 Như vậy:\na) Không đúng\nb) Không đúng\nc) Đúng\nđ) Không đúng",
     "kw_stem": [
-      "boundary value analysis"
+      "boundary value analysis",
+      "measured"
     ],
     "kw_answer": [
       "10, 11, 12, 13, 14"
@@ -22048,7 +22288,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Cuốn sách này cung cấp hướng dẫn chung và không phải là tài liệu yêu cầu chính thức, thông số kỹ thuật hoặc tập hợp các trường hợp sử dụng, câu chuyện của người dùng hoặc quy trình kinh doanh\nb) Không đúng. Mặc dù bạn có thể coi danh sách này như một tập hợp các điều lệ kiểm tra, nhưng nó gần giống với danh sách các điều kiện kiểm tra cần kiểm tra hơn.\nc) Đúng. Danh sách các phương pháp hay nhất về giao diện người dùng là danh sách các điều kiện kiểm thử cần được kiểm tra một cách có hệ thống\nđ) Không đúng. các bài kiểm thử không tập trung vào các lỗi có thể xảy ra mà tập trung vào kiến ​​thức về điều gì là quan trọng đối với người dùng, về khả năng sử dụng",
     "kw_stem": [
       "test suite",
-      "list"
+      "list",
+      "applications"
     ],
     "kw_answer": [
       "Checklist-based"
@@ -22103,7 +22344,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Cộng tác viết câu chuyện của người dùng có nghĩa là tất cả các bên liên quan cùng nhau tạo ra câu chuyện của người dùng để đạt được tầm nhìn chung\nb) Đúng. Cộng tác viết câu chuyện của người dùng có nghĩa là tất cả các bên liên quan cùng nhau tạo ra câu chuyện của người dùng để đạt được tầm nhìn chung\nc) Không đúng. Cộng tác viết câu chuyện của người dùng có nghĩa là tất cả các bên liên quan cùng nhau tạo ra câu chuyện của người dùng để đạt được tầm nhìn chung\nđ) Không đúng. Đây là danh sách các thuộc tính mà mỗi câu chuyện của người dùng nên có, không phải mô tả về cách tiếp cận dựa trên cộng tác",
     "kw_stem": [
       "collaborative",
-      "writing"
+      "writing",
+      "approach"
     ],
     "kw_answer": [
       "testers together"
@@ -22158,7 +22400,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Đoạn này chứa thông tin về cấp độ kiểm tra và tiêu chí đầu ra, là một phần của phương pháp kiểm tra\nb) Không đúng. Đoạn này chứa thông tin về cấp độ kiểm tra và tiêu chí đầu ra, là một phần của phương pháp kiểm tra\nc) Không đúng. Đoạn này chứa thông tin về cấp độ kiểm tra và tiêu chí đầu ra, là một phần của phương pháp kiểm tra\nđ) Đúng. Đoạn này chứa thông tin về cấp độ kiểm tra và tiêu chí đầu ra, là một phần của phương pháp kiểm tra",
     "kw_stem": [
       "component integration testing",
-      "component testing"
+      "component testing",
+      "regulations"
     ],
     "kw_answer": [
       "Test approach"
@@ -22215,7 +22458,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Đây phải là hoạt động nhóm và không bị chi phối bởi một thành viên trong nhóm\nb) Đúng. Nếu các ước tính kiểm tra không giống nhau nhưng sự khác biệt trong kết quả là nhỏ, có thể áp dụng các quy tắc như “chấp nhận số có nhiều phiếu bầu nhất”\nc) Không đúng. Vẫn chưa có sự đồng thuận vì một số người nói 13, số khác nói 8\nđ) Không đúng. Không nên xóa một tính năng chỉ vì nhóm không thể thống nhất về ước tính kiểm tra",
     "kw_stem": [
       "planning poker",
-      "consensus"
+      "consensus",
+      "estimations"
     ],
     "kw_answer": [
       "test estimate"
@@ -22269,7 +22513,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây là ĐÚNG về kim tự tháp kiểm tra?",
     "explanation_vi": "A) Đúng. Kim tự tháp kiểm tra nhấn mạnh việc có số lượng bài kiểm tra lớn hơn ở các cấp độ kiểm tra thấp hơn\nb) Không đúng. Việc kiểm thử ở cấp độ thấp hơn sẽ kiểm tra một phần chức năng lớn hơn là không đúng. các bài kiểm thử mang tính nguyên tử hơn và được định hướng theo một logic cụ thể, vì vậy nó ngược lại\nc) Không đúng. Kim tự tháp kiểm tra cho thấy số lượng bài kiểm tra được phân bổ như thế nào ở các cấp độ kiểm tra\nđ) Không đúng. Mô hình tháp kiểm thử (test pyramid) hỗ trợ nhóm tự động hóa kiểm thử (test automation)",
     "kw_stem": [
-      "test pyramid"
+      "test pyramid",
+      "regarding"
     ],
     "kw_answer": [
       "lower test"
@@ -22324,7 +22569,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Tác động rủi ro và khả năng rủi ro là độc lập\nb) Không đúng. Tác động rủi ro và khả năng rủi ro là độc lập\nc) Đúng. Tác động rủi ro và khả năng rủi ro là độc lập\nđ) Không đúng. Chúng ta cần cả hai yếu tố để tính mức độ rủi ro",
     "kw_stem": [
       "risk analysis",
-      "likelihood"
+      "likelihood",
+      "considered"
     ],
     "kw_answer": [
       "cannot say"
@@ -22378,7 +22624,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Danh sách sau đây bao gồm các rủi ro đã được xác định đối với một sản phẩm phần mềm mới sẽ được phát triển: i.  Ban quản lý chuyển hai tester (kiểm thử viên) có kinh nghiệm sang một dự án khác ii.  Hệ thống không tuân thủ các tiêu chuẩn bảo mật iii.  Thời gian phản hồi của hệ thống vượt quá yêu cầu của người dùng iv.  Các bên liên quan có kỳ vọng không chính xác v. Người khiếm khuyết (defect) gặp khó khăn khi sử dụng hệ thống Đâu là rủi ro của dự án?",
     "explanation_vi": "Hãy xem xét: i. Đó là một rủi ro của Dự án ii. Đó là Rủi ro sản phẩm iii. Đó là Rủi ro sản phẩm iv. Đó là Rủi ro dự án v. Đó là Rủi ro sản phẩm Do đó:\na) Đúng\nb) Không đúng\nc) Không đúng\nđ) Không đúng",
     "kw_stem": [
-      "list"
+      "list",
+      "Stakeholders"
     ],
     "kw_answer": [
       "i, iv are project risks"
@@ -22433,7 +22680,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Đây là một ví dụ về hoạt động giám sát rủi ro, không phải phân tích rủi ro\nb) Không đúng. Đây là một ví dụ về một quyết định mang tính kiến trúc, không liên quan đến việc kiểm thử\nc) Không đúng. Đây là một ví dụ về thực hiện phân tích rủi ro định lượng và không liên quan đến tính kỹ lưỡng hoặc phạm vi kiểm thử\nđ) Đúng. Điều này cho thấy phân tích rủi ro tác động như thế nào đến tính kỹ lưỡng của kiểm thử (tức là mức độ chi tiết)",
     "kw_stem": [
       "risk analysis",
-      "product risk"
+      "product risk",
+      "influences"
     ],
     "kw_answer": [
       "Risk assessment"
@@ -22660,7 +22908,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. QA tập trung vào việc cải tiến và triển khai quy trình, sử dụng phương pháp phòng ngừa để tránh sai sót và khiếm khuyết, trong khi kiểm thử là một hình thức QC được sử dụng để phát hiện khiếm khuyết\nb) Đúng. QC nhằm mục đích đạt được mức chất lượng phù hợp bằng cách tập trung vào việc xác định và sửa chữa các lỗi của sản phẩm. Kiểm tra là một phần quan trọng của QC và giúp phát hiện ra những khiếm khuyết này\nc) Không đúng. Mặc dù kiểm thử là một phần quan trọng của QC và giúp phát hiện ra các khiếm khuyết, nhưng các kỹ thuật (không phải kiểm thử) khác được sử dụng trong QC bao gồm các phương pháp chính thức như kiểm tra mô hình và chứng minh tính đúng đắn, cũng như mô phỏng và tạo nguyên mẫu.\nđ) Không đúng. QA tập trung vào việc cải tiến và triển khai quy trình, sử dụng phương pháp phòng ngừa để tránh sai sót và khiếm khuyết, trong khi kiểm thử là một hình thức QC được sử dụng để phát hiện khiếm khuyết",
     "kw_stem": [
       "quality assurance",
-      "quality control"
+      "quality control",
+      "and/or"
     ],
     "kw_answer": [
       "of QC"
@@ -22878,7 +23127,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Câu nào sau đây là ví dụ ĐÚNG về giá trị của khả năng truy xuất nguồn gốc?",
     "explanation_vi": "A) Không đúng. Khả năng truy nguyên giữa các rủi ro được giảm thiểu và các test case (ca kiểm thử) đã vượt qua cung cấp rất ít thông tin, bởi vì để được giảm thiểu (bằng cách kiểm thử), các rủi ro cần phải có một test case (ca kiểm thử) tương ứng đã vượt qua. Để có thể đánh giá rủi ro tồn dư, cần phải có sẵn khả năng truy xuất nguồn gốc giữa tất cả các rủi ro và kết quả kiểm tra, để những rủi ro không có bài kiểm tra đạt tương ứng có thể được xác định là rủi ro tồn dư\nb) Đúng. Khả năng truy xuất nguồn gốc giữa các yêu cầu của người dùng và kết quả kiểm tra cung cấp dấu hiệu cho biết yêu cầu nào của người dùng đã được kiểm tra và do đó cung cấp phương tiện đo lường tiến độ dự án (trong bối cảnh kiểm thử) so với các mục tiêu kinh doanh\nc) Không đúng. Không rõ ràng rằng các trường hợp kiểm thử thất bại có cung cấp dấu hiệu về kỹ năng của người kiểm thử nhiều hơn các trường hợp kiểm thử đã đạt hay không. Nó sẽ phụ thuộc một phần vào mục tiêu kiểm tra (ví dụ: xây dựng sự tự tin hoặc gây ra thất bại). Ngoài ra, việc đo lường tester (kiểm thử viên) dựa trên các test case (ca kiểm thử) đã đạt và không thành công có thể phản tác dụng vì nó có thể khiến tester (kiểm thử viên) tối ưu hóa kiểm thử của họ dựa trên số liệu đó thay vì mục tiêu kiểm thử.\nđ) Không đúng. Khả năng truy tìm nguồn gốc giữa các rủi ro được xác định và các điều kiện kiểm tra bằng văn bản cung cấp phương tiện để xác định những điều kiện kiểm tra tiếp theo nào cần được viết ra. Việc xác định những rủi ro nào đáng để kiểm thử là một phần của quản lý rủi ro và đặc biệt là giảm thiểu rủi ro.",
     "kw_stem": [
-      "traceability"
+      "traceability",
+      "value"
     ],
     "kw_answer": [
       "measuring project"
@@ -22933,7 +23183,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Kỹ năng giao tiếp mạnh mẽ, lắng nghe tích cực và khả năng làm việc nhóm cho phép tester (kiểm thử viên) tương tác hiệu quả với tất cả các bên liên quan, tuy nhiên kiến thức sâu sắc về nhiều loại trò chơi máy tính cho phép họ hòa hợp với một nhà phát triển không phải là một ví dụ về kỹ năng chung hữu ích cho tester (kiểm thử viên)\nb) Đúng. Kiến thức về miền có thể được sử dụng để hiểu và giao tiếp với người dùng cuối và đại diện doanh nghiệp là một trong những kỹ năng chung mà người kiểm tra yêu cầu. tester (kiểm thử viên) có kinh nghiệm làm phi công sẽ giúp họ có khả năng đánh giá cao hơn các tiêu chí chấp nhận đối với hệ thống điều khiển trực thăng\nc) Không đúng. Mặc dù kỹ năng lập trình có thể được coi là kiến thức kỹ thuật có thể nâng cao hiệu quả khi sử dụng một số công cụ kiểm tra, nhưng những kỹ năng này khó có thể cải thiện khả năng giao tiếp của họ với các nhà phân tích kinh doanh.\nđ) Không đúng. Mặc dù sự kỹ lưỡng, chú ý đến chi tiết, sự tò mò và cách tiếp cận có phương pháp để xác định các lỗi khó tìm đều là những kỹ năng chung hữu ích cho người kiểm tra, nhưng vẫn nghi ngờ rằng họ sẽ tạo ra các trường hợp kiểm thử trước khi bắt đầu kiểm thử thăm dò. Điều này là do một trong những nguyên lý chính của kiểm thử thăm dò (exploratory testing) là các test case (ca kiểm thử) được tạo ra trong quá trình kiểm thử, không được viết trước theo kịch bản.",
     "kw_stem": [
       "tester",
-      "testing"
+      "testing",
+      "generic"
     ],
     "kw_answer": [
       "acceptance criteria"
@@ -23153,7 +23404,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Đúng. Phát triển dựa trên kiểm thử (TDD) là một ví dụ nổi tiếng về cách tiếp cận kiểm thử đầu tiên để phát triển\nb) Không đúng. Phát triển theo hướng phủ sóng không phải là một ví dụ chính xác về cách tiếp cận phát triển kiểm thử đầu tiên\nc) Không đúng. Phát triển theo định hướng chất lượng không phải là một ví dụ chính xác về cách tiếp cận kiểm thử đầu tiên để phát triển\nđ) Không đúng. Phát triển dựa trên tính năng không phải là một ví dụ về cách tiếp cận phát triển kiểm thử đầu tiên mà thay vào đó là một phương pháp phát triển phần mềm linh hoạt dựa trên việc cung cấp các tính năng (trái ngược với câu chuyện của người dùng trong Scrum)",
     "kw_stem": [
       "test-first",
-      "development"
+      "development",
+      "approach"
     ],
     "kw_answer": [
       "Test-Driven Development"
@@ -23261,7 +23513,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây có nhiều khả năng được thực hiện nhất như một phần của kiểm thử hệ thống (system testing)?",
     "explanation_vi": "A) Đúng. Kiểm tra hệ thống kiểm tra hành vi và khả năng của hệ thống hoàn chỉnh và bao gồm kiểm tra phi chức năng về các đặc tính chất lượng, bao gồm kiểm tra bảo mật. loại kiểm thử (test type) này thường được thực hiện bởi một nhóm kiểm thử độc lập dựa trên thông số kỹ thuật của hệ thống\nb) Không đúng. Kiểm tra tích hợp hệ thống kiểm tra các giao diện với các hệ thống khác và dịch vụ bên ngoài\nc) Không đúng. kiểm thử beta là một loại kiểm thử (test type) chấp nhận được thực hiện tại một địa điểm bên ngoài bởi các vai trò bên ngoài tổ chức phát triển\nđ) Không đúng. Kiểm thử tích hợp thành phần bao gồm việc kiểm tra các tương tác (giao diện và) giữa các thành phần của hệ thống, chẳng hạn như giao diện người dùng và cơ sở dữ liệu",
     "kw_stem": [
-      "system testing"
+      "system testing",
+      "performed"
     ],
     "kw_answer": [
       "Security testing"
@@ -23424,7 +23677,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Phản hồi là từ các bên liên quan (ví dụ: đại diện doanh nghiệp và người dùng cuối), không phải từ nhà phát triển, vì vậy phản hồi này không có khả năng thông báo cho người quản lý biết nhà phát triển nào làm việc hiệu quả hơn hay kém hơn\nb) Không đúng. Người quản lý dự án không sử dụng phản hồi sớm và thường xuyên từ các bên liên quan để ưu tiên cách họ tương tác với các bên liên quan khác nhau\nc) Đúng. Việc nhận được phản hồi từ các bên liên quan sớm và thường xuyên trong quá trình phát triển phần mềm có thể mang lại lợi ích cao vì nó tạo điều kiện thuận lợi cho việc truyền đạt sớm các vấn đề chất lượng tiềm ẩn, có thể ngăn ngừa sự hiểu lầm về yêu cầu và đảm bảo rằng mọi thay đổi trong yêu cầu của các bên liên quan đều được hiểu và triển khai sớm hơn.\nđ) Không đúng. Phản hồi sớm và thường xuyên có thể ngăn cản việc phát triển một sản phẩm không đáp ứng nhu cầu của các bên liên quan và dẫn đến việc làm lại tốn kém và bị trễ thời hạn, vì vậy, lý tưởng nhất là không nên trì hoãn. Ngoài ra, phản hồi là từ các bên liên quan (không phải từ họ), bao gồm cả người dùng cuối, vì vậy việc người dùng cuối cung cấp phản hồi sẽ không giúp ích cho sự hiểu biết của người dùng cuối",
     "kw_stem": [
       "benefit",
-      "feedback"
+      "feedback",
+      "stakeholder"
     ],
     "kw_answer": [
       "facilitates early"
@@ -23588,7 +23842,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Câu nào sau đây mô tả TỐT NHẤT sự khác biệt giữa kiểm thử bảng quyết định và kiểm thử nhánh?",
     "explanation_vi": "A) Không đúng. Kiểm thử bảng quyết định là kỹ thuật kiểm thử hộp đen, không phải kỹ thuật kiểm thử hộp trắng – các trường hợp kiểm thử không dựa trên các quyết định trong mã nguồn. Trong kiểm thử nhánh, các test case (ca kiểm thử) được bắt nguồn từ kiến thức về luồng điều khiển của test object (đối tượng kiểm thử)\nb) Không đúng. Dự đoán các lỗi tiềm ẩn được sử dụng trong việc đoán lỗi (một kỹ thuật kiểm thử dựa trên kinh nghiệm), không phải trong kiểm thử nhánh (kỹ thuật kiểm thử hộp trắng). Trong kiểm thử bảng quyết định, các test case (ca kiểm thử) được lấy từ đặc tả mô tả logic nghiệp vụ\nc) Không đúng. Nếu một ca kiểm thử dựa trên kiến ​​thức về luồng điều khiển của đối tượng kiểm thử thì đó là kỹ thuật kiểm thử hộp trắng. Kiểm tra bảng quyết định thường dựa trên phân tích logic nghiệp vụ, vì vậy đây là kỹ thuật kiểm tra hộp đen. Trong kiểm thử nhánh, các test case (ca kiểm thử) không bắt nguồn từ đặc tả - điều này sẽ khiến nó trở thành một kỹ thuật kiểm thử (test technique) hộp đen.  Kiểm thử nhánh là một kỹ thuật kiểm thử hộp trắng, trong đó các trường hợp kiểm thử được lấy dựa trên cấu trúc mã nguồn\nđ) Đúng. Kiểm thử bảng quyết định là một kỹ thuật kiểm thử hộp đen, do đó nó dựa trên phân tích hành vi được chỉ định của đối tượng kiểm thử mà không tham chiếu đến cấu trúc bên trong của nó. Do đó, các trường hợp kiểm thử độc lập với cách triển khai phần mềm. Kiểm thử nhánh là một kỹ thuật kiểm thử hộp trắng, vì vậy các trường hợp kiểm thử dựa trên phân tích cấu trúc và quá trình xử lý bên trong của đối tượng kiểm thử. Vì các trường hợp kiểm thử phụ thuộc vào cách phần mềm được thiết kế và mã hóa nên chúng chỉ có thể được tạo sau khi thiết kế hoặc triển khai đối tượng kiểm thử.",
     "kw_stem": [
-      "decision table testing"
+      "decision table testing",
+      "difference"
     ],
     "kw_answer": [
       "implementation"
@@ -23643,7 +23898,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Đúng. 19 bao gồm phân vùng “không giảm giá”, 20 bao gồm phân vùng “Giảm giá 50%” và 30 bao gồm phân vùng “Giảm giá 10%. Ba giá trị này bao gồm cả ba phân vùng tương đương hợp lệ\nb) Không đúng. 11 và 12 bao gồm phân vùng “không giảm giá”, trong khi 20 bao gồm phân vùng “Giảm giá 50%”, do đó bao gồm hai trong ba phân vùng tương đương hợp lệ\nc) Không đúng. 1 bao gồm phân vùng “không giảm giá”, trong khi 10 và 50 bao gồm phân vùng “Giảm giá 10%. Phân vùng “Giảm giá 50%” không được bao gồm, vì vậy tổng thể hai trong số ba phân vùng tương đương hợp lệ sẽ được bao gồm\nđ) Không đúng. 29 và 31 bao gồm phân vùng “không giảm giá”, trong khi 10 và 30 bao gồm phân vùng “Giảm giá 10%. Phân vùng “Giảm giá 50%” không được bao gồm, vì vậy tổng thể hai trong số ba phân vùng tương đương hợp lệ sẽ được bao gồm",
     "kw_stem": [
       "Customers",
-      "coverage"
+      "coverage",
+      "equivalence"
     ],
     "kw_answer": [
       "19, 20, 30"
@@ -23697,7 +23953,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn đang kiểm tra một biểu mẫu xác minh tính chính xác về độ dài của mật khẩu được cung cấp làm đầu vào.  Biểu mẫu chấp nhận mật khẩu có độ dài chính xác và từ chối mật khẩu quá ngắn hoặc quá dài. Độ dài mật khẩu là chính xác nếu nó có từ 6 đến 12 ký tự. Nếu không, nó được coi là không chính xác.  Lúc đầu, biểu mẫu trống (độ dài mật khẩu = 0). Bạn áp dụng phân tích giá trị biên cho biến “độ dài mật khẩu”.  Tập hợp các test case (ca kiểm thử) của bạn đạt được phạm vi bao phủ 100% giá trị biên 2 giá trị. Nhóm đã quyết định rằng do thành phần này có tính rủi ro cao nên các test case (ca kiểm thử) cần được thêm vào để đảm bảo bao phủ 100% giá trị biên 3 giá trị.  Độ dài mật khẩu bổ sung nào cần được kiểm tra để đạt được điều này?",
     "explanation_vi": "Miền dành cho độ dài mật khẩu có ba phân vùng tương đương: • mật khẩu quá ngắn {0, 1, …, 4, 5} • mật khẩu OK {6, 7, …, 11, 12} • mật khẩu quá dài {13, 14, …} Để đạt được phạm vi bao phủ đầy đủ cho BVA 3 giá trị, chúng ta cần kiểm tra các giá trị sau: 0, 1, 4, 5, 6, 7, 11, 12, 13, 14. Vì BVA 2 giá trị đã được bảo vệ, điều này có nghĩa là chúng tôi đã kiểm tra mật khẩu có độ dài: 0, 5, 6, 12 và 13. Điều này có nghĩa là độ dài bổ sung cần được bảo vệ để chuyển từ 2 giá trị sang 3 giá trị là: 1, 4, 7, 11 và 14. Do đó:\na) Không đúng\nb) Không đúng\nc) Không đúng\nđ) Đúng",
     "kw_stem": [
-      "boundary value analysis"
+      "boundary value analysis",
+      "correctness"
     ],
     "kw_answer": [
       "1, 4, 7, 11, 14 April 1, 2025"
@@ -23810,7 +24067,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Một hệ thống lưu trữ có thể lưu trữ tối đa ba phần tử và được mô hình hóa bằng sơ đồ chuyển trạng thái sau. Biến N đại diện cho số phần tử hiện được lưu trữ.    test case (ca kiểm thử) nào sau đây, được biểu diễn dưới dạng chuỗi sự kiện, đạt được mức độ bao phủ chuyển tiếp hợp lệ cao nhất?",
     "explanation_vi": "Chúng ta tham khảo các chuyển tiếp với E1, …, E5 như trong hình. Biến N biểu thị số phần tử hiện được lưu trữ. Mỗi sự kiện “Thêm” sẽ tăng nó lên 1 và mỗi sự kiện “Xóa” sẽ giảm nó đi 1. Lưu ý rằng khi sự kiện “Thêm” xảy ra khi ở trạng thái KHÔNG ĐẦY ĐỦ, trạng thái chỉ thay đổi thành ĐẦY ĐỦ nếu N=2. Nếu N<2, hệ thống vẫn ở trạng thái KHÔNG ĐẦY ĐỦ. Nếu N=0 thì không thể thực hiện được hành động “Xóa”. Tương tự, nếu N=3 thì không thể thực hiện được hành động “Thêm”.   Kiểm tra a) có thể được viết là E1, E3, E3, E2, E4 (bao gồm 4 trên 5 chuyển đổi hợp lệ, đạt được phạm vi chuyển tiếp hợp lệ 80%).   kiểm thử b) không khả thi vì sau ba hành động “Thêm” đầu tiên, hệ thống ở trạng thái ĐẦY ĐỦ và không có chuyển đổi hợp lệ nào chuyển từ ĐẦY ĐỦ được kích hoạt bởi sự kiện “Thêm”. Sau ba lần chuyển tiếp đầu tiên, chỉ đạt được 60% phạm vi chuyển tiếp hợp lệ.  Kiểm tra c) có thể được viết là E1, E2, E4, E5, E3 (bao gồm 5 trên 5 chuyển đổi hợp lệ, đạt được phạm vi chuyển tiếp hợp lệ 100%).   Kiểm tra d) có thể được viết là E1, E2, E4, E5, E4 (bao gồm 4 trên 5 chuyển đổi hợp lệ, đạt được phạm vi chuyển tiếp hợp lệ 80%).   Như vậy:\na) Không đúng\nb) Không đúng\nc) Đúng\nđ) Không đúng",
     "kw_stem": [
-      "state transition"
+      "state transition",
+      "represents"
     ],
     "kw_answer": [
       "Add, Add, Add, Remove, Remove"
@@ -23864,10 +24122,11 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn chạy hai test case (ca kiểm thử) T1 và T2 trên cùng một mã. Bài kiểm tra T1 đạt được mức độ phủ câu lệnh (statement coverage) là 40% và bài kiểm tra T2 đạt được mức độ phủ câu lệnh (statement coverage) là 65%.  Câu nào sau đây nhất thiết phải đúng?",
     "explanation_vi": "A) Không đúng. Phạm vi bao phủ luôn được định nghĩa là tỷ lệ phần trăm của các phần tử được bao phủ. Vì vậy, nó không thể vượt quá 100%\nb) Đúng. Nếu các câu lệnh do T1 và T2 thực thi không khớp nhau thì độ bao phủ của bộ kiểm thử {T1, T2} sẽ là 105%, điều này là không thể (xem câu trả lời a). Do đó, ít nhất 5% câu lệnh thực thi phải được thực thi bởi cả T1 và T2\nc) Không đúng. độ phủ câu lệnh (statement coverage) không cho chúng ta biết bất cứ điều gì về số lượng câu lệnh không thể thực thi trong mã\nđ) Không đúng. Ngay cả khi test suite (bộ kiểm thử) đạt được phạm vi bao phủ toàn bộ câu lệnh, điều này không có nghĩa là đạt được phạm vi bao phủ toàn bộ nhánh",
     "kw_stem": [
-      "statement coverage"
+      "statement coverage",
+      "necessarily"
     ],
     "kw_answer": [
-      "by both"
+      "executed"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -23918,7 +24177,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Giả sử chỉ số bao phủ nhánh được xác định là BCov = (X / Y) * 100%.  X và Y đại diện cho điều gì trong công thức này?",
     "explanation_vi": "Kiểm thử nhánh là một kỹ thuật kiểm thử hộp trắng trong đó các mục bao phủ là các nhánh. Nhánh là sự chuyển giao quyền điều khiển giữa hai nút trong biểu đồ luồng điều khiển, biểu đồ này hiển thị các trình tự có thể có trong đó các câu lệnh mã nguồn được thực thi trong test object (đối tượng kiểm thử). Mỗi lần chuyển giao quyền kiểm soát có thể là vô điều kiện (tức là mã đường thẳng) hoặc có điều kiện (tức là kết quả quyết định). Độ bao phủ được đo bằng số nhánh được thực hiện bởi các test case (ca kiểm thử) chia cho tổng số nhánh và được biểu thị bằng phần trăm.  Như vậy:\na) Không đúng. Một kết quả quyết định là một nhánh có điều kiện. Đối với kiểm thử nhánh, X không chỉ đếm các nhánh có điều kiện mà còn cả các nhánh vô điều kiện\nb) Không đúng. độ phủ nhánh (branch coverage) không chỉ được tính có điều kiện mà còn bao gồm cả các chi nhánh vô điều kiện\nc) Đúng. Độ bao phủ của nhánh được đo bằng số nhánh được thực hiện bởi các test case (ca kiểm thử) chia cho tổng số nhánh và được biểu thị bằng phần trăm\nđ) Không đúng. Cả X và Y đều chỉ tính các nhánh có điều kiện và không tính đến các nhánh không điều kiện",
     "kw_stem": [
-      "branch coverage"
+      "branch coverage",
+      "represent"
     ],
     "kw_answer": [
       "of branches exercised"
@@ -23979,7 +24239,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Kiểm thử thăm dò (exploratory testing) rất hữu ích khi có ít hoặc không đầy đủ thông số kỹ thuật hoặc có áp lực đáng kể về thời gian đối với việc kiểm thử.  kiểm thử thăm dò (exploratory testing) cũng hữu ích để bổ sung cho các kỹ thuật kiểm thử (test technique) chính thức khác. kiểm thử thăm dò (exploratory testing) sẽ hiệu quả hơn nếu tester (kiểm thử viên) có kinh nghiệm, có kiến ​​thức về lĩnh vực và có trình độ cao về các kỹ năng cần thiết, như kỹ năng phân tích, tính tò mò và tính sáng tạo.  Như vậy:\na) Đúng. kiểm thử thăm dò (exploratory testing) rất hữu ích khi có ít hoặc không đầy đủ thông số kỹ thuật hoặc có áp lực đáng kể về thời gian đối với việc kiểm thử.\nb) Không đúng. Kiểm thử thăm dò không phải là kỹ thuật kiểm thử hộp đen\nc) Không đúng. kiểm thử thăm dò (exploratory testing) rất hữu ích khi các thông số kỹ thuật được viết kém\nđ) Không đúng. Về nguyên tắc, kỹ năng lập trình không liên quan gì đến kiểm thử thăm dò (exploratory testing)\nđ) Đúng. kiểm thử thăm dò (exploratory testing) sẽ hiệu quả hơn nếu tester (kiểm thử viên) có kinh nghiệm, có kiến ​​thức về lĩnh vực và có trình độ cao về các kỹ năng cần thiết, như kỹ năng phân tích, tính tò mò và tính sáng tạo.",
     "kw_stem": [
       "exploratory testing",
-      "TWO"
+      "TWO",
+      "rationale"
     ],
     "kw_answer": [
       "test execution",
@@ -24034,7 +24295,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào TỐT NHẤT sau đây phù hợp với tư cách là một thành phần của danh sách kiểm tra được sử dụng trong kiểm thử dựa trên danh sách kiểm tra?",
     "explanation_vi": "A) Không đúng. Danh sách kiểm tra phải chứa các điều kiện kiểm tra để được xác minh.  Đây là một ví dụ về lỗi, không phải điều kiện kiểm tra; ngay cả khi người kiểm thử có thể suy ra một số điều kiện kiểm thử tiềm ẩn từ các ví dụ về lỗi thì mô tả lỗi này quá chung chung\nb) Không đúng. Danh sách kiểm tra không được chứa các mục phù hợp hơn làm tiêu chí đầu ra (exit criteria). Đây là một ví dụ về tiêu chí đầu ra (exit criteria)\nc) Không đúng. Danh sách kiểm tra không nên chứa các mục quá chung chung.  Đây là một mục rất chung chung, mô tả thực tế mục tiêu kiểm thử\nđ) Đúng. Đây là một ví dụ về điều kiện kiểm thử có thể được kiểm tra bởi con người",
     "kw_stem": [
-      "checklist-based testing"
+      "checklist-based testing",
+      "element"
     ],
     "kw_answer": [
       "error messages"
@@ -24088,7 +24350,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Hãy xem xét các tiêu chí chấp nhận sau đây đối với câu chuyện của người dùng được viết dưới góc nhìn của chủ cửa hàng trực tuyến.  Giả sử người dùng đã đăng nhập và trên trang chủ, Khi người dùng nhấp vào nút \"Thêm mặt hàng\", thì biểu mẫu \"Tạo mặt hàng\" sẽ xuất hiện và người dùng có thể nhập tên và giá cho mặt hàng mới.  Tiêu chí chấp nhận này được viết ở định dạng nào?",
     "explanation_vi": "A) Không đúng. Định dạng hướng đến quy tắc bao gồm các định dạng như danh sách xác minh dấu đầu dòng hoặc các dạng ánh xạ đầu vào-đầu ra được lập bảng, hiển thị rõ ràng các quy tắc cần tuân theo. Given/When/Then là định dạng hướng theo kịch bản vì nó mô tả một kịch bản cần được xác minh\nb) Đúng. Đây là định dạng Cho trước/Khi/Sau đó, định hướng theo kịch bản\nc) Không đúng. Không có định dạng tiêu chí chấp nhận \"định hướng sản phẩm\"\nđ) Không đúng. Không có định dạng tiêu chí chấp nhận \"theo định hướng quy trình\"",
     "kw_stem": [
-      "acceptance criteria"
+      "acceptance criteria",
+      "perspective"
     ],
     "kw_answer": [
       "Scenario-oriented"
@@ -24143,10 +24406,11 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Test case liên quan đến việc xem các đơn hàng trước đó trong lịch sử đơn hàng\nb) Không đúng. test case (ca kiểm thử) có liên quan đến việc xem các đơn đặt hàng trước đó\nc) Không đúng. Test case liên quan đến việc xem các đơn hàng trước đó trong lịch sử đơn hàng\nđ) Đúng. test case (ca kiểm thử) liên quan đến quá trình đăng ký, điều này không được thảo luận trong câu chuyện của người dùng. Câu chuyện của người dùng là về việc xem các đơn đặt hàng trước đó",
     "kw_stem": [
       "acceptance criteria",
-      "NOT"
+      "NOT",
+      "registered"
     ],
     "kw_answer": [
-      "customer registers"
+      "unregistered customer"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -24311,7 +24575,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Sự phụ thuộc logic có nghĩa là đối với mỗi sản phẩm, bạn phải chạy TÌM KIẾM → XEM → THÊM trước khi chạy ĐẶT HÀNG. Bạn có thể thêm nhiều sản phẩm hơn (sử dụng cùng một quy trình) trước khi chạy ĐẶT HÀNG.   Dựa trên điều này, TC1 hoặc TC2 phải được thực thi trước, nếu không thì không thể thực hiện được tiến trình nào.   Ưu tiên hàng đầu phải được dành cho XEM và THÊM sản phẩm B, vì các test case (ca kiểm thử) của nó (TC6, TC4) được chỉ định với mức độ ưu tiên cao hơn.  Vì vậy, 3 kiểm thử đầu tiên cần thực hiện là TC2 -> TC4 -> TC6 Bây giờ chúng ta cần xem xét nên chạy TC7 rồi chạy toàn bộ luồng cho sản phẩm A hay chạy TC cho sản phẩm A trước. Nếu TC7 có mức độ ưu tiên thấp hơn các bài kiểm tra khác thì chúng nên được kiểm tra trước.  Do đó, toàn bộ luồng phải là: TC2 -> TC4 -> TC6 -> TC1 -> TC3 -> TC5 -> TC7\na) Không đúng. TC1 phải được thực thi trước TC3\nb) Đúng\nc) Không đúng. Như đã trình bày ở trên, TC7 là lệnh cuối cùng được thực thi.\nđ) Không đúng. Sản phẩm B phải được thực hiện trước sản phẩm A",
     "kw_stem": [
       "dependencies",
-      "test case"
+      "test case",
+      "functionality"
     ],
     "kw_answer": [
       "TC1"
@@ -24365,7 +24630,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Theo mô hình tứ phân vị kiểm thử (testing quadrants), điều nào sau đây rơi vào góc phần tư Q1 (“đối mặt với công nghệ” và “hỗ trợ nhóm”)?",
     "explanation_vi": "A) Không đúng. kiểm thử khả năng sử dụng là kiểm thử mà doanh nghiệp phải đối mặt để phê bình sản phẩm (Q3)\nb) Không đúng. kiểm thử chức năng là kiểm thử đối mặt với doanh nghiệp (Q2)\nc) Không đúng. kiểm thử chấp nhận (acceptance testing) của người dùng là kiểm thử mà doanh nghiệp phải đối mặt để phê bình sản phẩm (Q3)\nđ) Đúng. Kiểm thử tích hợp thành phần là công nghệ kiểm thử hỗ trợ nhóm (hướng dẫn phát triển) (Q1)",
     "kw_stem": [
-      "testing quadrants"
+      "testing quadrants",
+      "falls"
     ],
     "kw_answer": [
       "Component integration testing"
@@ -24419,7 +24685,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Với các rủi ro sau: 1. Việc triển khai vòng lặp không hiệu quả khiến hệ thống phản hồi lâu 2. Người tiêu dùng thay đổi sở thích của họ 3. Quá tải phòng máy chủ 4. Bệnh nhân trên một độ tuổi nhất định nhận được báo cáo không chính xác Và các hoạt động giảm thiểu sau đây: A. Chấp nhận rủi ro B. Kiểm tra hiệu suất hiệu suất C. Sử dụng phân tích giá trị biên làm kỹ thuật kiểm tra D. Chuyển giao rủi ro Điều nào sau đây TỐT NHẤT phù hợp với rủi ro với các hoạt động giảm thiểu?",
     "explanation_vi": "Xem xét từng rủi ro được liệt kê và cách giảm thiểu chúng: 1. Phản hồi lâu dài của hệ thống (1) có thể được kiểm tra trong kiểm thử hiệu suất (B) 2. Những thay đổi trong sở thích của người tiêu dùng (2) thường nằm ngoài tầm kiểm soát của chúng tôi, vì vậy chúng tôi thường chấp nhận rủi ro này (A) 3. Lũ lụt trong phòng máy chủ (3) có thể gây ra tổn thất đáng kể, vì vậy chúng tôi nên chuyển rủi ro, ví dụ: bằng cách mua hợp đồng bảo hiểm (D) 4. Bệnh nhân trên một độ tuổi nhất định nhận được báo cáo không chính xác (4) gợi ý một vấn đề ranh giới tiềm ẩn, có thể là được phát hiện hiệu quả bằng các kỹ thuật xét nghiệm như BVA(C) Như vậy:\na) Không đúng\nb) Không đúng\nc) Đúng. Sự kết hợp chính xác giữa rủi ro và giảm thiểu là: 1B, 2A, 3D và 4C\nđ) Không đúng",
     "kw_stem": [
-      "boundary value analysis"
+      "boundary value analysis",
+      "implementation"
     ],
     "kw_answer": [
       "1B,  2A,  3D,  4C"
@@ -24583,7 +24850,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây TỐT NHẤT mô tả ví dụ về cách quản lý cấu hình (CM) hỗ trợ kiểm thử?",
     "explanation_vi": "A) Đúng. Đối với một mục cấu hình phức tạp (ví dụ: môi trường kiểm thử), quản lý cấu hình (CM) ghi lại các mục mà nó bao gồm, mối quan hệ và phiên bản của chúng\nb) Không đúng. Công cụ CM không thực hiện các test case (ca kiểm thử) và không tính toán mức độ bao phủ\nc) Không đúng. Công cụ CM không phải là công cụ quản lý được cấp phép\nđ) Không đúng. Công cụ CM không tạo ra dữ liệu kiểm thử",
     "kw_stem": [
-      "configuration management"
+      "configuration management",
+      "supports"
     ],
     "kw_answer": [
       "drivers"
@@ -24638,7 +24906,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Mặc dù câu này đúng nhưng nó không mang lại nhiều giá trị cho nhà phát triển\nb) Đúng. Từ kết quả kiểm tra, có vẻ như hệ thống sẽ bỏ qua các mục trùng lặp và sắp xếp danh sách mà không quan tâm đến các lần lặp lại. Đây có lẽ là nguyên nhân gây ra lỗi ở TC3, TC4, TC5. Thông tin như vậy có thể giúp nhà phát triển tìm ra lỗi và sửa lỗi hiệu quả hơn\nc) Không đúng. Hệ thống không thất bại trong việc sắp xếp các số âm.  Vấn đề nằm ở việc bỏ qua các bản sao\nđ) Không đúng. Các test case (ca kiểm thử) TC3, TC4 và TC5 đều thất bại nhưng chúng tôi không biết rằng các test case (ca kiểm thử) đó có bất kỳ lỗi nào không",
     "kw_stem": [
       "test execution",
-      "test case"
+      "test case",
+      "configuration"
     ],
     "kw_answer": [
       "sorting"
@@ -24747,7 +25016,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây có khả năng nhất là lợi ích của việc tự động hóa kiểm thử (test automation)?",
     "explanation_vi": "A) Đúng. tự động hóa kiểm thử (test automation) có thể cung cấp các biện pháp quá phức tạp mà con người không thể rút ra được, chẳng hạn như các biện pháp bao phủ kiểm thử hộp trắng (white-box) cho tất cả trừ mã tầm thường nhất\nb) Không đúng. Bằng việc sử dụng công cụ kiểm thử, trách nhiệm về kiểm thử KHÔNG được chia sẻ với nhà cung cấp công cụ vì nhà cung cấp không tham gia vào kiểm thử và đó là trách nhiệm của người kiểm thử. Trách nhiệm duy nhất có thể được giao cho nhà cung cấp công cụ là nếu công cụ đó không hoạt động như mong đợi và cung cấp kết quả kiểm tra không chính xác.\nc) Không đúng. Người kiểm tra vẫn cần áp dụng tư duy phản biện khi phân tích những điểm bất thường trong kết quả kiểm tra để xác định nguyên nhân có thể xảy ra\nđ) Không đúng. Cả người kiểm thử và công cụ đều không thể tạo ra các trường hợp kiểm thử đơn giản từ việc phân tích mã chương trình vì mã là quá trình triển khai và không cung cấp thông tin về kết quả mong đợi, thông tin này sẽ cần đến từ một phần khác của cơ sở kiểm thử, chẳng hạn như đặc tả thiết kế.",
     "kw_stem": [
-      "test automation"
+      "test automation",
+      "benefit"
     ],
     "kw_answer": [
       "provides coverage"
@@ -24802,7 +25072,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Việc xác thực rằng các yêu cầu được ghi lại đã được đáp ứng là không chính xác vì việc xác thực liên quan đến việc đáp ứng các yêu cầu và mong đợi của người dùng, trong khi xác minh liên quan đến việc đáp ứng các yêu cầu cụ thể, vì vậy điều này sẽ đúng nếu chúng ta thay thế 'xác thực' bằng 'xác minh'\nb) Đúng. Gây ra lỗi và xác định lỗi có lẽ là mục tiêu phổ biến nhất của kiểm thử động\nc) Không đúng. Việc bắt đầu lỗi và xác định nguyên nhân gốc rễ là không chính xác vì người kiểm thử không bắt đầu lỗi mà cố gắng gây ra lỗi. Lỗi thường do các nhà phát triển tạo ra (và thực sự không thể bắt đầu) và dẫn đến các lỗi mà người kiểm thử cố gắng xác định trực tiếp thông qua kiểm thử tĩnh (static testing) hoặc gián tiếp thông qua các lỗi với kiểm thử động (dynamic testing).  Xác định nguyên nhân gốc rễ rất hữu ích nhưng là một phần của quá trình gỡ lỗi, là một hoạt động tách biệt với kiểm tra\nđ) Không đúng. Việc xác minh test object (đối tượng kiểm thử) đáp ứng mong đợi của người dùng là không chính xác vì việc xác minh liên quan đến việc kiểm tra các yêu cầu cụ thể (được ghi lại) có được đáp ứng hay không, trong khi xác thực liên quan đến việc đáp ứng các yêu cầu và mong đợi của người dùng, vì vậy điều này sẽ đúng nếu chúng ta thay thế 'xác minh' bằng 'xác thực'",
     "kw_stem": [
       "typical",
-      "objective"
+      "objective",
+      "test"
     ],
     "kw_answer": [
       "Causing failures"
@@ -24856,7 +25127,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Câu nào sau đây mô tả TỐT NHẤT sự khác biệt giữa kiểm thử và gỡ lỗi?",
     "explanation_vi": "A) Không đúng. Kiểm thử động gây ra lỗi (từ đó có thể xác định và sửa lỗi). Tuy nhiên, việc gỡ lỗi liên quan đến việc xác định vị trí lỗi và sửa các lỗi này. Vì vậy, việc gỡ lỗi không khắc phục được lỗi\nb) Không đúng. Cả kiểm thử và gỡ lỗi đều góp phần nâng cao chất lượng của test object (đối tượng kiểm thử), vì vậy cả hai đều cần được xem xét tích cực.  Gỡ lỗi thường được coi là một hoạt động tích cực vì nó đang sửa một cái gì đó. kiểm thử động (dynamic testing) liên quan đến việc cố ý làm cho test object (đối tượng kiểm thử) thất bại, đó là lý do tại sao một số người coi đó là một hoạt động tiêu cực, nhưng đó là một quan điểm rất hẹp (và không phải là quan điểm thường được những tester (kiểm thử viên) nắm giữ).  Cả hai test case (ca kiểm thử) tích cực và tiêu cực đều có thể thực hiện được. Các test case (ca kiểm thử) tích cực kiểm tra xem test object (đối tượng kiểm thử) có thực hiện chính xác những gì nó phải làm hay không, trong khi kiểm thử tiêu cực kiểm tra xem test object (đối tượng kiểm thử) không làm những gì nó không được phép làm\nc) Đúng. Kiểm tra xác định rằng các lỗi tồn tại trực tiếp thông qua việc quan sát lỗi trong các đánh giá (hoặc bằng một công cụ trong phân tích tĩnh) hoặc gián tiếp bằng cách gây ra lỗi trong kiểm tra động. Gỡ lỗi là một hoạt động riêng biệt với kiểm thử (thường do nhà phát triển thực hiện) và liên quan đến việc xác định vị trí lỗi (chỉ dành cho kiểm thử động) và sửa lỗi\nđ) Không đúng. Nguyên nhân của khiếm khuyết (defect) thường là lỗi của con người. Kiểm thử tìm ra lỗi trực tiếp thông qua kiểm thử tĩnh hoặc gián tiếp bằng cách gây ra lỗi trong kiểm thử động và gỡ lỗi để sửa lỗi. Vì vậy, kiểm thử không tìm ra nguyên nhân lỗi và gỡ lỗi không khắc phục được nguyên nhân lỗi",
     "kw_stem": [
-      "debugging"
+      "debugging",
+      "difference"
     ],
     "kw_answer": [
       "Testing determines"
@@ -24970,7 +25242,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Hoạt động kiểm tra nào sau đây có nhiều khả năng liên quan đến việc áp dụng phân tích giá trị biên và phân vùng tương đương?",
     "explanation_vi": "Đưa ra mô tả về phân tích kiểm thử sau: Để xác định các tính năng cần kiểm thử, cơ sở kiểm thử được phân tích và xác định là các điều kiện kiểm thử, sau đó được ưu tiên cùng với các rủi ro liên quan. Việc xác định một cách có hệ thống các điều kiện kiểm thử như các hạng mục bao phủ thường liên quan đến việc sử dụng các kỹ thuật kiểm thử cả trong quá trình phân tích kiểm thử và như một phần của hoạt động thiết kế kiểm thử.  Từ mô tả trên, có thể thấy rằng các kỹ thuật kiểm thử thường được sử dụng trong các hoạt động phân tích kiểm thử và thiết kế kiểm thử. Phân tích giá trị biên và phân vùng tương đương là các kỹ thuật kiểm tra.\na) Không đúng. Việc thực hiện kiểm thử không có khả năng liên quan đến việc sử dụng các kỹ thuật kiểm thử vì nó chủ yếu liên quan đến việc tập hợp các trường hợp kiểm thử thành quy trình kiểm thử, trong khi các kỹ thuật kiểm thử tạo ra các trường hợp kiểm thử.\nb) Đúng. Thiết kế kiểm thử có thể liên quan đến việc sử dụng các kỹ thuật kiểm thử để tạo ra các trường hợp kiểm thử từ các điều kiện kiểm thử và các hạng mục bao phủ.\nc) Không đúng. Việc thực hiện kiểm thử không có khả năng liên quan đến việc sử dụng các kỹ thuật kiểm thử vì nó chủ yếu liên quan đến việc thực hiện các thủ tục kiểm thử (và các trường hợp kiểm thử), trong khi các kỹ thuật kiểm thử tạo ra các trường hợp kiểm thử\nđ) Không đúng. Giám sát kiểm tra không có khả năng liên quan đến việc sử dụng các kỹ thuật kiểm tra. Giám sát kiểm thử chủ yếu liên quan đến việc kiểm tra liên tục để đảm bảo kế hoạch được tuân thủ, trong khi các kỹ thuật kiểm thử tạo ra các trường hợp kiểm thử\nđ) Đúng. Phân tích kiểm thử có thể liên quan đến việc sử dụng các kỹ thuật kiểm thử (test technique) để xác định các điều kiện kiểm thử",
     "kw_stem": [
-      "equivalence partitioning"
+      "equivalence partitioning",
+      "boundary"
     ],
     "kw_answer": [
       "Test design",
@@ -25026,7 +25299,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Xem xét từng hoạt động kiểm thử được liệt kê và phần mềm kiểm thử đầu ra của chúng: A. Phân tích kiểm thử - điều kiện kiểm thử ưu tiên (4) (ví dụ: tiêu chí chấp nhận) và báo cáo lỗi cho các lỗi được xác định trong cơ sở kiểm thử B. Thiết kế kiểm thử - trường hợp kiểm thử ưu tiên, điều lệ kiểm thử, mục bao phủ (1), yêu cầu dữ liệu kiểm thử và yêu cầu môi trường kiểm thử C. Triển khai kiểm thử - quy trình kiểm thử, tập lệnh kiểm thử tự động, bộ kiểm thử, dữ liệu kiểm thử, lịch thực hiện kiểm thử (3) và các yếu tố môi trường kiểm thử như sơ khai, trình điều khiển, trình mô phỏng và ảo hóa dịch vụ D. Hoàn thành kiểm thử - báo cáo hoàn thành kiểm thử, các bài học kinh nghiệm được ghi lại, các mục hành động để cải tiến và các yêu cầu thay đổi (2) (dưới dạng các hạng mục tồn đọng của sản phẩm) Do đó:\na) Đúng. Kết quả đúng là: 1B, 2D, 3C, 4A\nb) Không đúng\nc) Không đúng\nđ) Không đúng",
     "kw_stem": [
       "Test implementation",
-      "Test completion"
+      "Test completion",
+      "Prioritized"
     ],
     "kw_answer": [
       "1B, 2D, 3C, 4A"
@@ -25300,10 +25574,11 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Phát triển dựa trên kiểm thử thành phần (component testing) không phải là một ví dụ chính xác về cách tiếp cận phát triển kiểm thử đầu tiên\nb) Không đúng. Tích hợp Phát triển dựa trên kiểm thử không phải là một ví dụ chính xác về cách tiếp cận phát triển kiểm thử đầu tiên\nc) Không đúng. Phát triển dựa trên kiểm thử hệ thống (system testing) không phải là một ví dụ chính xác về cách tiếp cận phát triển kiểm thử đầu tiên\nđ) Đúng. Chấp nhận Phát triển dựa trên kiểm thử (ATDD) là một ví dụ nổi tiếng về cách tiếp cận kiểm thử đầu tiên để phát triển",
     "kw_stem": [
       "test-first",
-      "development"
+      "development",
+      "approach"
     ],
     "kw_answer": [
-      "Development March"
+      "Acceptance Test-Driven Development"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -25354,7 +25629,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây cung cấp mô tả TỐT NHẤT về shift-left?",
     "explanation_vi": "A) Không đúng. Các hoạt động liên quan đến dịch chuyển sang trái nhằm mục đích triển khai nhiều hoạt động kiểm thử hơn trong các giai đoạn đầu của vòng đời phát triển phần mềm (SDLC), mô tả SDLC đang chuyển động từ trái sang phải. Không có cái gọi là phía bên trái của quá trình kiểm tra\nb) Đúng. Dịch chuyển sang trái nhấn mạnh tầm quan trọng của việc bắt đầu kiểm thử sớm hơn trong SDLC. Việc triển khai kiểm thử dịch chuyển trái đòi hỏi phải đào tạo bổ sung, đồng thời tăng nỗ lực và chi phí trong các giai đoạn đầu của SDLC, tuy nhiên, mức tiết kiệm tổng thể sẽ cao hơn\nc) Không đúng. Mặc dù các bài kiểm thử thành phần tự động và kiểm thử tích hợp (integration testing) thành phần để kiểm thử hồi quy (regression testing) nhìn chung có giá trị nhưng việc tạo ra các bài kiểm thử này thường là trách nhiệm của nhà phát triển và nếu tuân theo phương pháp tích hợp liên tục/phân phối liên tục (CI/CD) thì các bài kiểm thử này sẽ được gửi cùng với mã. Trong một số trường hợp, người kiểm tra có thể tự động hóa các bài kiểm thử để kiểm tra hồi quy và đôi khi ngay cả đối với các bài kiểm thử thành phần và kiểm thử tích hợp (integration testing) thành phần, tuy nhiên đây không phải là một phần của sự thay đổi còn lại sẽ di chuyển kiểm thử sớm hơn trong SDLC\nđ) Không đúng. Việc đào tạo người kiểm tra thực hiện các nhiệm vụ sớm trong SDLC sẽ hỗ trợ cách tiếp cận dịch chuyển sang trái bằng cách nhấn mạnh tầm quan trọng của việc bắt đầu kiểm tra sớm hơn trong SDLC. Tuy nhiên, việc tự động hóa nhiều hoạt động kiểm tra hơn sẽ được thực hiện sau trong SDLC không phải là một phần của shift-left",
     "kw_stem": [
-      "shift-left"
+      "shift-left",
+      "description"
     ],
     "kw_answer": [
       "moved earlier"
@@ -25464,7 +25740,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Kiểm thử thành phần (còn gọi là kiểm thử đơn vị) liên quan đến việc kiểm thử từng thành phần riêng lẻ và chủ yếu là xác minh dựa trên thông số kỹ thuật, thay vì xác thực theo nhu cầu của người dùng.  Tuy nhiên, kiểm thử này thường không được tester (kiểm thử viên) thực hiện vì các nhà phát triển thường thực thi kiểm thử này trong môi trường phát triển của họ.\nb) Không đúng. Kiểm tra tích hợp thành phần bao gồm kiểm tra giao diện và tương tác giữa các thành phần và chủ yếu là xác minh dựa trên thông số kỹ thuật, thay vì xác nhận theo nhu cầu của người dùng. Tuy nhiên, việc kiểm thử này thường không được người kiểm thử thực hiện vì các nhà phát triển thường thực hiện việc kiểm thử này.\nc) Không đúng. Kiểm tra tích hợp hệ thống kiểm tra các giao diện với các hệ thống khác và dịch vụ bên ngoài và chủ yếu là xác minh dựa trên thông số kỹ thuật, thay vì xác nhận theo nhu cầu của người dùng. loại kiểm thử (test type) này cũng thường được thực hiện bởi tester (kiểm thử viên)\nđ) Đúng. Kiểm tra chấp nhận tập trung vào việc xác nhận rằng hệ thống đáp ứng nhu cầu kinh doanh của người dùng và sẵn sàng triển khai. Lý tưởng nhất là việc kiểm thử này được thực hiện bởi người dùng cuối",
     "kw_stem": [
       "test",
-      "testers"
+      "testers",
+      "validation"
     ],
     "kw_answer": [
       "Acceptance testing"
@@ -25574,7 +25851,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Xem xét từng lỗi ví dụ được liệt kê: i.  Hai phần khác nhau của đặc tả thiết kế không đồng nhất do tính phức tạp của thiết kế - đây là một ví dụ về lỗi đặc tả, bao gồm sự không nhất quán, mơ hồ, mâu thuẫn, thiếu sót, không chính xác và trùng lặp, có thể dễ dàng tìm thấy nhất bằng kiểm thử tĩnh (static testing) ii.  Thời gian phản hồi quá dài và do đó khiến người dùng mất kiên nhẫn – đây là một ví dụ về lỗi thời gian phản hồi, chỉ có thể được phát hiện trong thực tế bằng cách thực thi chương trình và đo thời gian phản hồi, điều này có thể dễ dàng phát hiện nhất bằng kiểm thử động (dynamic testing) iii.  Không thể truy cập đường dẫn trong mã trong khi thực thi - đây là ví dụ về lỗi mã hóa, bao gồm các biến có giá trị không xác định, biến không được khai báo, mã trùng lặp hoặc không thể truy cập và độ phức tạp của mã quá mức, có thể dễ dàng tìm thấy nhất bằng kiểm thử tĩnh (static testing) iv.  Một biến được khai báo nhưng sau đó không bao giờ được sử dụng trong chương trình - đây là ví dụ về lỗi mã hóa, bao gồm các biến có giá trị không xác định, biến không được khai báo, mã trùng lặp hoặc không thể truy cập và độ phức tạp của mã quá mức, có thể dễ dàng tìm thấy nhất bằng kiểm thử tĩnh (static testing) v. Dung lượng bộ nhớ mà chương trình cần để tạo báo cáo quá cao - đây là một ví dụ về lỗi hiệu suất, chỉ có thể được phát hiện trong thực tế bằng cách thực thi chương trình và đo bộ nhớ được sử dụng, có thể dễ dàng tìm thấy nhất bằng kiểm thử động (dynamic testing). Do đó:\na) Không đúng\nb) Không đúng\nc) Không đúng\nđ) Đúng. Kết quả phù hợp cho kiểm thử tĩnh (static testing) là i, iii và iv",
     "kw_stem": [
       "dynamic testing",
-      "static testing"
+      "static testing",
+      "specification"
     ],
     "kw_answer": [
       "i, iii, iv"
@@ -25629,7 +25907,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Đúng. Nhận được phản hồi từ các bên liên quan sớm và thường xuyên trong quá trình phát triển phần mềm có thể rất có lợi. Nó tạo điều kiện thông tin sớm về các vấn đề chất lượng tiềm ẩn, có thể ngăn ngừa sự hiểu lầm về các yêu cầu và đảm bảo rằng mọi thay đổi trong yêu cầu của các bên liên quan đều được hiểu và thực hiện sớm hơn.\nb) Không đúng. Phản hồi là từ các bên liên quan, vì vậy việc cung cấp phản hồi khó có thể cải thiện sự hiểu biết của họ về yêu cầu của người dùng.\nc) Không đúng. Nhận được phản hồi từ các bên liên quan sớm và thường xuyên trong quá trình phát triển phần mềm có thể rất có lợi. Nó tạo điều kiện thuận lợi cho việc trao đổi sớm về các vấn đề chất lượng tiềm ẩn, có thể ngăn ngừa sự hiểu lầm về các yêu cầu và đảm bảo rằng mọi thay đổi trong yêu cầu của các bên liên quan đều được hiểu và thực hiện sớm hơn.  Tuy nhiên, vì những thay đổi trong yêu cầu có thể được hiểu và thực hiện sớm hơn, điều đó không có nghĩa là khuyến khích những thay đổi không giới hạn về yêu cầu.\nđ) Không đúng. Phản hồi là từ các bên liên quan và không bao gồm việc giao tiếp với họ. Việc liên lạc với người dùng cuối có thể bao gồm việc cho họ biết những yêu cầu nào sẽ không được triển khai trước khi phát hành, nhưng lý tưởng nhất là điều này hoàn toàn không nên xảy ra.",
     "kw_stem": [
       "benefit",
-      "feedback"
+      "feedback",
+      "stakeholder"
     ],
     "kw_answer": [
       "implemented earlier"
@@ -25739,7 +26018,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Để đảm bảo việc xem xét thành công, điều quan trọng là phải đảm bảo sự hỗ trợ của ban quản lý đối với quá trình xem xét. Tuy nhiên điều đó không có nghĩa là họ nên tham gia với tư cách là người đánh giá\nb) Đúng. Để đảm bảo đánh giá thành công, điều quan trọng là phải chia sản phẩm công việc thành các phần đủ nhỏ để được đánh giá trong khoảng thời gian hợp lý nhằm ngăn người đánh giá mất tập trung trong các lần đánh giá riêng lẻ hoặc các cuộc họp đánh giá.\nc) Không đúng. Để đảm bảo đánh giá thành công, điều quan trọng là phải xác định rõ ràng mục tiêu và tiêu chí kết thúc có thể đo lường được mà không cần đánh giá người tham gia.\nđ) Không đúng. Để đảm bảo đánh giá thành công, điều quan trọng là phải chia đánh giá thành các phần nhỏ hơn để ngăn người đánh giá mất tập trung trong các đánh giá riêng lẻ hoặc các cuộc họp đánh giá. Vì vậy, bạn không nên lập kế hoạch trình bày một tài liệu cho mỗi lần đánh giá",
     "kw_stem": [
       "factor",
-      "review"
+      "review",
+      "contributes"
     ],
     "kw_answer": [
       "smaller parts"
@@ -25848,7 +26128,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn đang kiểm tra trình xác thực mã PIN, trình này chấp nhận mã PIN hợp lệ và từ chối mã PIN không hợp lệ. Mã PIN là một chuỗi các chữ số. Mã PIN hợp lệ nếu nó bao gồm bốn chữ số, không phải tất cả đều giống nhau. Bạn đã xác định các phân vùng tương đương hợp lệ sau: Biến: Độ dài mã PIN • Phân vùng “độ dài đúng” - mã PIN gồm bốn chữ số • Phân vùng “độ dài không chính xác” - Mã PIN có độ dài khác 4 Biến: Số chữ số khác nhau • Phân vùng “số chữ số khác nhau đúng” - mã PIN có ít nhất hai chữ số khác nhau • Phân vùng “số chữ số khác nhau không chính xác” - mã PIN có tất cả các chữ số giống nhau Bộ dữ liệu kiểm tra đầu vào nào sau đây là TỐT NHẤT để bao gồm các phân vùng tương đương đã xác định?",
     "explanation_vi": "A) Đúng.  • Giá trị “12” bao gồm “độ dài không chính xác, quá ít chữ số” • Giá trị “1111” bao gồm “độ dài chính xác” và “số chữ số khác nhau không chính xác • Giá trị “1234” lại bao gồm “độ dài chính xác” và “số chữ số khác nhau đúng” • Giá trị “12345” bao gồm “độ dài không chính xác, quá nhiều chữ số”\nb) Không đúng. Tất cả các phân vùng đều bị che, tuy nhiên nó chỉ che phần dưới của “độ dài không chính xác”\nc) Không đúng. Không có giá trị bao gồm “mã PIN chính xác”\nđ) Không đúng. Không có giá trị bao gồm \"số chữ số khác nhau\"",
     "kw_stem": [
-      "test data"
+      "test data",
+      "identified"
     ],
     "kw_answer": [
       "12, 1111, 1234, 12345"
@@ -25904,7 +26185,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Nhà phát triển được yêu cầu triển khai quy tắc kinh doanh sau: INPUT: value (số nguyên) IF (giá trị ≤ 100 HOẶC giá trị ≥ 200) THÌ viết “giá trị không chính xác” ELSE ghi “giá trị OK” Bạn thiết kế các test case (ca kiểm thử) bằng cách sử dụng phân tích giá trị biên 2 giá trị.  Bộ đầu vào kiểm thử nào sau đây đạt được phạm vi bao phủ lớn nhất?",
     "explanation_vi": "Các phân vùng tương đương là: {…, 99, 100}, {101, 102, …, 198, 199}, {200, 201, …}.  Do đó, có 4 giá trị biên là: 100, 101, 199 và 200. Trong BVA 2 giá trị, với mỗi giá trị biên có hai mục bao phủ (giá trị biên và lân cận gần nhất của nó thuộc phân vùng liền kề).  Vì những người hàng xóm gần nhất cũng là những giá trị biên trong phân vùng liền kề nên chỉ có bốn mục phủ sóng.  Như vậy:\na) Không đúng. Chỉ 100 và 200 là các mục bảo hiểm hợp lệ cho BVA 2 giá trị, vì vậy chúng tôi đạt được mức bảo hiểm 50%\nb) Không đúng. Chỉ 100 và 200 là các mục bảo hiểm hợp lệ cho BVA 2 giá trị, vì vậy chúng tôi đạt được mức bảo hiểm 50%\nc) Không đúng. Chỉ 100 và 101 là các mục bảo hiểm hợp lệ cho BVA 2 giá trị, vì vậy chúng tôi đạt được mức bảo hiểm 50%\nđ) Đúng. 101, 199 và 200 là các mục phù hợp hợp lệ cho BVA 2 giá trị, vì vậy chúng tôi đạt được mức độ phù hợp 75%",
     "kw_stem": [
-      "boundary value analysis"
+      "boundary value analysis",
+      "implement"
     ],
     "kw_answer": [
       "200 March"
@@ -26018,7 +26300,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Ba lần chuyển đổi sau: “YÊU CẦU -> XÁC NHẬN” “ DANH SÁCH CHỜ -> XÁC NHẬN” “ DANH SÁCH CHỜ -> KẾT THÚC ” không thể xuất hiện trong cùng một test case (ca kiểm thử), điều này cho thấy rằng cần phải có ít nhất ba test case (ca kiểm thử). Tất cả các chuyển đổi khác có thể xuất hiện kết hợp với một hoặc nhiều trong số ba chuyển đổi này, vì vậy chúng tôi cần tối thiểu ba test case (ca kiểm thử). Trên thực tế, chỉ có thể thực hiện được ba trình tự: TC1: START (Yêu cầu phòng) → YÊU CẦU (Có sẵn) → XÁC NHẬN (Trả tiền) → KẾT THÚC TC2: BẮT ĐẦU (Yêu cầu phòng) → YÊU CẦU (Không có sẵn) → DANH SÁCH CHỜ (Có sẵn) → XÁC NHẬN (Trả tiền) → KẾT THÚC TC3: START (Yêu cầu phòng) → YÊU CẦU (Không có sẵn) → DANH SÁCH CHỜ (Hủy) → KẾT THÚC Như vậy:\na) Đúng\nb) Không đúng\nc) Không đúng\nđ) Không đúng",
     "kw_stem": [
       "state transition diagram",
-      "MINIMUM"
+      "MINIMUM",
+      "transitions"
     ],
     "kw_answer": [
       "3"
@@ -26076,7 +26359,7 @@ window.ISTQB_QUESTIONS = [
     "kw_stem": [
       "want",
       "test",
-      "branch"
+      "represented"
     ],
     "kw_answer": [
       "8"
@@ -26130,8 +26413,9 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Kiểm thử hộp trắng có thể hữu ích như thế nào trong việc hỗ trợ kiểm thử hộp đen?",
     "explanation_vi": "A) Đúng. Chỉ thực hiện kiểm tra hộp đen không cung cấp thước đo về mức độ bao phủ mã thực tế. Các biện pháp bao phủ hộp trắng cung cấp phép đo khách quan về phạm vi bao phủ và cung cấp thông tin cần thiết để cho phép tạo ra các bài kiểm thử bổ sung nhằm tăng phạm vi bao phủ này và sau đó tăng độ tin cậy của mã\nb) Không đúng. Tuyên bố này đúng, nhưng nó không liên quan gì đến kiểm thử hộp đen\nc) Không đúng. Nói chung không có mối quan hệ nào giữa kỹ thuật kiểm thử hộp trắng và kỹ thuật kiểm thử hộp đen\nđ) Không đúng. Kỹ thuật kiểm thử hộp trắng được sử dụng để thiết kế các kiểm thử dựa trên chính đối tượng kiểm thử, trong khi các kỹ thuật kiểm thử hộp đen được sử dụng để thiết kế các kiểm thử dựa trên đặc tả. Do đó, không có mối quan hệ nào giữa các hạng mục bao phủ xuất phát từ hai loại kỹ thuật kiểm thử này.",
     "kw_stem": [
+      "black-box testing",
       "white-box testing",
-      "black-box testing"
+      "support"
     ],
     "kw_answer": [
       "coverage measures"
@@ -26185,7 +26469,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Hãy xem xét danh sách sau: • Đầu vào đúng không được chấp nhận • Đầu vào không chính xác được chấp nhận • Định dạng đầu ra sai • Chia cho 0 Kỹ thuật kiểm tra nào CÓ THỂ được sử dụng nhất bởi người kiểm tra sử dụng danh sách này khi thực hiện kiểm tra?",
     "explanation_vi": "A) Không đúng. kiểm thử thăm dò (exploratory testing) sử dụng các test charter, không phải danh sách các lỗi/lỗi có thể xảy ra. Mặc dù kiểm thử thăm dò (exploratory testing) có thể kết hợp việc sử dụng các kỹ thuật kiểm thử (test technique) khác, nhưng trong trường hợp này, tấn công lỗi là lựa chọn có khả năng xảy ra nhất.\nb) Đúng. Đây là danh sách các lỗi có thể xảy ra. Tấn công lỗi là một cách tiếp cận có phương pháp để thực hiện đoán lỗi và yêu cầu người kiểm tra tạo hoặc thu thập danh sách các lỗi, khiếm khuyết và lỗi có thể xảy ra, đồng thời thiết kế các bài kiểm thử sẽ xác định các lỗi liên quan đến lỗi, phát hiện lỗi hoặc gây ra lỗi.\nc) Không đúng. tester (kiểm thử viên) đang sử dụng danh sách kiểm tra các mục để hỗ trợ việc kiểm thử của họ. Cả việc đoán lỗi và kiểm tra dựa trên danh sách kiểm tra đều sử dụng các danh sách như vậy, tuy nhiên, danh sách ở đây là các lỗi có thể xảy ra chứ không phải các điều kiện kiểm tra và vì vậy kỹ thuật kiểm tra CÓ THỂ XÁC ĐỊNH NHẤT là tấn công lỗi, tập trung vào các lỗi, khiếm khuyết và lỗi.\nđ) Không đúng. BVA dựa trên phân tích các giá trị biên của các phân vùng tương đương. Danh sách trên không đề cập đến các phân vùng tương đương hoặc ranh giới của chúng",
     "kw_stem": [
-      "list"
+      "list",
+      "accepted"
     ],
     "kw_answer": [
       "Fault attack"
@@ -26239,7 +26524,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây TỐT NHẤT mô tả cách sử dụng kiểm thử dựa trên danh sách kiểm tra có thể dẫn đến tăng phạm vi bao phủ?",
     "explanation_vi": "A) Không đúng. Mặc dù đúng là người kiểm tra có thể triển khai và thực hiện các trường hợp kiểm thử chi tiết dựa trên danh sách kiểm tra, nhưng điều đó không giải thích được điều này sẽ dẫn đến phạm vi bao phủ tăng lên như thế nào\nb) Không đúng. Các mục trong danh sách kiểm tra không nên được tự động hóa. Nhưng ngay cả nếu có thì các tập lệnh kiểm thử tự động luôn thực hiện kiểm thử theo cùng một cách, điều này thường không dẫn đến tăng phạm vi bao phủ\nc) Không đúng. Đúng là mỗi mục trong danh sách kiểm tra cần được kiểm tra riêng biệt và độc lập. Nhưng điều này ảnh hưởng đến thứ tự thực hiện kiểm thử và không ảnh hưởng đến phạm vi bao phủ đạt được, do đó không dẫn đến tăng phạm vi bao phủ\nđ) Đúng. Nếu danh sách kiểm tra ở mức độ cao thì có thể xảy ra một số thay đổi trong kiểm thử thực tế, dẫn đến phạm vi bao phủ có thể lớn hơn nhưng độ lặp lại ít hơn. Nếu hai tester (kiểm thử viên) tuân theo danh sách kiểm tra gồm các mục cấp cao, thì mỗi người trong số họ có thể sử dụng dữ liệu kiểm thử, các bước kiểm thử khác nhau, v.v. Bằng cách này, một tester (kiểm thử viên) có thể sẽ bao quát một số khu vực mà tester (kiểm thử viên) kia không bao quát được và điều này sẽ dẫn đến phạm vi bao phủ tăng lên",
     "kw_stem": [
-      "checklist-based testing"
+      "checklist-based testing",
+      "increased"
     ],
     "kw_answer": [
       "high-level checklist"
@@ -26405,10 +26691,11 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây KHÔNG phải là mục đích của kế hoạch kiểm tra?",
     "explanation_vi": "A) Đúng. Kế hoạch kiểm thử có thể bao gồm các yêu cầu về dữ liệu kiểm thử (như một phần của phương pháp kiểm thử), nhưng không bao gồm dữ liệu kiểm thử chi tiết cho các trường hợp kiểm thử. Dữ liệu kiểm thử là một phần của các test case (ca kiểm thử), không phải là kế hoạch kiểm thử (test plan). Ngoài ra, thường không thể xác định dữ liệu đó khi kế hoạch kiểm tra được tạo, bởi vì không biết chính xác các thành phần sẽ trông như thế nào.\nb) Không đúng. Một trong những mục đích của kế hoạch kiểm thử là giúp đảm bảo rằng các hoạt động kiểm thử sẽ đáp ứng các tiêu chí đã thiết lập, bằng cách bao gồm các tiêu chí đầu vào và tiêu chí đầu ra. Tiêu chí bao phủ mã là một ví dụ về các tiêu chí đó cho cấp độ kiểm tra thành phần\nc) Không đúng. Mẫu tài liệu là nội dung điển hình của một kế hoạch kiểm tra. Điều này giúp tạo điều kiện thuận lợi cho việc giao tiếp giữa các bên liên quan bằng cách xác định cách thức giao tiếp hoặc báo cáo tiêu chuẩn\nđ) Không đúng. Một trong những mục đích của kế hoạch kiểm tra là chứng minh rằng việc kiểm tra sẽ tuân thủ chính sách kiểm tra và chiến lược kiểm tra hiện có hoặc để giải thích lý do tại sao việc kiểm tra sẽ đi chệch khỏi chúng. Đây là một ví dụ giải thích sự sai lệch liên quan đến các cấp độ kiểm tra sẽ được (hoặc sẽ không) tuân theo",
     "kw_stem": [
-      "NOT"
+      "NOT",
+      "plan"
     ],
     "kw_answer": [
-      "expected results"
+      "test data"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -26518,7 +26805,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Chúng tôi muốn chạy các test case (ca kiểm thử) theo mức độ ưu tiên của chúng, nhưng chúng tôi cũng cần xem xét các phần phụ thuộc.  Nếu chỉ xem xét mức độ ưu tiên, trước tiên chúng tôi muốn chạy TC 5 và TC 7 (mức ưu tiên cao nhất), sau đó là TC 1, TC 3 và TC 4, cuối cùng là TC 2 và TC 6 (mức ưu tiên thấp nhất).  Tuy nhiên, để chạy TC 7, trước tiên chúng ta cần chạy TC 4. Để chạy TC 5, chúng ta cần chạy TC 4 và TC 2, nhưng TC 2 bị chặn bởi TC 1, nên chạy trước TC 2. Vì vậy, để chạy các trường hợp kiểm thử ưu tiên 1 càng sớm càng tốt, năm trường hợp kiểm thử đầu tiên phải là: TC 4 - TC 7 - TC 1 - TC 2 - TC 5. Tiếp theo, chúng ta cần chạy TC 3, vì nó có mức độ ưu tiên cao hơn TC 6. Do đó, lịch trình đầy đủ sẽ là TC 4 – TC 7 – TC 1 – TC 2 – TC 5 – TC 3 – TC 6. Vì vậy, test case (ca kiểm thử) thứ sáu sẽ là TC 3. Như vậy:\na) Đúng\nb) Không đúng\nc) Không đúng\nđ) Không đúng",
     "kw_stem": [
       "test execution",
-      "dependencies"
+      "dependencies",
+      "preparing"
     ],
     "kw_answer": [
       "TC 3"
@@ -26572,7 +26860,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Mô hình tháp kiểm thử (test pyramid) cho thấy điều gì?",
     "explanation_vi": "A) Không đúng. Mô hình kim tự tháp kiểm tra không cung cấp thông tin về mức độ ưu tiên kiểm tra\nb) Đúng. Mô hình tháp kiểm thử (test pyramid) cho thấy các bài kiểm thử khác nhau có mức độ chi tiết khác nhau\nc) Không đúng. Mô hình tháp kiểm thử (test pyramid) độc lập với tiêu chí bao phủ\nđ) Không đúng. Mô hình tháp kiểm thử (test pyramid) không hiển thị bất kỳ mối quan hệ nào giữa các bài kiểm thử khác nhau",
     "kw_stem": [
-      "test pyramid"
+      "test pyramid",
+      "show"
     ],
     "kw_answer": [
       "granularity"
@@ -26626,7 +26915,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Mối quan hệ giữa các tứ phân vị kiểm thử (testing quadrants), cấp độ kiểm thử (test level) và loại kiểm thử (test type) là gì?",
     "explanation_vi": "A) Không đúng. Kiểm tra các cấp độ kiểm tra nhóm các góc phần tư và các loại kiểm tra riêng biệt theo một số tiêu chí. Chúng không đại diện cho bất kỳ sự kết hợp nào giữa các cấp độ kiểm thử và loại kiểm thử và chúng không liên quan đến bất kỳ vị trí nào trong vòng đời phát triển phần mềm. Cả cấp độ kiểm tra và loại kiểm tra đều được xử lý riêng biệt trong mô hình góc phần tư kiểm tra\nb) Không đúng. Kiểm tra các cấp độ kiểm tra nhóm góc phần tư và các loại kiểm tra theo một số tiêu chí. Chúng không mô tả mức độ chi tiết của các loại kiểm thử (test type) riêng lẻ được thực hiện ở mỗi cấp độ kiểm thử (test level). Một mô hình như vậy, xét về các cấp độ kiểm tra, được gọi là kim tự tháp kiểm tra\nc) Không đúng. Tuyên bố này sai vì nhìn chung mọi loại kiểm thử (test type) đều có thể được thực hiện ở mọi cấp độ kiểm thử (test level)\nđ) Đúng. Các tứ phân vị kiểm thử (testing quadrants) nhóm các cấp độ kiểm tra, loại kiểm thử (test type), hoạt động kiểm thử, kỹ thuật kiểm thử (test technique) và sản phẩm công việc trong quá trình phát triển phần mềm Agile. Trong mô hình này, các bài kiểm thử có thể hướng tới doanh nghiệp hoặc công nghệ. các bài kiểm thử có thể hỗ trợ nhóm (tức là hướng dẫn sự phát triển) hoặc phê bình sản phẩm (tức là đo lường hành vi của nó so với mong đợi).  Sự kết hợp của hai quan điểm này quyết định bốn góc phần tư",
     "kw_stem": [
-      "testing quadrants"
+      "testing quadrants",
+      "relationship"
     ],
     "kw_answer": [
       "several criteria"
@@ -26681,7 +26971,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Giám sát rủi ro là một phần của kiểm soát rủi ro, không phải phân tích rủi ro\nb) Không đúng. Bản thân việc nhận dạng rủi ro không cho phép chúng tôi thực hiện các hoạt động giảm thiểu rủi ro. Các hành động giảm thiểu được xác định trong giai đoạn kiểm soát rủi ro\nc) Đúng. Đây là một ví dụ về cách phân tích rủi ro ảnh hưởng đến tính kỹ lưỡng và phạm vi kiểm thử\nđ) Không đúng. Các hạng mục bảo hiểm được lấy bằng cách sử dụng các kỹ thuật kiểm tra, không thông qua phân tích rủi ro",
     "kw_stem": [
       "risk analysis",
-      "product risk"
+      "product risk",
+      "thoroughness"
     ],
     "kw_answer": [
       "assessed risk"
@@ -26736,7 +27027,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Báo cáo tiến độ kiểm thử chủ yếu được sử dụng trong quá trình giám sát kiểm thử và kiểm soát kiểm thử cũng như hoàn thành kiểm thử chứ không phải trong quá trình thiết kế kiểm thử.\nb) Đúng. Báo cáo hoàn thành kiểm thử được chuẩn bị trong quá trình hoàn thành kiểm thử, khi một dự án, cấp độ kiểm thử hoặc loại kiểm thử hoàn thành và lý tưởng nhất là khi các tiêu chí đầu ra của dự án đó đã được đáp ứng. Báo cáo này sử dụng thông tin từ báo cáo tiến độ kiểm tra và các dữ liệu khác\nc) Không đúng. Báo cáo tiến độ kiểm thử chủ yếu được sử dụng trong quá trình giám sát kiểm thử và kiểm soát kiểm thử cũng như hoàn thành kiểm thử chứ không phải trong quá trình phân tích kiểm thử.\nđ) Không đúng. Báo cáo tiến độ kiểm thử được sử dụng nhiều nhất trong quá trình giám sát kiểm thử và kiểm soát kiểm thử cũng như hoàn thành kiểm thử chứ không phải trong quá trình lập kế hoạch kiểm thử.",
     "kw_stem": [
       "activities",
-      "reports"
+      "reports",
+      "progress"
     ],
     "kw_answer": [
       "Test completion"
@@ -26848,7 +27140,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Điều này quan trọng nhưng không quan trọng bằng các yếu tố môi trường kiểm thử\nb) Đúng. Điều quan trọng còn thiếu là việc xác định trình duyệt và thiết bị được sử dụng để kiểm thử. Thông tin về trình duyệt và thiết bị rất quan trọng vì lỗi như vậy có thể xảy ra đối với từng trình duyệt hoặc thiết bị cụ thể. Ví dụ: nút đăng nhập có thể hoạt động tốt trên một trình duyệt (hoặc một phiên bản của trình duyệt cụ thể) nhưng không hoạt động tốt trên trình duyệt khác.  Do đó, thông tin về trình duyệt và thiết bị có thể giúp nhà phát triển tái tạo sự cố và tìm ra nguyên nhân gốc rễ của sự cố nhanh hơn\nc) Không đúng. test object (đối tượng kiểm thử) được xác định (WebShop v0.99)\nđ) Không đúng. Tác động được bao gồm – đây là mức độ nghiêm trọng (cao)",
     "kw_stem": [
       "defect report",
-      "Priority"
+      "Severity",
+      "redirected"
     ],
     "kw_answer": [
       "Test environment"
@@ -26902,7 +27195,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Công cụ nào trong các danh mục sau giúp tổ chức các test case (ca kiểm thử), phát hiện lỗi và quản lý cấu hình?",
     "explanation_vi": "A) Không đúng. Các công cụ thực hiện và bao phủ kiểm thử tạo điều kiện thuận lợi cho việc thực hiện tự động các trường hợp kiểm thử và đo lường phạm vi bao phủ đạt được bằng cách chạy các trường hợp kiểm thử đó. Tuy nhiên, những công cụ này không giúp ích gì cho việc tổ chức các lỗi và quản lý cấu hình.\nb) Không đúng. Các công cụ thiết kế và triển khai kiểm thử tạo điều kiện thuận lợi cho việc tạo ra các test case (ca kiểm thử), dữ liệu kiểm thử và quy trình kiểm thử, nhưng chúng không giúp ích gì trong việc tổ chức các lỗi và quản lý cấu hình\nc) Không đúng. Các công cụ quản lý lỗi được sử dụng để quản lý lỗi nhưng không phải là công cụ kiểm tra và không được sử dụng để tổ chức các trường hợp kiểm thử hoặc quản lý cấu hình\nđ) Đúng. Các công cụ quản lý kiểm thử giúp tăng hiệu quả của quy trình kiểm thử bằng cách tạo điều kiện thuận lợi cho việc quản lý vòng đời phát triển phần mềm (SDLC), các yêu cầu, kiểm thử, lỗi và quản lý cấu hình",
     "kw_stem": [
-      "configuration management"
+      "configuration management",
+      "organization"
     ],
     "kw_answer": [
       "Test management tools"
@@ -26956,7 +27250,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây có khả năng nhất là lợi ích của việc tự động hóa kiểm thử (test automation)?",
     "explanation_vi": "A) Không đúng. ‘Không thể tạo ra các ca kiểm thử mà không cần truy cập vào cơ sở kiểm thử’. Việc tạo ra các trường hợp kiểm thử bởi người kiểm thử hoặc công cụ yêu cầu quyền truy cập vào cơ sở kiểm thử\nb) Không đúng. ‘Đạt được mức độ bao phủ ngày càng tăng thông qua đánh giá khách quan hơn’ không phải là lợi ích trực tiếp của việc tự động hóa kiểm thử (test automation). tự động hóa kiểm thử (test automation) sẽ cung cấp đánh giá khách quan hơn về phạm vi bao phủ, tuy nhiên đánh giá khách quan đó sẽ không làm tăng phạm vi bao phủ. Chỉ bằng cách sử dụng kết quả của phạm vi bao phủ để viết các test case (ca kiểm thử) tiếp theo thì phạm vi bao phủ mới có thể được tăng lên\nc) Không đúng. 'Việc tăng thời gian thực hiện kiểm tra có sẵn với sức mạnh xử lý cao hơn' là một tuyên bố mâu thuẫn vì sức mạnh xử lý cao hơn thường sẽ làm giảm thời gian thực hiện và tăng thời gian thực hiện không phải là lợi ích vì việc kiểm tra sẽ mất nhiều thời gian hơn\nđ) Đúng. Việc ngăn ngừa lỗi của con người thông qua tính nhất quán và khả năng lặp lại cao hơn là một lợi ích của tự động hóa kiểm thử (test automation) vì tự động hóa kiểm thử (test automation) không thể mắc phải lỗi của con người. Ví dụ: điều đó có nghĩa là các bài kiểm thử được lấy một cách nhất quán từ các yêu cầu, dữ liệu kiểm thử được tạo một cách có hệ thống và các bài kiểm thử được thực hiện bằng một công cụ theo cùng thứ tự với cùng tần suất",
     "kw_stem": [
-      "test automation"
+      "test automation",
+      "benefit"
     ],
     "kw_answer": [
       "greater consistency"
@@ -27011,7 +27306,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Việc tìm và sửa lỗi trong đối tượng kiểm thử không phải là mục tiêu kiểm thử điển hình vì mặc dù việc xác định lỗi là mục tiêu của kiểm thử nhưng việc sửa lỗi không phải là một hoạt động kiểm thử.\nb) Không đúng. Duy trì liên lạc hiệu quả với các nhà phát triển không phải là mục tiêu kiểm thử điển hình mặc dù nó rất hữu ích trong việc đạt được các mục tiêu kiểm thử khác, chẳng hạn như cung cấp cho các bên liên quan thông tin cho phép họ đưa ra quyết định sáng suốt. Đây không phải là lý do chính để thực thi kiểm thử\nc) Không đúng. Việc xác thực rằng các yêu cầu pháp lý đã được đáp ứng không phải là mục tiêu kiểm thử điển hình vì việc xác thực liên quan đến việc kiểm tra xem hệ thống có đáp ứng nhu cầu của người dùng và các bên liên quan khác trong môi trường hoạt động của nó hay không. Kiểm tra xem các yêu cầu pháp lý đã được đáp ứng hay chưa là một hình thức xác minh\nđ) Đúng. Xây dựng niềm tin vào chất lượng của test object (đối tượng kiểm thử) đạt được bằng cách thực hiện các bài kiểm thử đã vượt qua",
     "kw_stem": [
       "typical",
-      "objective"
+      "objective",
+      "test"
     ],
     "kw_answer": [
       "Building confidence"
@@ -27121,7 +27417,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Đúng. Nguyên tắc 'kiểm thử bị hao mòn' liên quan đến ý tưởng rằng việc lặp lại các kiểm thử giống hệt nhau trên mã không bị thay đổi khó có thể phát hiện ra các lỗi mới và do đó, việc sửa đổi các kiểm thử có thể là cần thiết. Bằng cách sử dụng các điều kiện kiểm thử để tạo ra các kiểm thử mới mỗi lần, các kiểm thử sẽ không giống nhau và nguy cơ các kiểm thử bị lỗi sẽ giảm đi\nb) Không đúng. Nguyên tắc 'ngụy biện không có khuyết điểm' liên quan đến việc đảm bảo rằng nhu cầu của người dùng được đáp ứng ngay cả khi thực hiện nhiều kiểm thử và không tìm thấy khuyết điểm nào (tức là, việc xác nhận cũng là cần thiết). Việc sử dụng các điều kiện kiểm thử để tạo ra các trường hợp kiểm thử và thực hiện kiểm thử không trực tiếp giải quyết được mối lo ngại này.\nc) Không đúng. Nguyên tắc 'kiểm thử sớm tiết kiệm thời gian và tiền bạc' liên quan đến việc sửa chữa các khiếm khuyết sớm để ngăn chặn sự xuất hiện của các khiếm khuyết tiếp theo trong các sản phẩm công việc phát sinh, từ đó giảm chi phí và khả năng thất bại. Điều này thường được giải quyết bằng cách bắt đầu kiểm thử (cả tĩnh và động) càng sớm càng tốt, nhưng điều này không được giải quyết bằng cách sử dụng các điều kiện kiểm thử để tạo test case (ca kiểm thử) và thực thi kiểm thử\nđ) Không đúng. Nguyên tắc 'Nhóm các khiếm khuyết cùng nhau' liên quan đến việc phân bổ các khiếm khuyết trong một hệ thống, thường tuân theo phân phối Pareto. Việc sử dụng các điều kiện kiểm thử để tạo ra các trường hợp kiểm thử và thực hiện kiểm thử không giải quyết được mối lo ngại này, vấn đề này thường được giải quyết bằng kiểm thử dựa trên rủi ro.",
     "kw_stem": [
       "Test",
-      "cases"
+      "cases",
+      "principles"
     ],
     "kw_answer": [
       "Tests wear out"
@@ -27176,7 +27473,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Xem xét từng hoạt động kiểm thử được liệt kê và nhiệm vụ của chúng: A. Phân tích kiểm thử - Để xác định các tính năng cần kiểm thử, cơ sở kiểm thử được phân tích và xác định là các điều kiện kiểm thử, sau đó được ưu tiên cùng với các rủi ro liên quan. Trong quá trình phân tích kiểm thử này, các khiếm khuyết trong cơ sở kiểm thử thường được phát hiện và khả năng kiểm thử của đối tượng kiểm thử cũng có thể được đánh giá. (Nhiệm vụ 4) B. Thiết kế kiểm thử - Liên quan đến việc sử dụng các điều kiện kiểm thử để tạo test case (ca kiểm thử) và testware (chế phẩm kiểm thử) cần thiết khác, chẳng hạn như yêu cầu dữ liệu kiểm thử và test charter để kiểm thử thăm dò (exploratory testing). (Nhiệm vụ 1) C. Triển khai kiểm thử - Các quy trình kiểm thử, chẳng hạn như tập lệnh kiểm thử thủ công và tự động, được tạo từ các trường hợp kiểm thử và có thể được tập hợp thành các bộ kiểm thử. Các thủ tục kiểm thử được ưu tiên và sắp xếp theo lịch trình thực hiện kiểm thử. (Nhiệm vụ 3) D. Hoàn thành kiểm thử - Xảy ra ở các mốc quan trọng của dự án, chẳng hạn như phát hành, kết thúc quá trình lặp lại hoặc kết thúc cấp độ kiểm thử. Phần mềm kiểm thử được xác định và lưu trữ hoặc giao cho các nhóm thích hợp để tái sử dụng, môi trường kiểm thử sẽ ngừng hoạt động và các hoạt động kiểm thử được phân tích để rút ra bài học kinh nghiệm cũng như những cải tiến trong tương lai. (Nhiệm vụ 2) Như vậy:\na) Không đúng\nb) Đúng. Kết quả ĐÚNG là: 1B, 2D, 3C, 4A\nc) Không đúng\nđ) Không đúng",
     "kw_stem": [
       "Test implementation",
-      "Test completion"
+      "Test completion",
+      "procedures"
     ],
     "kw_answer": [
       "1B,  2D,  3C,  4A"
@@ -27340,7 +27638,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây là ưu điểm của cách tiếp cận toàn nhóm?",
     "explanation_vi": "A) Đúng. Cách tiếp cận toàn nhóm thúc đẩy sự giao tiếp và hợp tác mạnh mẽ giữa các thành viên trong nhóm\nb) Không đúng. Trong khi cách tiếp cận của cả nhóm ưu tiên trách nhiệm tập thể về chất lượng thì mỗi thành viên trong nhóm vẫn có trách nhiệm như nhau về chất lượng.\nc) Không đúng. Cách tiếp cận của cả nhóm là về cách nhóm làm việc cùng nhau, nhằm mục đích cung cấp các sản phẩm có chất lượng cao hơn, nhưng không nhất thiết dẫn đến việc triển khai nhanh hơn cho người dùng cuối\nđ) Không đúng. Khi sử dụng phương pháp tiếp cận toàn nhóm, tester (kiểm thử viên) sẽ làm việc với đại diện doanh nghiệp để tạo ra các bài kiểm tra chấp nhận. Không có ý kiến ​​nào cho rằng cách tiếp cận này sẽ làm giảm sự cộng tác với người dùng doanh nghiệp bên ngoài",
     "kw_stem": [
-      "whole team approach"
+      "whole team approach",
+      "advantage"
     ],
     "kw_answer": [
       "Improved communication"
@@ -27394,7 +27693,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Với những lợi ích và hạn chế sau đây về tính độc lập của kiểm thử: i.  tester (kiểm thử viên) làm việc ở một địa điểm khác với nhà phát triển ii.  Người kiểm tra đặt câu hỏi về các giả định mà lập trình viên đưa ra khi viết mã iii.  Động lực đối đầu đã được thiết lập giữa tester (kiểm thử viên) và nhà phát triển iv.  Các nhà phát triển đã thuyết phục bản thân rằng những tester (kiểm thử viên) chủ yếu chịu trách nhiệm về chất lượng v. Những tester (kiểm thử viên) có những thành kiến ​​​​khác với những thành kiến ​​của các nhà phát triển. Điều nào có khả năng được coi là lợi ích NHẤT?",
     "explanation_vi": "Xem xét từng lợi ích và hạn chế được liệt kê của tính độc lập của kiểm thử: i.  Lý tưởng nhất là chúng tôi muốn có sự hợp tác chặt chẽ giữa tester (kiểm thử viên) và nhà phát triển, điều này không bị tăng lên do sự cô lập. Như vậy, đây là một bất lợi ii.  tester (kiểm thử viên) và nhà phát triển có nền tảng, quan điểm kỹ thuật và thành kiến ​​​​tiềm năng khác nhau, cho phép tester (kiểm thử viên) thách thức một cách hữu ích các giả định được đưa ra bởi các bên liên quan trong quá trình triển khai và đặc tả hệ thống. Như vậy đây là một lợi thế iii.  Nhược điểm chính của tính độc lập của kiểm thử là tester (kiểm thử viên) có thể bị cô lập khỏi nhóm phát triển, dẫn đến các vấn đề về giao tiếp, thiếu cộng tác và có thể gây ra mối quan hệ bất lợi, trong đó tester (kiểm thử viên) bị đổ lỗi cho sự chậm trễ và tắc nghẽn trong quá trình phát hành. Vì vậy, đây là một bất lợi iv.  Một trong những nhược điểm của việc kiểm thử độc lập là người kiểm thử có thể bị cô lập khỏi nhóm phát triển, dẫn đến việc các nhà phát triển cảm thấy ít chịu trách nhiệm hơn về chất lượng. Vì vậy, đây là một bất lợi. v. Lợi ích chính của tính độc lập của kiểm thử là tester (kiểm thử viên) có nhiều khả năng xác định các loại lỗi và khiếm khuyết khác nhau hơn so với các nhà phát triển, do nền tảng, quan điểm kỹ thuật và các thành kiến ​​tiềm ẩn khác nhau của họ. Do đó:\na) Không đúng\nb) Đúng. Các mục danh sách hiển thị lợi ích là ii và v\nc) Không đúng\nđ) Không đúng",
     "kw_stem": [
-      "independence of testing"
+      "independence of testing",
+      "confrontational"
     ],
     "kw_answer": [
       "ii, v"
@@ -27504,13 +27804,14 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Đúng. Phát triển theo hướng hành vi (BDD) là một ví dụ nổi tiếng về cách tiếp cận kiểm thử đầu tiên để phát triển\nb) Không đúng. Phát triển theo hướng kiểm thử không phải là một ví dụ chính xác về cách tiếp cận phát triển kiểm thử đầu tiên\nc) Không đúng. Phát triển theo hướng chức năng không phải là một ví dụ chính xác về cách tiếp cận phát triển kiểm thử đầu tiên\nđ) Không đúng. Phát triển theo hướng hiệu suất không phải là một ví dụ chính xác về cách tiếp cận kiểm thử đầu tiên để phát triển",
     "kw_stem": [
       "test-first",
-      "development"
+      "development",
+      "approach"
     ],
     "kw_answer": [
       "Behavior-Driven Development"
     ],
     "kw_unique": true,
-    "kw_global_safe": false
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_11",
@@ -27558,7 +27859,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây có nhiều khả năng là thách thức gặp phải nhất khi triển khai DevOps?",
     "explanation_vi": "A) Không đúng. DevOps thường tăng khả năng hiển thị các đặc tính chất lượng phi chức năng, chẳng hạn như hiệu suất và độ tin cậy\nb) Không đúng. Các quy trình tự động như tích hợp liên tục/phân phối liên tục (CI/CD) được sử dụng trong DevOps tạo điều kiện cho môi trường kiểm thử ổn định\nc) Không đúng. Các quy trình tự động như CI/CD được sử dụng trong DevOps thường làm giảm nhu cầu kiểm tra thủ công\nđ) Đúng. Việc triển khai DevOps có thể đặt ra một số rủi ro và thách thức, bao gồm nhu cầu xác định và thiết lập quy trình phân phối, giới thiệu và duy trì các công cụ CI/CD cũng như thiết lập và duy trì tự động hóa kiểm thử (test automation)",
     "kw_stem": [
-      "DevOps"
+      "DevOps",
+      "encountered"
     ],
     "kw_answer": [
       "test automation"
@@ -27666,7 +27968,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Kiểm thử nào sau đây có khả năng được thực hiện NHẤT như một phần của kiểm thử chức năng?",
     "explanation_vi": "A) Đúng. Việc kiểm tra xem hàm sắp xếp có đặt các phần tử của danh sách hoặc mảng theo thứ tự tăng dần hay không đang đánh giá tính chính xác về mặt chức năng của hàm sắp xếp, là một phần của kiểm tra chức năng\nb) Không đúng. Việc đánh giá xem hàm sắp xếp có đáp ứng yêu cầu phi chức năng để hoàn thành trong vòng một giây hay không là một phần của việc kiểm tra hiệu quả hoạt động của nó, là một phần của kiểm tra phi chức năng\nc) Không đúng. Đánh giá mức độ dễ dàng sửa đổi chức năng sắp xếp từ sắp xếp tăng dần đến sắp xếp giảm dần đang kiểm tra khả năng sửa đổi của nó, một hình thức kiểm tra khả năng bảo trì phi chức năng, là một phần của kiểm tra phi chức năng\nđ) Không đúng. Việc đánh giá rằng chức năng sắp xếp vẫn hoạt động chính xác khi được chuyển từ kiến ​​trúc 32 bit sang 64 bit đang kiểm tra khả năng thích ứng của nó, một dạng kiểm tra tính di động, là một phần của kiểm tra phi chức năng",
     "kw_stem": [
-      "functional testing"
+      "functional testing",
+      "performed"
     ],
     "kw_answer": [
       "list"
@@ -27720,7 +28023,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây có khả năng nhất là nguyên nhân dẫn đến việc kiểm thử bảo trì (maintenance testing) hệ thống trao đổi tiền tệ?",
     "explanation_vi": "A) Không đúng. Giả sử rằng người kiểm tra có thể kiểm tra mức độ dễ dàng của việc thay đổi hệ thống trao đổi tiền tệ thì việc đó sẽ được thực hiện bằng kiểm tra khả năng bảo trì thay vì kiểm tra bảo trì, vì vậy đây không phải là yếu tố kích hoạt kiểm tra bảo trì\nb) Đúng. Sửa đổi hệ thống (chẳng hạn như sửa lỗi hoặc nâng cao) là một ví dụ về kích hoạt kiểm tra bảo trì. Việc loại bỏ tùy chọn hoàn tiền của hệ thống trao đổi tiền tệ là một bản sửa lỗi dẫn đến việc kiểm tra bảo trì\nc) Không đúng. Nếu nhóm linh hoạt đã bắt đầu phát triển câu chuyện của người dùng để bổ sung tính năng khách hàng thân thiết mới vào hệ thống trao đổi tiền tệ, thì điều này sẽ dẫn đến việc họ phải kiểm thử tính năng mới và sau đó họ sẽ thực thi kiểm thử hồi quy. Không cần kiểm tra bảo trì trong tình huống này\nđ) Không đúng. Việc cấu hình lại hệ thống trao đổi tiền tệ để hỗ trợ cả giao dịch bằng ngôn ngữ địa phương và tiền tệ bằng tiếng Anh không phải là sửa đổi hệ thống, thay đổi môi trường hoạt động hoặc dừng hệ thống, là ba yếu tố kích hoạt kiểm tra bảo trì",
     "kw_stem": [
-      "maintenance testing"
+      "maintenance testing",
+      "currency"
     ],
     "kw_answer": [
       "always repay"
@@ -27774,7 +28078,9 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây KHÔNG THỂ được kiểm tra bằng kiểm thử tĩnh (static testing)?",
     "explanation_vi": "A) Không đúng. Hầu hết các sản phẩm công việc có thể được kiểm tra bằng cách sử dụng một số hình thức kiểm thử tĩnh (static testing) và con người phải hiểu được hợp đồng và do đó có thể được xem xét, đây là một hình thức kiểm thử tĩnh (static testing)\nb) Không đúng. Hầu hết các sản phẩm công việc có thể được kiểm tra bằng cách sử dụng một số hình thức kiểm thử tĩnh (static testing) và kế hoạch kiểm thử (test plan) phải được con người hiểu được và do đó có thể được xem xét, đây là một hình thức kiểm thử tĩnh (static testing)\nc) Đúng. Hầu hết các sản phẩm công việc có thể được kiểm tra bằng cách sử dụng một số hình thức kiểm tra tĩnh; tuy nhiên, nó không phù hợp với các sản phẩm công việc quá phức tạp để con người có thể giải thích và không nên phân tích bằng các công cụ, đồng thời mã được mã hóa quá phức tạp đối với con người và nếu được mã hóa đúng cách thì hầu hết các công cụ sẽ không thể phân tích được\nđ) Không đúng. Hầu hết các sản phẩm công việc có thể được kiểm tra bằng cách sử dụng một số hình thức kiểm thử tĩnh (static testing) và test charter phải được con người hiểu được và do đó có thể được xem xét, đây là một hình thức kiểm thử tĩnh (static testing)",
     "kw_stem": [
-      "static testing"
+      "static testing",
+      "examined",
+      "CANNOT"
     ],
     "kw_answer": [
       "Encrypted code"
@@ -27828,7 +28134,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Câu nào sau đây về giá trị của kiểm thử tĩnh (static testing) là ĐÚNG?",
     "explanation_vi": "Một số loại lỗi chỉ có thể được phát hiện bằng kiểm thử tĩnh (static testing), chẳng hạn như mã không thể truy cập, mẫu thiết kế không được triển khai như mong muốn và lỗi trong các sản phẩm công việc không thể thực thi được. Một số loại lỗi có thể được tìm thấy bằng cả kiểm thử tĩnh (static testing) và kiểm thử động (dynamic testing), chẳng hạn như lỗi lập trình mà người đánh giá có thể phát hiện ra khi xem xét mã và gây ra lỗi có thể quan sát được trong quá trình kiểm thử động. Và một số loại lỗi chỉ có thể được phát hiện bằng kiểm thử động (dynamic testing), chẳng hạn như vấn đề về hiệu suất hoặc vấn đề về bộ nhớ chỉ có thể được quan sát thấy khi thực thi mã hoặc hệ thống.  Như vậy:\na) Không đúng\nb) Không đúng\nc) Đúng\nđ) Không đúng",
     "kw_stem": [
-      "static testing"
+      "static testing",
+      "value"
     ],
     "kw_answer": [
       "identify some"
@@ -27883,7 +28190,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Năm mô tả được liệt kê và các hoạt động của quá trình xem xét tương ứng là: 1. Phần này mô tả một phần của hoạt động 'trao đổi thông tin và phân tích' 2. Phần này mô tả một phần của hoạt động 'sửa chữa và báo cáo' 3. Phần này mô tả một phần của hoạt động 'xem xét riêng lẻ' 4. Phần này mô tả một phần của hoạt động 'lập kế hoạch' 5. Phần này mô tả một phần của hoạt động 'bắt đầu xem xét' Quy trình xem xét chung từ ISO/IEC 20246, được nêu trong giáo trình, bao gồm các hoạt động theo thứ tự hợp lý sau: • Lập kế hoạch (4) • Bắt đầu xem xét (5) • Đánh giá cá nhân (3) • Trao đổi thông tin và phân tích (1) • Khắc phục và báo cáo (2) Như vậy:\na) Không đúng\nb) Đúng. Trình tự các hoạt động đúng là: 4 – 5 – 3 – 1 – 2\nc) Không đúng\nđ) Không đúng",
     "kw_stem": [
       "descriptions",
-      "descriptions"
+      "descriptions",
+      "determinations"
     ],
     "kw_answer": [
       "4 – 5 – 3 – 1 – 2"
@@ -27992,7 +28300,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn thực hiện kiểm tra hệ thống của một ứng dụng web thương mại điện tử và được cung cấp yêu cầu sau: REQ 05-017. Nếu tổng chi phí mua hàng vượt quá 100 USD, khách hàng sẽ được giảm giá 5% cho những lần mua hàng tiếp theo. Nếu không, khách hàng sẽ không được giảm giá.  Kỹ thuật kiểm tra nào sẽ hữu ích NHẤT trong việc thiết kế các trường hợp kiểm thử dựa trên yêu cầu này?",
     "explanation_vi": "A) Không đúng. Tài liệu không đề cập đến cấu trúc bên trong của test object (đối tượng kiểm thử) nhưng chỉ định hành vi mong muốn của test object (đối tượng kiểm thử). Vì vậy, kỹ thuật kiểm thử hộp trắng sẽ không hữu ích trong việc thiết kế các ca kiểm thử.\nb) Đúng. Tài liệu là một yêu cầu xác định hành vi mong muốn của test object (đối tượng kiểm thử). Do đó, các kỹ thuật kiểm tra phù hợp nhất trong trường hợp này là các kỹ thuật kiểm tra hộp đen (ví dụ: Phân tích giá trị biên hoặc Kiểm tra bảng quyết định)\nc) Không đúng. Mặc dù các kỹ thuật kiểm thử dựa trên kinh nghiệm có thể được sử dụng để thiết kế các ca kiểm thử dựa trên tài liệu này, nhưng các kỹ thuật kiểm thử hộp đen sẽ phù hợp hơn. Tài liệu mô tả một quy tắc kinh doanh chính xác và ngoài ra, từ ngữ như \"vượt quá 100 USD\" gợi ý sự tồn tại của các ranh giới phân vùng tương đương quan trọng cần được kiểm tra bằng cách sử dụng các kỹ thuật kiểm tra hộp đen như Phân tích giá trị biên\nđ) Không đúng. Kỹ thuật kiểm tra dựa trên rủi ro không phải là loại kỹ thuật kiểm tra được công nhận",
     "kw_stem": [
-      "system testing"
+      "system testing",
+      "e-commerce"
     ],
     "kw_answer": [
       "Black-box test techniques"
@@ -28053,7 +28362,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Có hai phân vùng tương đương chưa được đề cập, tương ứng với “giảm giá cho sinh viên” và “giảm giá cho người nghỉ hưu”.\na) Không đúng. CY – BY = 64, do đó các đầu vào này tương ứng với phân vùng “không giảm giá” đã được bảo hiểm\nb) Đúng. CY – BY = 65, do đó các đầu vào này tương ứng với một phân vùng chưa được chi trả (“giảm giá cho người nghỉ hưu”)\nc) Không đúng. CY – BY = –65, do đó các đầu vào này tương ứng với phân vùng “thông báo lỗi” đã được bảo vệ\nđ) Không đúng. CY – BY = 18, do đó các đầu vào này tương ứng với phân vùng “không giảm giá” đã được bảo hiểm\nđ) Đúng. CY – BY = 0, do đó các đầu vào này tương ứng với một phân vùng chưa được bao phủ (“giảm giá cho sinh viên”)",
     "kw_stem": [
       "equivalence partitioning",
-      "test suite"
+      "test suite",
+      "calculates"
     ],
     "kw_answer": [
       "BY = 1900, CY = 1965",
@@ -28108,7 +28418,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn đang kiểm thử hệ thống (system testing) kiểm soát nhiệt độ cho cơ sở bảo quản lạnh làm vườn. Hệ thống nhận nhiệt độ (theo độ C) làm đầu vào. Nếu nhiệt độ nằm trong khoảng từ 0 đến 2 độ, hệ thống sẽ hiển thị thông báo “nhiệt độ OK”. Đối với nhiệt độ thấp hơn, hệ thống hiển thị thông báo “nhiệt độ quá thấp” và đối với nhiệt độ cao hơn, hệ thống hiển thị thông báo “nhiệt độ quá cao”.  Bằng cách sử dụng phân tích giá trị biên hai giá trị, bộ đầu vào kiểm thử nào sau đây cung cấp mức độ bao phủ giá trị biên cao nhất?",
     "explanation_vi": "Có ba phân vùng tương đương: {…, –2, –1}, {0, 1, 2}, {3, 4, …}.  Đối với BVA 2 giá trị, tất cả các giá trị biên cho tất cả các phân vùng tương đương phải được bao phủ.  Các giá trị biên là –1 (đối với phân vùng “nhiệt độ quá thấp”), 0, 2 (đối với phân vùng “nhiệt độ OK”) và 3 (đối với phân vùng “nhiệt độ quá cao”).  Như vậy:\na) Không đúng\nb) Không đúng\nc) Đúng. Phương án đúng là: –1, 0, 2, 3\nđ) Không đúng",
     "kw_stem": [
-      "boundary value analysis"
+      "boundary value analysis",
+      "horticultural"
     ],
     "kw_answer": [
       "–1, 0, 2, 3"
@@ -28164,7 +28475,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn đang thiết kế các test case (ca kiểm thử) dựa trên bảng quyết định sau.    R1 R2 R3 R4 R5 R6 R7 C1: Tuổi 0-18 19-65 19-65 >65 0-18 19-65 >65 C2: Kinh nghiệm - 0-4 >4 - - - - C3: Đã đăng ký?  KHÔNG KHÔNG KHÔNG KHÔNG CÓ CÓ CÓ Loại A B B B D C Cho đến nay bạn đã thiết kế các test case (ca kiểm thử) sau: • TC1: 19 tuổi, nam chưa đăng ký và không có kinh nghiệm;  kết quả mong đợi: loại A • TC2: 65 tuổi, phụ nữ chưa đăng ký, 5 năm kinh nghiệm;  kết quả mong đợi: loại B • TC3: 66 tuổi, đăng ký, không có kinh nghiệm;  kết quả mong đợi: loại C • TC4: 65 tuổi, nữ đăng ký, 4 năm kinh nghiệm;  kết quả mong đợi: loại D Trường hợp kiểm thử nào sau đây, khi được thêm vào tập hợp các trường hợp kiểm thử hiện có, sẽ làm tăng phạm vi bao phủ của bảng quyết định?",
     "explanation_vi": "Các test case (ca kiểm thử) TC1, TC2, TC3 và TC4 lần lượt bao gồm các quy tắc R2, R3, R7 và R6 trong bảng quyết định.\na) Đúng. Các điều kiện “66 tuổi”, “chưa đăng ký” và “không có kinh nghiệm” khớp với quy tắc R4, không nằm trong các test case (ca kiểm thử) hiện có, vì vậy sau khi thêm test case (ca kiểm thử) này, phạm vi bao phủ của bảng quyết định sẽ tăng lên\nb) Không đúng. Các điều kiện “55 tuổi”, “chưa đăng ký” và “2 năm kinh nghiệm” phù hợp với quy tắc R2, đã được TC1 đề cập. Vì vậy, việc thêm test case (ca kiểm thử) này sẽ không làm tăng phạm vi bao phủ\nc) Không đúng. Các điều kiện “19 tuổi”, “đã đăng ký” và “5 năm kinh nghiệm” phù hợp với quy tắc R6, đã được TC4 đề cập. Vì vậy, việc thêm test case (ca kiểm thử) này sẽ không làm tăng phạm vi bao phủ\nđ) Không đúng. Các test case (ca kiểm thử) hiện tại chỉ bao gồm 4 trong số 7 cột của bảng quyết định. Phạm vi bao phủ có thể được tăng lên bằng cách thêm các test case (ca kiểm thử) bao gồm các cột chưa được phát hiện, nghĩa là R1, R4 và R5",
     "kw_stem": [
-      "decision table"
+      "decision table",
+      "unregistered"
     ],
     "kw_answer": [
       "unregistered man"
@@ -28276,7 +28588,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Một câu lệnh có lỗi khi được thực thi không nhất thiết gây ra lỗi. Ví dụ: câu lệnh x := y / z sẽ chỉ gây ra lỗi khi z bằng 0\nb) Không đúng. Bảo hiểm tuyên bố 100% không đảm bảo bảo hiểm 100% chi nhánh. Ví dụ: một test case (ca kiểm thử) có x=0 cho mã 1. IF (x=0) THEN 2. A;  3. ENDIF đạt được phạm vi bao phủ 100% câu lệnh nhưng không bao phủ nhánh từ 1 đến 3\nc) Đúng. Mức độ phủ câu lệnh (statement coverage) 100% có nghĩa là mỗi câu lệnh thực thi được thực thi ít nhất một lần\nđ) Không đúng. Trường hợp kiểm thử bị loại bỏ có thể cung cấp phạm vi bao phủ của một số câu lệnh không được bao phủ bởi một trong hai trường hợp kiểm thử còn lại, trong trường hợp đó, hai trường hợp kiểm thử còn lại cùng nhau sẽ không đạt được phạm vi bao phủ 100% câu lệnh",
     "kw_stem": [
       "statement coverage",
-      "test suite"
+      "test suite",
+      "achieves"
     ],
     "kw_answer": [
       "Every executable"
@@ -28494,7 +28807,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Phương pháp viết câu chuyện mang tính cộng tác nào của người dùng cho phép nhóm đạt được sự hiểu biết chung về những gì cần được chuyển tải?",
     "explanation_vi": "A) Không đúng. Lập kế hoạch poker có thể ước tính nỗ lực cho một câu chuyện của người dùng đã được viết sẵn. Nó không giúp ích gì trong việc hiểu những gì cần được chuyển giao\nb) Không đúng. Đánh giá không phải là một hoạt động viết truyện mang tính cộng tác của người dùng\nc) Không đúng. Lập kế hoạch lặp lại là một hoạt động liên quan đến dự án, được sử dụng để lập kế hoạch cho công việc chứ không phải để hiểu những gì cần phải hoàn thành\nđ) Đúng. Cuộc trò chuyện giải thích cách sử dụng phần mềm và thường cho phép nhóm xác định các tiêu chí chấp nhận có ý nghĩa, từ đó đạt được tầm nhìn chung về những gì cần được chuyển giao",
     "kw_stem": [
-      "collaborative user story"
+      "collaborative user story",
+      "understanding"
     ],
     "kw_answer": [
       "understand"
@@ -28551,7 +28865,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Đúng. test case (ca kiểm thử) này liên quan đến tiêu chí chấp nhận 2 và 3, vì chúng tôi kiểm tra xem liệu chúng tôi có thể đặt phạm vi giá hay không (tiêu chí chấp nhận 2) và liệu kết quả có cập nhật động sau khi điều chỉnh bộ lọc phạm vi giá hay không (tiêu chí chấp nhận 3)\nb) Không đúng. test case (ca kiểm thử) này không liên quan đến bất kỳ tiêu chí chấp nhận nào. Nó kiểm tra xem bộ lọc có tự động đặt phạm vi giá tối thiểu và tối đa mặc định hay không và khách hàng có thể làm điều đó không\nc) Không đúng. test case (ca kiểm thử) này không liên quan đến bất kỳ tiêu chí chấp nhận nào. Nó kiểm tra tính năng trao đổi tiền tệ, tính năng này không được thảo luận trong câu chuyện người dùng này\nđ) Không đúng. test case (ca kiểm thử) này không liên quan đến bất kỳ tiêu chí chấp nhận nào. Nó kiểm tra tính tương thích của ứng dụng với các trình duyệt khác nhau, điều này không được thảo luận trong câu chuyện người dùng này",
     "kw_stem": [
       "Acceptance criteria",
-      "test case"
+      "test case",
+      "precondition"
     ],
     "kw_answer": [
       "now include"
@@ -28611,11 +28926,12 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây TỐT NHẤT xác định tiêu chí EXIT trong một dự án kiểm thử?",
     "explanation_vi": "A) Không đúng. Việc phê duyệt ngân sách là một ví dụ về tiêu chí đầu vào. Sẽ thật vô nghĩa nếu phê duyệt ngân sách cho một số hoạt động đã được thực hiện\nb) Đúng. Hết ngân sách có thể được xem là một tiêu chí đầu ra (exit criteria) hợp lệ\nc) Không đúng. Sự sẵn có của các nguồn lực là một ví dụ về tiêu chí đầu vào để kiểm tra d) Đúng. Mức độ bao phủ là thước đo mức độ kỹ lưỡng nên nó là tiêu chí đầu ra (exit criteria) điển hình\nđ) Không đúng. Đây là ví dụ về tiêu chí đầu vào, được kiểm tra trước khi dự án bắt đầu",
     "kw_stem": [
-      "EXIT criteria"
+      "EXIT criteria",
+      "define"
     ],
     "kw_answer": [
       "Budget runs out",
-      "cases achieved"
+      "statement coverage"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -28779,7 +29095,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Làm thế nào các tứ phân vị kiểm thử (testing quadrants) có thể mang lại lợi ích cho việc kiểm thử?",
     "explanation_vi": "A) Không đúng. Các góc phần tư kiểm tra không liên quan gì đến việc mô tả mối quan hệ giữa các cấp độ kiểm tra\nb) Không đúng. Kiểm tra góc phần tư không thể giúp đánh giá bất kỳ loại phạm vi bảo hiểm nào\nc) Đúng. Các tứ phân vị kiểm thử (testing quadrants) cho phép người quản lý và các bên liên quan khác hiểu được mối quan hệ giữa các loại kiểm thử (test type), các hoạt động mà họ hỗ trợ (hỗ trợ nhóm hoặc phê bình sản phẩm) và quan điểm mà họ tập trung vào (đối mặt với doanh nghiệp hoặc công nghệ)\nđ) Không đúng. Kiểm tra góc phần tư không phải là một mô hình tâm lý",
     "kw_stem": [
-      "testing quadrants"
+      "testing quadrants",
+      "beneficial"
     ],
     "kw_answer": [
       "non-technical stakeholders"
@@ -28833,8 +29150,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Đối với một rủi ro nhất định, mức rủi ro của nó là 1.000 USD và khả năng rủi ro của nó được ước tính là 50%.  Tác động rủi ro là gì?",
     "explanation_vi": "Đánh giá rủi ro có thể sử dụng phương pháp định lượng hoặc định tính hoặc kết hợp cả hai. Trong phương pháp định lượng, mức độ rủi ro được tính bằng phép nhân giữa khả năng xảy ra rủi ro và tác động của rủi ro. Vì vậy, Mức độ rủi ro = Khả năng xảy ra rủi ro * Tác động của rủi ro Sau đó, Tác động của rủi ro = Mức độ rủi ro / Khả năng xảy ra rủi ro.  Trong trường hợp của chúng tôi, Tác động rủi ro = 1.000 USD / 50% = 1.000 USD / 0,5 = 2.000 USD.  Như vậy:\na) Không đúng\nb) Đúng\nc) Không đúng\nđ) Không đúng",
     "kw_stem": [
-      "risk level",
-      "likelihood"
+      "likelihood",
+      "risk level"
     ],
     "kw_answer": [
       "$2,000"
@@ -28950,10 +29267,12 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Mục đích nào sau đây KHÔNG phải là mục đích hợp lệ của báo cáo kiểm thử?",
     "explanation_vi": "A) Không đúng. Theo dõi tiến trình kiểm tra và xác định các khu vực cần chú ý hơn nữa là một ví dụ về việc hỗ trợ kiểm soát kiểm tra liên tục. Đây là một trong những mục đích của báo cáo kiểm thử\nb) Không đúng. Cung cấp thông tin về các bài kiểm thử đã thực hiện, kết quả kiểm thử và bất kỳ lỗi nào được tìm thấy là một ví dụ về tóm tắt các hoạt động kiểm thử được thực hiện ở một cấp độ kiểm thử (test level) nhất định. Đây là một trong những mục đích của báo cáo kiểm thử\nc) Đúng. Cung cấp thông tin về lỗi là mục đích của báo cáo lỗi, không phải báo cáo kiểm tra\nđ) Không đúng. Cung cấp thông tin về kế hoạch kiểm thử (test plan) cho kỳ tiếp theo là một trong những mục đích của báo cáo kiểm thử",
     "kw_stem": [
-      "NOT"
+      "NOT",
+      "purpose",
+      "valid"
     ],
     "kw_answer": [
-      "information about"
+      "defect"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -29005,7 +29324,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Quản lý rủi ro bao gồm phân tích rủi ro và kiểm soát rủi ro. Cả hai hoạt động này đều không hỗ trợ việc tập hợp lại các tệp tạo nên bản phát hành, vì các hoạt động này xử lý rủi ro chứ không phải các mục cấu hình\nb) Không đúng. Giám sát kiểm tra liên quan đến việc thu thập thông tin về kiểm tra. Thông tin này được sử dụng để đánh giá tiến độ kiểm thử và đo lường xem tiêu chí đầu ra hoặc nhiệm vụ kiểm thử liên quan đến tiêu chí đầu ra có được đáp ứng hay không, chẳng hạn như đáp ứng các mục tiêu về phạm vi rủi ro, yêu cầu của sản phẩm hoặc tiêu chí chấp nhận khác. Kiểm soát kiểm tra sử dụng thông tin từ việc giám sát kiểm tra để cung cấp, dưới dạng chỉ thị kiểm soát, hướng dẫn và các hành động khắc phục cần thiết để đạt được hiệu quả và hiệu suất kiểm tra cao nhất. Không có hoạt động nào trong số này liên quan đến việc quản lý các mục cấu hình\nc) Không đúng. Cách tiếp cận của cả nhóm được xây dựng dựa trên kỹ năng của tester (kiểm thử viên) để làm việc hiệu quả trong bối cảnh nhóm và đóng góp tích cực cho các mục tiêu của nhóm. Vì vậy, nó tập trung vào các vấn đề liên quan đến nhóm chứ không phải các mục cấu hình\nđ) Đúng. Quản lý cấu hình cung cấp nguyên tắc để xác định, kiểm soát và theo dõi các sản phẩm công việc. Quản lý cấu hình lưu giữ bản ghi các mục cấu hình đã thay đổi khi tạo đường cơ sở mới. Sử dụng quản lý cấu hình, có thể hoàn nguyên về đường cơ sở trước đó để tái tạo kết quả kiểm tra trước đó",
     "kw_stem": [
       "failure",
-      "defect"
+      "defect",
+      "reassembled"
     ],
     "kw_answer": [
       "Configuration management"
@@ -29062,7 +29382,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Đúng. Việc thêm thông tin này cho phép nhà phát triển sử dụng cùng một dữ liệu đầu vào, do đó có nhiều khả năng họ sẽ có thể tái tạo lỗi nhanh chóng và do đó xác định lỗi nhanh hơn\nb) Không đúng. Việc thêm giá trị Ưu tiên sẽ không giúp tái tạo lỗi\nc) Không đúng. Mặc dù một số thông tin này có thể có giá trị, nhưng việc thêm các kết xuất bộ nhớ và ảnh chụp nhanh cơ sở dữ liệu sau mỗi bước sẽ là quá nhiều vì hầu hết các thành phần tạo tác này sẽ chứa thông tin vô dụng đối với nhà phát triển và khiến báo cáo lỗi khó đọc hơn.  Nó cũng sẽ yêu cầu nhà phát triển phải dành nhiều thời gian để phân tích thông tin này, điều này sẽ kéo dài quá trình sửa chữa\nđ) Không đúng. Câu hỏi đặt ra là giúp nhà phát triển tái tạo lỗi đối với cấu hình môi trường cụ thể",
     "kw_stem": [
       "defect report",
-      "Priority"
+      "Severity",
+      "Environment"
     ],
     "kw_answer": [
       "failure affects"
@@ -29171,7 +29492,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây có nhiều khả năng là rủi ro nhất của việc tự động hóa kiểm thử (test automation)?",
     "explanation_vi": "A) Không đúng. Việc phát hiện thêm các lỗi có mức độ nghiêm trọng cao sẽ là một lợi ích của việc kiểm thử tự động hơn là một rủi ro.\nb) Không đúng. Việc cung cấp các biện pháp quá phức tạp để con người có thể tự suy ra thường được coi là lợi ích của tự động hóa kiểm thử (test automation)\nc) Đúng. Nếu tự động hóa kiểm thử (test automation) không tương thích với nền tảng phát triển thì nó sẽ không thể tích hợp chúng và chẳng hạn như chuyển đầu vào kiểm thử đến test object (đối tượng kiểm thử) và nhận kết quả kiểm thử từ test object (đối tượng kiểm thử)\nđ) Không đúng. Giảm đáng kể thời gian thực hiện kiểm thử thường được coi là một lợi ích do tự động kiểm thử mang lại.",
     "kw_stem": [
-      "test automation"
+      "test automation",
+      "risk"
     ],
     "kw_answer": [
       "development platform"
@@ -29225,7 +29547,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Khi người kiểm thử xác minh cơ sở kiểm thử trong khi thiết kế kiểm thử sớm trong vòng đời, mục tiêu kiểm thử nào sẽ đạt được?",
     "explanation_vi": "C đúng theo giáo trình. Ba mục tiêu còn lại đạt được chủ yếu bằng cách thực thi kiểm thử động. Điều này hơi phức tạp vì bạn rất có thể tìm thấy những khiếm khuyết khi thực hiện phân tích này và điều này có thể dẫn đến việc đạt được hoặc phá hủy sự tự tin và cần cung cấp thông tin cho những người ra quyết định. Những gì đang diễn ra ở đây là việc đánh giá sản phẩm công việc, trong trường hợp này là các yêu cầu.",
     "kw_stem": [
-      "test basis"
+      "test basis",
+      "designing"
     ],
     "kw_answer": [
       "Evaluating work products"
@@ -29772,7 +30095,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "D là đúng. Kiểm thử phi chức năng có thể và nên được thực hiện ở mọi cấp độ kiểm thử.",
     "kw_stem": [
       "level",
-      "executed"
+      "executed",
+      "non-functional"
     ],
     "kw_answer": [
       "Unit, integration"
@@ -29826,7 +30150,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Khi một hệ thống được dự định ngừng hoạt động, loại kiểm thử (test type) bảo trì nào có thể được yêu cầu?",
     "explanation_vi": "C là đúng, theo giáo trình. Có thể cần phải di chuyển dữ liệu sang hệ thống khác hoặc di chuyển dữ liệu sang hệ thống lưu trữ. A là không chính xác.  Đây có thể là yếu tố kích hoạt kiểm thử bảo trì (maintenance testing), nhưng nó không phải là một loại kiểm thử (test type) thực tế. B không đúng vì điều này phù hợp hơn với hệ thống hiện tại chứ không phải hệ thống sắp ngừng hoạt động. D không chính xác vì điều này không có tác dụng gì đối với hệ thống đã ngừng hoạt động.",
     "kw_stem": [
-      "maintenance testing"
+      "maintenance testing",
+      "decommissioning"
     ],
     "kw_answer": [
       "Data migration testing"
@@ -30100,7 +30425,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây là lợi ích của phân tích tĩnh?",
     "explanation_vi": "A là đúng, theo giáo trình. Phân tích tĩnh bằng máy phân tích tĩnh có thể được sử dụng để tìm ra các lỗi như các biến chưa được khởi tạo có thể khó phát hiện bằng kiểm thử động (dynamic testing). B không chính xác vì các lỗi vẫn cần được ghi lại bất kể chúng được tìm thấy sớm như thế nào. C sai vì đây là phân tích động. D sai vì phân tích tĩnh thường yêu cầu sử dụng các công cụ.",
     "kw_stem": [
-      "static analysis"
+      "static analysis",
+      "benefit"
     ],
     "kw_answer": [
       "dynamic testing"
@@ -30264,10 +30590,11 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Nếu bạn đang kiểm thử một mô-đun mã, làm cách nào để xác định mức độ phủ nhánh (branch coverage) mà bạn đã đạt được?",
     "explanation_vi": "B đúng. Phạm vi nhánh xem xét số lượng nhánh được kiểm tra so với số lượng nhánh trong mã đang được kiểm tra.",
     "kw_stem": [
-      "branch coverage"
+      "branch coverage",
+      "determine"
     ],
     "kw_answer": [
-      "branches in the module"
+      "branches in"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -30373,7 +30700,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Lý do nào sau đây là lý do chính đáng để sử dụng kiểm thử dựa trên kinh nghiệm?",
     "explanation_vi": "A là đúng. kiểm thử dựa trên kinh nghiệm thường được sử dụng để lấp đầy những khoảng trống do các kỹ thuật kiểm thử (test technique) chính thức hơn để lại. B không đúng vì nó được sử dụng bởi những tester (kiểm thử viên) có kinh nghiệm và không liên quan gì đến mức độ trải nghiệm của người dùng. C không đúng vì đây là kỹ thuật kiểm thử, không phải kỹ thuật phát triển. D là không đúng. Không có nhiều công cụ hỗ trợ cho các kỹ thuật này và tự động hóa thường không phải là mục tiêu vì tính hiệu quả phụ thuộc vào kinh nghiệm của tester (kiểm thử viên).",
     "kw_stem": [
-      "experience-based"
+      "experience-based",
+      "reason"
     ],
     "kw_answer": [
       "formal techniques"
@@ -30536,7 +30864,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn đang kiểm tra một chiếc máy chấm bài thi và chấm điểm. Dựa trên số điểm đạt được, các điểm như sau: 1-49 = F, 50-59 = D-, 60-69 = D, 70-79 = C, 80-89 = B, 90-100=A\n\nNếu bạn áp dụng phân vùng tương đương, bạn sẽ cần bao nhiêu trường hợp kiểm thử để đạt được phạm vi kiểm thử tối thiểu?",
     "explanation_vi": "B đúng. Bạn cần kiểm tra mức không hợp lệ quá thấp (0 hoặc ít hơn), một lần cho mỗi phân vùng hợp lệ và một lần kiểm tra mức không hợp lệ quá cao (>100). Nó có thể không cho phép bạn nhập giá trị > 100, nhưng nó cần được kiểm tra để đảm bảo nó cung cấp lỗi thích hợp.",
     "kw_stem": [
-      "equivalence partitioning"
+      "equivalence partitioning",
+      "achieved"
     ],
     "kw_answer": [
       "8"
@@ -30590,7 +30919,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn đang kiểm thử bộ điều nhiệt cho hệ thống sưởi/điều hòa không khí. Bạn đã được đưa ra các yêu cầu sau:\n\n• Khi nhiệt độ dưới 70 độ, bật hệ thống sưởi • Khi nhiệt độ trên 75 độ, bật hệ thống điều hòa • Khi nhiệt độ từ 70 đến 75 độ, chỉ bật quạt\n\nĐiều nào sau đây là tập hợp các giá trị nhiệt độ kiểm thử tối thiểu để đạt được phạm vi phân tích giá trị biên hai giá trị 100%?",
     "explanation_vi": "C là đúng. Đối với hệ thống sưởi, các giá trị cần kiểm tra là 69, 70 Đối với hệ thống điều hòa không khí, các giá trị là 75, 76 Riêng đối với quạt, các giá trị là 69, 70, 75, 76\n\n<-- 69 | 70 – 75 | 76 --> Bộ kiểm tra thích hợp kết hợp tất cả các giá trị này, 69, 70, 75, 76",
     "kw_stem": [
-      "boundary value analysis"
+      "boundary value analysis",
+      "conditioning"
     ],
     "kw_answer": [
       "69, 70, 75, 76"
@@ -30700,7 +31030,7 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A là đúng. Theo sơ đồ bên dưới, chỉ cần một bài kiểm tra: Đăng nhập, Thất bại, Thất bại, Thất bại =3, Đợi, Đăng nhập, Trang chủ. Nếu bạn được yêu cầu thoát ra sau thời gian Chờ, thì bạn sẽ phải thực hiện bài kiểm tra thứ hai nhưng câu hỏi không chỉ ra rằng cần phải thoát ra.",
     "kw_stem": [
       "error",
-      "username"
+      "successfully"
     ],
     "kw_answer": [
       "1"
@@ -30864,7 +31194,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn đang làm việc trong một nhóm tester (kiểm thử viên), tất cả đều viết các test case (ca kiểm thử). Bạn nhận thấy rằng có sự mâu thuẫn đáng kể về độ dài và số lượng chi tiết trong các test case (ca kiểm thử) khác nhau.  Các tiêu chí để viết test case nên được ghi lại ở đâu?",
     "explanation_vi": "A là đúng. Mức độ chi tiết và cấu trúc của tài liệu kiểm thử phải được đưa vào kế hoạch kiểm thử như một phần tiêu chí để thực hiện các hoạt động kiểm thử.",
     "kw_stem": [
-      "test case"
+      "test case",
+      "inconsistency"
     ],
     "kw_answer": [
       "The test plan"
@@ -31027,7 +31358,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Sự khác biệt nào sau đây cần được giải thích trong Báo cáo tóm tắt kiểm thử?",
     "explanation_vi": "C là đúng. Những khác biệt hoặc sai lệch giữa kế hoạch kiểm thử và kiểm thử đã thực hiện phải được giải thích trong báo cáo tóm tắt kiểm thử. A không chính xác vì nếu báo cáo trạng thái hàng tuần được theo dõi không chính xác theo tiêu chí đầu ra (exit criteria) kiểm thử thì có điều gì đó không ổn và lẽ ra phải được phát hiện sớm hơn rất nhiều. B không đúng vì thông tin này phải được đưa vào báo cáo tóm tắt kiểm thử, nhưng dự kiến ​​sẽ có sự khác biệt. D không đúng vì điều này cần được theo dõi trong phần số liệu của báo cáo chứ không phải dưới dạng phương sai.",
     "kw_stem": [
-      "Test Summary Report"
+      "Test Summary Report",
+      "variances"
     ],
     "kw_answer": [
       "actually tested"
@@ -31082,7 +31414,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A là đúng. Thiếu quản lý cấu hình nếu mã không được phiên bản và theo dõi đúng cách.",
     "kw_stem": [
       "developers",
-      "missing"
+      "missing",
+      "controlled"
     ],
     "kw_answer": [
       "Configuration management"
@@ -31137,7 +31470,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "D là đúng. Việc bỏ phiếu sẽ tiếp tục cho đến khi đạt được sự đồng thuận và con số đó sẽ được sử dụng để ấn định điểm cho câu chuyện.",
     "kw_stem": [
       "Planning Poker",
-      "consensus"
+      "consensus",
+      "allocated"
     ],
     "kw_answer": [
       "5 because that was the consensus"
@@ -31192,7 +31526,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A đúng vì nó giải quyết các bài kiểm thử có rủi ro cao nhất và nhanh nhất trước tiên.  Nó chạy kiểm thử trung bình nhanh trước kiểm thử chậm và có độ rủi ro cao phụ thuộc nhiều hơn vì điều này sẽ cung cấp phản hồi cho nhà phát triển nhanh hơn.",
     "kw_stem": [
       "Test Case",
-      "Priority"
+      "Priority",
+      "instructed"
     ],
     "kw_answer": [
       "2, 4, 5, 6, 1, 3"
@@ -31246,8 +31581,9 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn đang kiểm thử phần mềm sẽ được sử dụng để theo dõi việc mua hàng bằng thẻ tín dụng. Bạn đã tìm thấy một lỗi khiến hệ thống gặp sự cố nhưng chỉ khi một người đã thực hiện và hủy 10 lần mua hàng liên tiếp. Mức độ ưu tiên và mức độ nghiêm trọng thích hợp cho lỗi này là gì?",
     "explanation_vi": "D là đúng. Điều này khó có khả năng xảy ra nên mức độ khẩn cấp cần khắc phục thấp nhưng nó làm hỏng hệ thống nên mức độ ảnh hưởng đến hệ thống cao nên mức độ nghiêm trọng phải cao.",
     "kw_stem": [
+      "severity",
       "priority",
-      "severity"
+      "purchases"
     ],
     "kw_answer": [
       "Priority low, severity high"
@@ -31301,7 +31637,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây là ví dụ về công cụ hỗ trợ kiểm thử tĩnh (static testing)?",
     "explanation_vi": "A là đúng. Đánh giá là một dạng kiểm thử tĩnh (static testing) và công cụ hỗ trợ đánh giá là một ví dụ về công cụ hỗ trợ kiểm thử tĩnh (static testing). B là một ví dụ về công cụ quản lý được sử dụng để quản lý lỗi.\n\nC là một ví dụ về công cụ thực hiện kiểm thử. D là một ví dụ về công cụ thiết kế kiểm thử.",
     "kw_stem": [
-      "static testing"
+      "static testing",
+      "supports"
     ],
     "kw_answer": [
       "assists"
@@ -31355,7 +31692,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây là lợi ích của tự động hóa kiểm thử (test automation)?",
     "explanation_vi": "A là đúng. Việc thực hiện kiểm thử bằng phương pháp tự động hóa sẽ nhanh hơn so với kiểm thử thủ công khi các trường hợp kiểm thử đã được phát triển. Việc phát triển tự động hóa mất nhiều thời gian hơn so với việc viết các trường hợp kiểm thử thủ công (thường) nên D sai. B sai vì kiểm thử thủ công không hề lỗi thời, nó có thể tập trung vào các lĩnh vực mới. C không chính xác vì lợi tức đầu tư (ROI) có thể khó tính toán vì nó phải dựa trên nỗ lực kiểm tra thủ công tương đương",
     "kw_stem": [
-      "test automation"
+      "test automation",
+      "benefit"
     ],
     "kw_answer": [
       "Test execution is faster"
@@ -31409,10 +31747,11 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Phân tích nguyên nhân gốc rễ góp phần đảm bảo chất lượng bằng cách nào?",
     "explanation_vi": "A là đúng. Phân tích nguyên nhân gốc rễ có thể xác định nguyên nhân phổ biến của vấn đề. Giải quyết những nguyên nhân phổ biến này bằng cách cải tiến quy trình có thể nâng cao chất lượng. B không chính xác vì phân tích nguyên nhân cốt lõi sẽ không làm cho nhà phát triển viết mã nhanh hơn, có thể tốt hơn chứ không phải nhanh hơn. C không chính xác vì nguyên nhân cốt lõi nói chung không phải là điều tốt nên được chuyển giao giữa các nhóm. D không đúng vì nó sẽ không cải thiện được nguồn tài trợ.",
     "kw_stem": [
-      "root cause"
+      "root cause",
+      "contribute"
     ],
     "kw_answer": [
-      "better identify"
+      "root cause"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -31463,7 +31802,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn đang làm việc trong một nhóm Agile, nơi những tester (kiểm thử viên) đang bị cáo buộc làm chậm quá trình vì mất nhiều thời gian cho việc kiểm thử hệ thống (system testing). Cách tiếp cận nào sau đây sẽ giúp phổ biến tốt hơn các kỹ năng của nhóm để hoàn thành nhiệm vụ?",
     "explanation_vi": "A là đúng. Cách tiếp cận của cả nhóm sẽ hỗ trợ các nhà phát triển thực hiện các nhiệm vụ kiểm thử thay vì chờ tester (kiểm thử viên) hoàn thành tất cả các bài kiểm thử.",
     "kw_stem": [
-      "system testing"
+      "system testing",
+      "complete"
     ],
     "kw_answer": [
       "Whole Team"
@@ -31626,7 +31966,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Nếu bạn cần cung cấp một báo cáo hiển thị phạm vi thực hiện trường hợp kiểm thử của các yêu cầu, bạn cần theo dõi những gì?",
     "explanation_vi": "A là đúng. Để hiển thị phạm vi thực hiện kiểm thử của các yêu cầu, bạn sẽ cần truy xuất nguồn gốc giữa các yêu cầu và trường hợp kiểm thử. Khi các trường hợp kiểm thử được thực thi, khả năng truy xuất nguồn gốc này có thể được sử dụng để ghi lại các kiểm thử được thực hiện theo yêu cầu. B không đúng vì nó đang tìm kiếm phạm vi bảo hiểm yêu cầu chứ không phải phạm vi rủi ro. C không đúng vì nó đang tìm kiếm việc thực hiện kiểm thử chứ không phải các mục rủi ro. D không đúng vì nó đang tìm kiếm các trường hợp kiểm thử đã được thực thi chứ không chỉ được thiết kế.",
     "kw_stem": [
-      "test case"
+      "test case",
+      "showing"
     ],
     "kw_answer": [
       "cases and"
@@ -31736,7 +32077,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "C là đúng, theo giáo trình. Thông tin này phải được ghi lại trong sổ đăng ký rủi ro. Việc đăng ký rủi ro nên được tham chiếu trong kế hoạch kiểm thử (test plan) cho dự án.",
     "kw_stem": [
       "risk analysis",
-      "likelihood"
+      "likelihood",
+      "determined"
     ],
     "kw_answer": [
       "Risk register"
@@ -31900,7 +32242,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Phương pháp phát triển nào nắm bắt được các yêu cầu trong một định dạng test case (ca kiểm thử) đơn giản?",
     "explanation_vi": "B đúng. Sự phát triển theo hướng hành vi sử dụng định dạng đã cho/khi/khi đó để xác định các trường hợp kiểm thử. Sau đó, chúng được sử dụng làm yêu cầu để phát triển mã.",
     "kw_stem": [
-      "test case"
+      "test case",
+      "captures"
     ],
     "kw_answer": [
       "BDD"
@@ -31954,7 +32297,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Kiểm tra khả năng sử dụng là một ví dụ về loại kiểm thử (test type) nào?",
     "explanation_vi": "B đúng. Khả năng sử dụng là một trong những loại kiểm thử (test type) phi chức năng theo ISO 25010.",
     "kw_stem": [
-      "Usability testing"
+      "Usability testing",
+      "type"
     ],
     "kw_answer": [
       "Non-functional"
@@ -32063,7 +32407,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Nhóm của bạn vừa hoàn thành một cuộc hồi cứu. Họ đã thảo luận về những gì đã thành công và cần được giữ lại, đồng thời họ thảo luận về những cải tiến cần thiết. Họ cần thảo luận điều gì khác để ghi nhận những cải tiến trong quy trình?",
     "explanation_vi": "A là đúng. Thật tuyệt khi thu thập thông tin, nhưng để thay đổi thực sự được thực hiện, nó phải được lên kế hoạch thực hiện trong các lần chạy nước rút/phát hành/dự án trong tương lai. B không đúng vì hồi tưởng không có nghĩa là đổ lỗi. C không phải là một phần của quá trình hồi cứu, mặc dù thông tin này có thể được người quản lý dự án thu thập. D cũng có xu hướng đổ lỗi nhưng đó là điều cần được cân nhắc vì nó có thể ảnh hưởng đến khả năng thực hiện các thay đổi trong tương lai.",
     "kw_stem": [
-      "retrospective"
+      "retrospective",
+      "improvements"
     ],
     "kw_answer": [
       "accepted changes"
@@ -32172,7 +32517,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Kỹ thuật nào sau đây là một hình thức kiểm thử tĩnh (static testing)?",
     "explanation_vi": "D là đúng, theo giáo trình. A, B và C đều là các dạng kiểm thử động (dynamic testing).",
     "kw_stem": [
-      "static testing"
+      "static testing",
+      "techniques"
     ],
     "kw_answer": [
       "Code review"
@@ -32282,7 +32628,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "D là đúng. Kiểm thử động được thực hiện khi phần mềm thực sự đang chạy trong khi kiểm thử tĩnh phụ thuộc vào việc kiểm tra phần mềm khi phần mềm không chạy. A không đúng vì cả hai loại kiểm thử (test type) đều có thể được thực hiện bởi cả nhà phát triển và tester (kiểm thử viên). B không đúng vì kiểm thử thủ công và tự động có thể được sử dụng cho kiểm thử động. C không đúng vì kiểm thử tĩnh (static testing) có thể xảy ra bất cứ lúc nào mặc dù nó thường được thực hiện trước kiểm thử động (dynamic testing).",
     "kw_stem": [
       "main",
-      "testing"
+      "testing",
+      "dynamic"
     ],
     "kw_answer": [
       "requires executing"
@@ -32447,7 +32794,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Mức độ bao phủ của tuyên bố được xác định như thế nào?",
     "explanation_vi": "D đúng, theo giáo trình vì mỗi câu được kiểm tra đều được coi là đã được thực hiện. A, B và C không phải là biện pháp hợp lệ.",
     "kw_stem": [
-      "statement coverage"
+      "statement coverage",
+      "determined"
     ],
     "kw_answer": [
       "statements tested"
@@ -32502,7 +32850,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "B đúng. Bạn có mã có thể được xem xét về mặt cấu trúc cho các mục như cách xử lý phân nhánh thích hợp. A và C không đúng vì chưa thể thực thi được gì. D không đúng vì đây không phải là một loại bài kiểm tra.",
     "kw_stem": [
       "working",
-      "defects"
+      "defects",
+      "executable"
     ],
     "kw_answer": [
       "White-box"
@@ -32556,7 +32905,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Nếu bạn đang sử dụng tính năng đoán lỗi để nhắm mục tiêu kiểm thử của mình thì bạn đang thực hiện loại kiểm thử (test type) nào?",
     "explanation_vi": "C là đúng. Đây là một kỹ thuật dựa trên kinh nghiệm.",
     "kw_stem": [
-      "error guessing"
+      "error guessing",
+      "target"
     ],
     "kw_answer": [
       "Experience-based"
@@ -32610,7 +32960,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Khi kiểm thử thăm dò (exploratory testing) được tiến hành bằng cách sử dụng time-boxing và test Charter, nó được gọi là gì?",
     "explanation_vi": "B đúng. Điều này thường được gọi là kiểm tra theo phiên và có thể sử dụng các trang phiên. A là không đúng. Thăm dò thường không tuân theo lịch trình mà cho phép tester (kiểm thử viên) khám phá và tìm hiểu về phần mềm. Khó đánh giá mức độ bao phủ, đó là một trong những lý do khiến khó có thể cân đối thời gian bỏ ra với số lượng đã hoàn thành. C là không đúng. Đây có thể là một trong những hình thức kiểm thử dựa trên rủi ro, nhưng nó không hoàn toàn là RBT. D không đúng vì đây thực sự không phải là một thuật ngữ kiểm thử.",
     "kw_stem": [
-      "exploratory testing"
+      "exploratory testing",
+      "time-boxing"
     ],
     "kw_answer": [
       "Session-based testing"
@@ -32665,7 +33016,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "C đúng theo giáo trình. Đây là một định dạng hướng đến quy tắc. A không đúng vì mặc dù bạn đang theo dõi đầu vào và đầu ra nhưng bạn không theo dõi quá trình xử lý. B không đúng vì đây không phải là định dạng được công nhận. D không đúng vì định dạng đã cho/khi/thì được coi là hướng theo kịch bản.",
     "kw_stem": [
       "acceptance criteria",
-      "list"
+      "list",
+      "expected"
     ],
     "kw_answer": [
       "Rules-oriented"
@@ -32719,7 +33071,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn đang kiểm thử một ứng dụng ngân hàng cho phép khách hàng rút 20, 100 hoặc 500 đô la trong một giao dịch. Các giá trị được chọn từ danh sách thả xuống và không thể nhập giá trị nào khác. Có bao nhiêu phân vùng tương đương cần được kiểm tra để đạt được độ bao phủ phân vùng tương đương 100%?",
     "explanation_vi": "D là đúng. Các giá trị cần kiểm tra là 20, 100, 500 và không có lựa chọn nào.",
     "kw_stem": [
-      "list"
+      "list",
+      "transaction"
     ],
     "kw_answer": [
       "4"
@@ -32837,7 +33190,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bảng quyết định nào sau đây là đúng cho mã giả sau đây để gọi món hamburger? Lưu ý: nếu bạn thêm hoặc xóa các mục khỏi bánh mì kẹp thịt cơ bản, bạn sẽ không còn có bánh mì kẹp thịt cơ bản nữa. \t Bắt đầu Chọn món burger cơ bản Nếu khách hàng thêm món Trong khi các món cần thêm Hỏi khách hàng món nào Thêm món Kết thúc trong khi Kết thúc Nếu khách hàng xóa các món Trong khi các món cần xóa Hỏi khách hàng món nào Xóa món Kết thúc trong khi Kết thúc Nếu khách hàng muốn khoai tây chiên Thêm khoai tây chiên để đặt hàng Kết thúc Hoàn thành đơn hàng Kết thúc",
     "explanation_vi": "B đúng. A không đúng vì nó cho rằng bạn không thể thêm và xóa các món khỏi chiếc bánh mì kẹp thịt. C không đúng vì nó đưa ra giả định giống như A và có các phép kiểm tra trùng lặp. D không đúng vì Kết quả của bốn bài kiểm tra đầu tiên đều sai.",
     "kw_stem": [
-      "decision table"
+      "decision table",
+      "pseudocode"
     ],
     "kw_answer": [
       "án (B"
@@ -32892,7 +33246,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "C là đúng. Có 8 chuyển đổi cần được hiển thị trong sơ đồ trạng thái như được giải thích trong câu hỏi. A không đúng vì đây chỉ là kiểm tra một lần chuyển đổi từ mỗi trạng thái. B không đúng vì điều này có thể loại trừ đăng nhập > đăng nhập và tìm kiếm > tìm kiếm. D không đúng vì nó cũng đang kiểm tra các chuyển đổi không hợp lệ và những chuyển đổi đó sẽ được đưa vào bảng trạng thái chứ không phải sơ đồ trạng thái. Đó là: Đăng nhập (không hợp lệ) > Đăng nhập Đăng nhập > Tìm kiếm Đăng nhập > Giỏ hàng (chuyển đổi không hợp lệ) Đăng nhập > Thanh toán (chuyển đổi không hợp lệ) Tìm kiếm > Đăng nhập (chuyển đổi không hợp lệ) Tìm kiếm > Tìm kiếm Tìm kiếm > Giỏ hàng Tìm kiếm > Thanh toán (chuyển đổi không hợp lệ) Giỏ hàng > Đăng nhập (chuyển đổi không hợp lệ) Giỏ hàng > Tìm kiếm giỏ hàng > Giỏ hàng (chuyển đổi không hợp lệ) Giỏ hàng > Thanh toán Thanh toán > Đăng nhập (chuyển đổi không hợp lệ) Thanh toán > Tìm kiếm Thanh toán > Giỏ hàng (chuyển đổi không hợp lệ) Thanh toán > Đăng xuất",
     "kw_stem": [
       "testing",
-      "shown"
+      "shown",
+      "transaction"
     ],
     "kw_answer": [
       "8"
@@ -33056,7 +33411,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây là ví dụ về tiêu chí tốt để thoát khỏi kiểm thử hệ thống (system testing)?",
     "explanation_vi": "D là đúng. Điều này có thể đo lường được và rõ ràng. A không đúng vì đã hoàn thành không phải là một thuật ngữ rõ ràng và đây có thể không phải là một mục tiêu hợp lý và “nên” không phải là một mục tiêu rõ ràng. B không đúng vì việc chi tiêu ngân sách nói chung không phải là mục tiêu và bạn sẽ không mong đợi ngân sách sẽ được chi tiêu khi quá trình kiểm thử hệ thống được thực hiện vì điều đó không để lại tiền cho việc kiểm thử chấp nhận (acceptance testing) hoặc triển khai. C không đúng vì đây là điều “nên” và cũng có thể không thực tế.",
     "kw_stem": [
-      "system testing"
+      "system testing",
+      "criterion"
     ],
     "kw_answer": [
       "severity"
@@ -33110,7 +33466,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn đang làm việc trên một dự án và đã xác định rằng kiểm thử thăm dò (exploratory testing) là kỹ thuật kiểm thử (test technique) tốt nhất để áp dụng. Bạn đang sử dụng tứ phân vị kiểm thử (testing quadrants) nào?",
     "explanation_vi": "C là đúng. kiểm thử thăm dò (exploratory testing) thuộc góc phần tư thứ 3.",
     "kw_stem": [
-      "exploratory testing"
+      "exploratory testing",
+      "determined"
     ],
     "kw_answer": [
       "Q3"
@@ -33219,7 +33576,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A là đúng. Tại thời điểm này của dự án, cần chuẩn bị báo cáo hoàn thành kiểm thử chính thức. B và D được sử dụng để trao đổi thông tin trong quá trình thực hiện dự án. C có thể còn sớm vì vẫn chưa có phê duyệt cuối cùng và đây không phải là tài liệu kiểm tra",
     "kw_stem": [
       "completed",
-      "time"
+      "time",
+      "implementation"
     ],
     "kw_answer": [
       "Formal test completion"
@@ -33330,7 +33688,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn đang ước tính thời gian kiểm thử cần thiết cho một dự án mới.  Bạn đã thu thập thông tin từ ba chuyên gia và họ đã cung cấp cho bạn những con số sau trong vài ngày:\n\n\n\n\nSử dụng các số trung bình từ bảng trên và áp dụng kỹ thuật ước lượng ba điểm, ước tính là gì?",
     "explanation_vi": "C là đúng. Công thức là (Lạc quan + 4(Có khả năng) + Bi quan)/6 nên câu trả lời là (30+220+75)/6 = 54,17 và độ lệch chuẩn là (75-30)/6 là 7,5.",
     "kw_stem": [
-      "three-point estimation"
+      "three-point estimation",
+      "estimating"
     ],
     "kw_answer": [
       "54.17 ± 7.5"
@@ -33387,7 +33746,8 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "B đúng. Mục tiêu là chạy các bài kiểm tra có mức độ ưu tiên cao nhất càng sớm càng tốt. Sự phụ thuộc phải được xem xét để các bài kiểm thử thực sự được thực hiện. Để chạy kiểm thử có mức độ ưu tiên cao nhất càng sớm càng tốt, thứ tự đúng như sau: kiểm thử 1 phải được thực hiện trước vì mọi thứ khác đều phụ thuộc vào nó. Sau đó chúng ta cần làm 2 để có thể làm 4 và 5 (bài kiểm tra có mức độ ưu tiên cao nhất) và sau đó là 3 vì 5 không phụ thuộc vào nó. A không đúng vì 5 không thể chạy trước. C không đúng vì nó không chạy 5 sớm nhất có thể; nó trì hoãn nó cho đến khi sau 3 giờ chạy. D không đúng vì 3 không thể chạy trước vì nó yêu cầu 1 và 2.",
     "kw_stem": [
       "Consider",
-      "cases"
+      "cases",
+      "accounting"
     ],
     "kw_answer": [
       "1, 2, 4, 5, 3"
@@ -33441,7 +33801,8 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn đã nhận được phần mô tả sau trong báo cáo lỗi:\n\nBáo cáo được thực hiện theo các bước đính kèm nhưng dữ liệu không chính xác.  Ví dụ: thông tin ở cột 1 sai. Xem ảnh chụp màn hình đính kèm. Báo cáo này rất quan trọng đối với người dùng và họ sẽ không thể thực hiện công việc của mình nếu không có thông tin này.\n\nVấn đề lớn nhất với báo cáo lỗi này là gì?",
     "explanation_vi": "D là đúng. Từ thông tin này, nhà phát triển chỉ biết tester (kiểm thử viên) cho rằng thông tin đó sai chứ không rõ điều gì đã được mong đợi.  A không đúng vì mặc dù mơ hồ nhưng báo cáo sự cố dường như cho thấy đây là một vấn đề quan trọng. B không chính xác vì các bước được đính kèm (hoặc có thể nói như vậy). C sai vì ảnh chụp màn hình sẽ chỉ ra cột 1 sai.",
     "kw_stem": [
-      "defect report"
+      "defect report",
+      "screenshot"
     ],
     "kw_answer": [
       "tester expected"
@@ -33495,7 +33856,7 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Mục đích chính của một công cụ thực hiện kiểm thử là gì?",
     "explanation_vi": "A là đúng. Đây là mục đích chính của các công cụ thực hiện kiểm thử. B có thể là điều mà công cụ có thể làm được, nhưng đây không phải là mục đích chính.  C là công cụ phân tích tĩnh và D là công cụ quản lý kiểm tra.",
     "kw_stem": [
-      "test execution"
+      "test execution tool"
     ],
     "kw_answer": [
       "test object"
@@ -33549,10 +33910,11 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây là rủi ro khi tự động hóa kiểm thử (test automation)?",
     "explanation_vi": "A là đúng. Đó là một rủi ro đã biết với tự động hóa kiểm thử (test automation) vì nó sẽ phụ thuộc vào công cụ được sử dụng để triển khai và công cụ đó có thể không được nhà cung cấp hoặc cộng đồng hỗ trợ. B, C và D là kết quả mong đợi từ quá trình tự động hóa và không phải là rủi ro.",
     "kw_stem": [
-      "test automation"
+      "test automation",
+      "risk"
     ],
     "kw_answer": [
-      "supported"
+      "automation tool"
     ],
     "kw_unique": true,
     "kw_global_safe": true
