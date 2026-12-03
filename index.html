@@ -2109,7 +2109,7 @@
              ${q.kw_stem.map(k => `<span class="kw-pill-stem">${escapeHtml(k)}</span>`).join(" + ")}
              <span>→ Chốt đáp án có</span>
              ${q.kw_answer.map(k => `<span class="kw-pill-ans">${escapeHtml(k)}</span>`).join(" & ")}
-             <span class="kw-unique-tag">${q.kw_unique ? '✓ 100% duy nhất trong câu' : '✓ Khớp nguyên đáp án đúng'}</span>
+             <span class="kw-unique-tag">${q.kw_global_safe ? '✓ 100% chuẩn trên cả 610 câu' : (q.kw_unique ? '✓ Duy nhất trong câu' : '✓ Khớp nguyên đáp án đúng')}</span>
            </div>`
         : "";
 

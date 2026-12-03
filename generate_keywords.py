@@ -1,7 +1,6 @@
 import os
 import re
 import json
-from collections import Counter
 
 OUT_DIR = r"Cuoi_Ky\He_Thong_On_Thi_ISTQB"
 JSON_PATH = os.path.join(OUT_DIR, "questions_data.json")
@@ -23,15 +22,24 @@ STOP_WORDS = {
     "example", "examples", "used", "using", "use", "make", "makes", "made",
     "given", "question", "option", "options", "select", "one", "two",
     "during", "between", "through", "before", "while", "because", "there",
-    "here", "also", "just", "well", "as", "not", "been", "being", "having",
-    "number", "need", "needed", "needs", "will", "should", "would", "could",
-    "may", "might", "must", "can", "many", "much", "different", "new",
+    "here", "also", "just", "well", "as", "been", "being", "having",
+    "number", "need", "needed", "needs", "many", "much", "different", "new",
     "first", "last", "next", "part", "based", "related", "likely", "least",
-    "more", "less", "than", "from", "into", "onto", "upon", "within", "without"
+    "less", "onto", "upon", "within", "without"
 }
 
-# Curated high-signal ISTQB CTFL v4.0 domain phrases (ordered longest first)
-DOMAIN_PHRASES = [
+# Too-generic single words that should NOT be chosen alone as answer keywords
+GENERIC_SINGLE_WORDS = {
+    "test", "tests", "testing", "tester", "testers", "software", "system",
+    "project", "team", "work", "product", "products", "process", "quality",
+    "code", "data", "time", "user", "users", "requirements", "requirement",
+    "development", "developer", "developers", "application", "result", "results",
+    "case", "cases", "level", "levels", "type", "types", "tool", "tools",
+    "defect", "defects", "error", "errors", "risk", "risks", "review", "reviews",
+    "report", "reports", "information", "activity", "activities", "approach"
+}
+
+DOMAIN_PHRASES = sorted(set([
     "equivalence partitioning", "boundary value analysis", "decision table testing",
     "decision table", "state transition diagram", "state transition table",
     "state transition testing", "state transition", "statement coverage",
@@ -74,19 +82,30 @@ DOMAIN_PHRASES = [
     "invest", "given/when/then", "stubs", "drivers", "retirement", "migration",
     "archiving", "extrapolation", "consensus", "likelihood", "impact",
     "checklist", "list", "tdd", "bdd", "atdd", "ci/cd", "roi", "sdlc"
-]
-DOMAIN_PHRASES = sorted(set(DOMAIN_PHRASES), key=lambda x: -len(x))
+]), key=lambda x: -len(x))
+
+
+def has_kw(text, kw):
+    if not kw or not kw.strip():
+        return False
+    s_al = kw[0].isalnum()
+    e_al = kw[-1].isalnum()
+    pat = r"(?i)" + (r"(?<![a-zA-Z0-9])" if s_al else "") + re.escape(kw) + (r"(?![a-zA-Z0-9])" if e_al else "")
+    return bool(re.search(pat, text))
+
+
+def find_exact_substring(text, phrase):
+    if not phrase or not phrase.strip():
+        return None
+    s_al = phrase[0].isalnum()
+    e_al = phrase[-1].isalnum()
+    pat = re.compile(r"(?i)" + (r"(?<![a-zA-Z0-9])" if s_al else "") + re.escape(phrase) + (r"(?![a-zA-Z0-9])" if e_al else ""))
+    m = pat.search(text)
+    return m.group(0) if m else None
 
 
 def extract_words(text):
     return re.findall(r"[a-zA-Z0-9][a-zA-Z0-9\-\/']*|[0-9]+(?:\.[0-9]+)?%?", text)
-
-
-def find_exact_substring(text, phrase):
-    """Find phrase in text (case-insensitive, word boundary) and return exact casing from text."""
-    pat = re.compile(r"(?i)(?<![a-zA-Z0-9])" + re.escape(phrase) + r"(?![a-zA-Z0-9])")
-    m = pat.search(text)
-    return m.group(0) if m else None
 
 
 def stem_word(w):
@@ -97,59 +116,77 @@ def stem_word(w):
     return w
 
 
-def get_stem_keywords(stem, explanation=""):
-    found = []
-    stem_low = stem.lower()
+def is_unique_local(phrase, correct_texts, wrong_texts):
+    in_c = any(has_kw(ct, phrase) for ct in correct_texts)
+    in_w = any(has_kw(wt, phrase) for wt in wrong_texts)
+    return in_c and not in_w
 
-    # 1. Domain phrases present in stem
+
+def is_globally_conflict_free(q, stem_kws, ans_kw, all_q):
+    """Returns True if across ALL other questions whose stem contains ALL stem_kws,
+    NO wrong option contains ans_kw."""
+    for other in all_q:
+        if other["id"] == q["id"]:
+            continue
+        if all(has_kw(other["stem"], sk) for sk in stem_kws):
+            for o in other["options"]:
+                if o["key"] not in other["correct"] and has_kw(o["text"], ans_kw):
+                    return False
+    return True
+
+
+def get_base_stem_keywords(stem):
+    found = []
     for ph in DOMAIN_PHRASES:
         exact = find_exact_substring(stem, ph)
-        if exact:
-            # avoid adding sub-phrase of an already found longer phrase
-            if not any(exact.lower() in f.lower() for f in found):
-                found.append(exact)
+        if exact and not any(exact.lower() in f.lower() for f in found):
+            found.append(exact)
         if len(found) >= 2:
             break
 
-    # 2. Look for ALL-CAPS emphasized words in stem (e.g. MOST, NOT, LEAST, FALSE, TRUE, RETIRE, LAST, TWO)
     caps = re.findall(r"\b(?:NOT|NEVER|LEAST|FALSE|LAST|RETIRE|ADDITIONAL|MINIMUM|MAXIMUM|TWO)\b", stem)
     for c in caps:
         if c.lower() not in [x.lower() for x in found]:
             found.append(c)
 
-    # 3. If still < 1 keyword, pick most informative content n-gram from stem
     if not found:
         words = [w for w in extract_words(stem) if w.lower() not in STOP_WORDS and len(w) > 3]
         if words:
             found.append(words[0])
             if len(words) > 1:
                 found.append(words[-1])
-
     return found[:3]
 
 
-def is_unique_to_correct(phrase, correct_texts, wrong_texts):
-    """Returns True ONLY if phrase appears in at least one correct option and in ZERO wrong options."""
-    if not phrase or not phrase.strip():
-        return False
-    # If phrase starts/ends with alphanumeric, use word boundaries; otherwise use exact case-insensitive substring
-    starts_alnum = phrase[0].isalnum()
-    ends_alnum = phrase[-1].isalnum()
-    pat_str = r"(?i)" + (r"(?<![a-zA-Z0-9])" if starts_alnum else "") + re.escape(phrase) + (r"(?![a-zA-Z0-9])" if ends_alnum else "")
-    pat = re.compile(pat_str)
-    in_correct = any(pat.search(ct) for ct in correct_texts)
-    in_wrong = any(pat.search(wt) for wt in wrong_texts)
-    return in_correct and not in_wrong
+def refine_stem_keywords(q, base_skws, all_q):
+    """If too many other questions share base_skws, add 1 distinctive content word from stem."""
+    peers = [o for o in all_q if o["id"] != q["id"] and all(has_kw(o["stem"], sk) for sk in base_skws)]
+    if not peers:
+        return base_skws
+
+    words = [
+        w for w in extract_words(q["stem"])
+        if w.lower() not in STOP_WORDS
+        and w.lower() not in GENERIC_SINGLE_WORDS
+        and len(w) >= 4
+        and not any(w.lower() in sk.lower() for sk in base_skws)
+    ]
+    if not words:
+        return base_skws
+
+    # Pick word that eliminates the most peer questions
+    best_w = min(words, key=lambda w: sum(1 for p in peers if has_kw(p["stem"], w)))
+    if sum(1 for p in peers if has_kw(p["stem"], best_w)) < len(peers):
+        return (base_skws + [best_w])[:3]
+    return base_skws
 
 
-def get_unique_answer_keywords(q, stem_kws):
-    """Find 100% unique discriminative keyword(s) for EACH correct option that appear in NO wrong option."""
-    correct_opts = [o for o in q["options"] if o["key"] in q["correct"]]
-    wrong_opts = [o for o in q["options"] if o["key"] not in q["correct"]]
-    wrong_texts = [o["text"] for o in wrong_opts]
+def get_ranked_answer_candidates(q, ctext, wrong_texts, stem_kws):
+    """Generate ranked list of locally-unique candidate phrases from a single correct option."""
+    if len(ctext) <= 32 and is_unique_local(ctext, [ctext], wrong_texts):
+        return [ctext]
 
     stem_stems = {stem_word(w) for w in extract_words(q["stem"]) if w.lower() not in STOP_WORDS and len(w) >= 3}
-    # Also split hyphenated stem keywords (e.g., checklist-based -> checklist, list, check)
     extra_stem_tokens = set()
     for sk in stem_kws:
         for part in re.split(r"[\s\-]+", sk.lower()):
@@ -159,106 +196,125 @@ def get_unique_answer_keywords(q, stem_kws):
                 if part == "checklist":
                     extra_stem_tokens.add("list")
     stem_stems |= extra_stem_tokens
-
     expl_low = (q.get("explanation", "") + " " + q.get("explanation_vi", "")).lower()
 
-    results = []  # list of exact substrings from correct options (guaranteed unique vs wrong options)
+    candidates = {}
 
-    for copt in correct_opts:
-        ctext = copt["text"]
-        # If option is very short (e.g. a number, sequence, matching code like '1A, 2C, 3B, 4D' or '54.17 ± 7.5')
-        if len(ctext) <= 32:
-            if is_unique_to_correct(ctext, [ctext], wrong_texts):
-                results.append(ctext)
+    def add_cand(phrase, score):
+        key = phrase.lower()
+        if key not in candidates or score > candidates[key][0]:
+            candidates[key] = (score, phrase)
+
+    # 1. Domain phrases
+    for ph in DOMAIN_PHRASES:
+        exact = find_exact_substring(ctext, ph)
+        if exact and is_unique_local(exact, [ctext], wrong_texts):
+            is_single_generic = (" " not in exact and exact.lower() in GENERIC_SINGLE_WORDS)
+            sc = (30 if is_single_generic else 110) + len(exact) + (25 if exact.lower() in expl_low else 0)
+            add_cand(exact, sc)
+
+    # 2. Meaningful words & bigrams
+    words = extract_words(ctext)
+    for i, w in enumerate(words):
+        wl = w.lower()
+        if wl in STOP_WORDS or len(wl) < 3:
+            continue
+        if is_unique_local(w, [ctext], wrong_texts):
+            w_stem = stem_word(w)
+            is_generic = wl in GENERIC_SINGLE_WORDS
+            base_sc = (5 if is_generic else 35) + min(len(w), 14)
+            if not is_generic and (
+                w_stem in stem_stems
+                or any(wl in st or st in wl for st in extra_stem_tokens if len(wl) >= 4 and len(st) >= 4)
+            ):
+                base_sc += 80
+            if wl in expl_low:
+                base_sc += 25
+            if not is_generic:
+                add_cand(w, base_sc)
+
+            # Adjacent 2-word phrase (stronger & more globally unique!)
+            if i + 1 < len(words) and words[i + 1].lower() not in STOP_WORDS and len(words[i + 1]) >= 3:
+                bg = find_exact_substring(ctext, f"{w} {words[i+1]}")
+                if bg and is_unique_local(bg, [ctext], wrong_texts):
+                    add_cand(bg, base_sc + 35)
+            if i > 0 and words[i - 1].lower() not in STOP_WORDS and len(words[i - 1]) >= 3:
+                bg = find_exact_substring(ctext, f"{words[i-1]} {w}")
+                if bg and is_unique_local(bg, [ctext], wrong_texts):
+                    add_cand(bg, base_sc + 35)
+
+    # 3. Clean 2-to-5 word spans from raw tokens (covers swapped word order & guarantees global safety)
+    tokens = re.findall(r"\S+", ctext)
+    for n in (2, 3, 4, 5):
+        for i in range(len(tokens) - n + 1):
+            span = " ".join(tokens[i : i + n]).strip(".,;:()")
+            if len(span) < 5:
                 continue
+            if is_unique_local(span, [ctext], wrong_texts):
+                sc = 45 - n * 4 + (20 if span.lower() in expl_low else 0)
+                add_cand(span, sc)
 
-        candidates = []
-
-        # Priority 1: Domain phrase unique to this correct option
-        for ph in DOMAIN_PHRASES:
-            exact = find_exact_substring(ctext, ph)
-            if exact and is_unique_to_correct(exact, [ctext], wrong_texts):
-                score = 100 + len(exact)
-                if exact.lower() in expl_low:
-                    score += 30
-                candidates.append((score, exact))
-
-        # Priority 2: Word/2-gram in correct option that shares root/substring with stem AND is 100% unique vs wrong options
-        words = extract_words(ctext)
-        for i, w in enumerate(words):
-            wl = w.lower()
-            if wl in STOP_WORDS or len(wl) < 3:
-                continue
-            if is_unique_to_correct(w, [ctext], wrong_texts):
-                w_stem = stem_word(w)
-                score = 20 + min(len(w), 14)
-                # Huge bonus if directly echoes a stem keyword (e.g. checklist -> list, executed -> execution)
-                if w_stem in stem_stems or any(wl in st or st in wl for st in extra_stem_tokens if len(wl) >= 4 and len(st) >= 4):
-                    score += 85
-                # Bonus if explicitly mentioned in explanation
-                if wl in expl_low:
-                    score += 35
-                # Try expanding to a clean 2-word phrase if adjacent word is also meaningful
-                if i + 1 < len(words) and words[i + 1].lower() not in STOP_WORDS and len(words[i + 1]) >= 3:
-                    bigram = f"{w} {words[i+1]}"
-                    if find_exact_substring(ctext, bigram) and is_unique_to_correct(bigram, [ctext], wrong_texts):
-                        b_score = score + 18
-                        if bigram.lower() in expl_low:
-                            b_score += 25
-                        candidates.append((b_score, find_exact_substring(ctext, bigram)))
-                candidates.append((score, w))
-
-        # Priority 3: 2-word to 5-word exact spans from ctext unique to correct option (handles swapped order like 'decision coverage ... statement coverage')
-        tokens = re.findall(r"\S+", ctext)
-        if not candidates:
-            for n in (2, 3, 4, 5):
-                for i in range(len(tokens) - n + 1):
-                    span = " ".join(tokens[i : i + n]).strip(".,;:()")
-                    if len(span) < 4:
-                        continue
-                    if is_unique_to_correct(span, [ctext], wrong_texts):
-                        score = 40 - n * 3 + (15 if span.lower() in expl_low else 0)
-                        candidates.append((score, span))
-                if candidates:
-                    break
-
-        if candidates:
-            candidates.sort(key=lambda x: -x[0])
-            best = candidates[0][1]
-            results.append(best)
-        else:
-            # Ultimate fallback: full option text (guaranteed 100% unique)
-            results.append(ctext)
-
-    # Deduplicate preserving order
-    final = []
-    for r in results:
-        if r.lower() not in [x.lower() for x in final]:
-            final.append(r)
-    return final
+    ranked = [p for _, p in sorted(candidates.values(), key=lambda x: -x[0])]
+    if ctext not in ranked:
+        ranked.append(ctext)
+    return ranked
 
 
 def main():
     with open(JSON_PATH, encoding="utf-8") as f:
         all_q = json.load(f)
 
-    verified_100_unique = 0
+    global_safe_count = 0
+    local_unique_count = 0
+
     for q in all_q:
-        stem_kws = get_stem_keywords(q["stem"], q.get("explanation", ""))
-        ans_kws = get_unique_answer_keywords(q, stem_kws)
-
-        # Verify 100% uniqueness of ans_kws against wrong options
+        skws = get_base_stem_keywords(q["stem"])
+        correct_opts = [o for o in q["options"] if o["key"] in q["correct"]]
         wrong_texts = [o["text"] for o in q["options"] if o["key"] not in q["correct"]]
-        correct_texts = [o["text"] for o in q["options"] if o["key"] in q["correct"]]
-        all_unique = bool(ans_kws) and all(
-            is_unique_to_correct(ak, correct_texts, wrong_texts) for ak in ans_kws
-        )
-        if all_unique:
-            verified_100_unique += 1
 
-        q["kw_stem"] = stem_kws
-        q["kw_answer"] = ans_kws
-        q["kw_unique"] = all_unique
+        chosen_ans_kws = []
+        is_q_global_safe = True
+
+        for copt in correct_opts:
+            ctext = copt["text"]
+            cands = get_ranked_answer_candidates(q, ctext, wrong_texts, skws)
+
+            # Pick highest-ranked candidate that is ALSO globally conflict-free across all 610 questions!
+            picked = None
+            for cand in cands:
+                if is_globally_conflict_free(q, skws, cand, all_q):
+                    picked = cand
+                    break
+
+            # If still conflicted, refine stem keywords with 1 extra distinctive word and retry!
+            if picked is None:
+                skws = refine_stem_keywords(q, skws, all_q)
+                for cand in cands:
+                    if is_globally_conflict_free(q, skws, cand, all_q):
+                        picked = cand
+                        break
+
+            if picked is None:
+                picked = cands[0] if cands else ctext
+                is_q_global_safe = False
+
+            if picked.lower() not in [x.lower() for x in chosen_ans_kws]:
+                chosen_ans_kws.append(picked)
+
+        correct_texts = [o["text"] for o in correct_opts]
+        is_q_local_unique = bool(chosen_ans_kws) and all(
+            is_unique_local(ak, correct_texts, wrong_texts) for ak in chosen_ans_kws
+        )
+
+        if is_q_local_unique:
+            local_unique_count += 1
+        if is_q_global_safe:
+            global_safe_count += 1
+
+        q["kw_stem"] = skws
+        q["kw_answer"] = chosen_ans_kws
+        q["kw_unique"] = is_q_local_unique
+        q["kw_global_safe"] = is_q_global_safe
 
     with open(JSON_PATH, "w", encoding="utf-8") as f:
         json.dump(all_q, f, ensure_ascii=False, indent=2)
@@ -268,15 +324,13 @@ def main():
         json.dump(all_q, f, ensure_ascii=False, indent=2)
         f.write(";\n")
 
-    print(f"Processed {len(all_q)} questions.")
-    print(f"100% UNIQUE discriminative answer keywords verified: {verified_100_unique}/{len(all_q)} ({verified_100_unique/len(all_q)*100:.1f}%)")
-    print("\n--- SAMPLE: Đề 1 (first 12 questions + any checklist question) ---")
-    for q in all_q[:12]:
-        print(f"{q['id']} ({q['q_num']}): STEM={q['kw_stem']}  ==>  ANS={q['kw_answer']} (unique={q['kw_unique']})")
-    print("\n--- SAMPLE: Checklist questions ---")
-    for q in all_q:
-        if "checklist" in q["stem"].lower():
-            print(f"{q['id']} ({q['q_num']}): STEM={q['kw_stem']}  ==>  ANS={q['kw_answer']} (unique={q['kw_unique']})")
+    print(f"Total: {len(all_q)}")
+    print(f"Local unique: {local_unique_count}/{len(all_q)}")
+    print(f"GLOBAL CONFLICT-FREE across ALL 610 questions: {global_safe_count}/{len(all_q)} ({global_safe_count/len(all_q)*100:.1f}%)")
+    print("\nSample previously-conflicting questions (now fixed):")
+    for qid in ["de_01_06", "de_01_23", "de_01_25", "de_01_28", "de_01_29", "de_01_33"]:
+        q = next(x for x in all_q if x["id"] == qid)
+        print(f"  {qid}: STEM={q['kw_stem']} ==> ANS={q['kw_answer']} (global_safe={q['kw_global_safe']})")
 
 
 if __name__ == "__main__":

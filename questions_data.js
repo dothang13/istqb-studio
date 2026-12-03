@@ -50,7 +50,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "executed test"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_02",
@@ -105,7 +106,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "possible valid"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_03",
@@ -158,7 +160,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "similar test"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_04",
@@ -209,9 +212,10 @@ window.ISTQB_QUESTIONS = [
       "failure"
     ],
     "kw_answer": [
-      "product crashed"
+      "user selected"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_05",
@@ -262,9 +266,10 @@ window.ISTQB_QUESTIONS = [
       "debugging"
     ],
     "kw_answer": [
-      "shows failures"
+      "debugging eliminates"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_06",
@@ -315,9 +320,10 @@ window.ISTQB_QUESTIONS = [
       "checklist-based testing"
     ],
     "kw_answer": [
-      "list"
+      "experience-based test"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_07",
@@ -373,7 +379,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "1A, 2C, 3B, 4D"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_08",
@@ -424,9 +431,10 @@ window.ISTQB_QUESTIONS = [
       "test manager"
     ],
     "kw_answer": [
-      "coordinates"
+      "tester automates"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_09",
@@ -480,7 +488,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "4"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_10",
@@ -534,7 +543,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "designing software"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_11",
@@ -587,9 +597,10 @@ window.ISTQB_QUESTIONS = [
       "defect report"
     ],
     "kw_answer": [
-      "version"
+      "software version"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_12",
@@ -644,7 +655,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "4 test"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_13",
@@ -698,7 +710,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Static analysis tools"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_14",
@@ -752,7 +765,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "guarantees 100% statement"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_15",
@@ -803,9 +817,10 @@ window.ISTQB_QUESTIONS = [
       "exit criteria"
     ],
     "kw_answer": [
-      "defect"
+      "defect fixing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_16",
@@ -858,7 +873,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "testable aspect"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_17",
@@ -913,7 +929,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "NO, Condition2 = YES"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_18",
@@ -966,7 +983,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "run regression"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_19",
@@ -1019,7 +1037,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "formal requirements"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_20",
@@ -1072,7 +1091,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "remove defects"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_21",
@@ -1126,7 +1146,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Inspection"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_22",
@@ -1180,7 +1201,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "validate whether"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_23",
@@ -1231,9 +1253,10 @@ window.ISTQB_QUESTIONS = [
       "test analysis"
     ],
     "kw_answer": [
-      "test basis"
+      "testability"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_24",
@@ -1287,7 +1310,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "maintainability"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_25",
@@ -1338,9 +1362,10 @@ window.ISTQB_QUESTIONS = [
       "statement coverage"
     ],
     "kw_answer": [
-      "executable"
+      "exercised"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_26",
@@ -1394,7 +1419,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "outcome"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_27",
@@ -1445,7 +1471,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "check that the"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_28",
@@ -1496,9 +1523,10 @@ window.ISTQB_QUESTIONS = [
       "exploratory testing"
     ],
     "kw_answer": [
-      "testers"
+      "similar applications"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_29",
@@ -1550,9 +1578,10 @@ window.ISTQB_QUESTIONS = [
       "NOT"
     ],
     "kw_answer": [
-      "testing"
+      "pass/fail criteria"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_30",
@@ -1603,12 +1632,13 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Lịch thực thi phải tôn trọng thứ tự phụ thuộc: R1 chạy trước R3 (R3 phụ thuộc R1); R2 phụ thuộc cả R1 và R3 nên chạy sau cả hai; R5, R6 phụ thuộc R2; và R4, R7 phụ thuộc vào toàn bộ khối {R2, R5, R6} nên phải chạy sau cùng. Kiểm tra: (a) đặt R4, R7 trước R2 → vi phạm. (b) đặt R4, R7 trước R5, R6 → vi phạm phụ thuộc của R4/R7 vào khối R2. (d) đặt R2 trước R3 → vi phạm R3 → R2. Chỉ (c) R1 → R3 → R2 → R5 → R6 → R4 → R7 thỏa mọi ràng buộc.",
     "kw_stem": [
       "test execution",
-      "test manager"
+      "dependencies"
     ],
     "kw_answer": [
       "R1; R3; R2; R5; R6; R4; R7"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_31",
@@ -1661,7 +1691,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Budget limitations"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_32",
@@ -1716,7 +1747,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "providing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_33",
@@ -1767,9 +1799,10 @@ window.ISTQB_QUESTIONS = [
       "NOT"
     ],
     "kw_answer": [
-      "tests"
+      "find"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_34",
@@ -1824,7 +1857,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "50, 51, 55, 56, 60, 61"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_35",
@@ -1878,7 +1912,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "work-process flows"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_36",
@@ -1932,7 +1967,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "entry criteria"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_37",
@@ -1984,9 +2020,10 @@ window.ISTQB_QUESTIONS = [
       "system testing"
     ],
     "kw_answer": [
-      "Test cases"
+      "design specifications"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_38",
@@ -2040,7 +2077,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Scribe"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_01_39",
@@ -2093,7 +2131,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Testing reduces"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_01",
@@ -2144,9 +2183,10 @@ window.ISTQB_QUESTIONS = [
       "test case"
     ],
     "kw_answer": [
-      "postconditions"
+      "test conditions"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_02",
@@ -2197,9 +2237,10 @@ window.ISTQB_QUESTIONS = [
       "PRODUCT risk"
     ],
     "kw_answer": [
-      "expected security"
+      "system architecture"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_03",
@@ -2255,7 +2296,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "TC4 – TC3"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_04",
@@ -2309,9 +2351,10 @@ window.ISTQB_QUESTIONS = [
       "exit criteria"
     ],
     "kw_answer": [
-      "3, 5"
+      "3, 5, 6"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_05",
@@ -2365,7 +2408,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "test case"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_06",
@@ -2418,9 +2462,10 @@ window.ISTQB_QUESTIONS = [
       "LEAST"
     ],
     "kw_answer": [
-      "module"
+      "network module"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_07",
@@ -2474,7 +2519,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "fix"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_08",
@@ -2527,7 +2573,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "proportion"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_09",
@@ -2578,9 +2625,10 @@ window.ISTQB_QUESTIONS = [
       "error guessing"
     ],
     "kw_answer": [
-      "defects found"
+      "typical mistakes"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_10",
@@ -2631,9 +2679,10 @@ window.ISTQB_QUESTIONS = [
       "exploratory testing"
     ],
     "kw_answer": [
-      "testers dynamically"
+      "test item"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_11",
@@ -2689,7 +2738,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "A – 2, B – 3, C – 4, D – 1"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_12",
@@ -2742,7 +2792,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "radio volume"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_13",
@@ -2798,7 +2849,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "HIGH → CHARGE → TRICKLE"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_14",
@@ -2850,9 +2902,10 @@ window.ISTQB_QUESTIONS = [
       "approaches"
     ],
     "kw_answer": [
-      "several past"
+      "costs recorded"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_15",
@@ -2906,7 +2959,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "cause location"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_16",
@@ -2958,9 +3012,10 @@ window.ISTQB_QUESTIONS = [
       "review"
     ],
     "kw_answer": [
-      "reviews"
+      "Manager"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_17",
@@ -3011,9 +3066,10 @@ window.ISTQB_QUESTIONS = [
       "static testing"
     ],
     "kw_answer": [
-      "dynamic testing"
+      "find coding"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_18",
@@ -3065,9 +3121,10 @@ window.ISTQB_QUESTIONS = [
       "case"
     ],
     "kw_answer": [
-      "error"
+      "defined basic"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_19",
@@ -3123,7 +3180,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "True – 1, 4; False – 2, 3"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_20",
@@ -3179,7 +3237,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "4, 5; White"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_21",
@@ -3234,7 +3293,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "6–15, 9–11"
     ],
-    "kw_unique": false
+    "kw_unique": false,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_22",
@@ -3286,9 +3346,10 @@ window.ISTQB_QUESTIONS = [
       "testing"
     ],
     "kw_answer": [
-      "tester"
+      "specifications contain"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_23",
@@ -3343,7 +3404,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "10°C, 16°C, 19°C, 22°C, 23°C"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_24",
@@ -3397,7 +3459,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "To find defects and failures"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_25",
@@ -3448,9 +3511,10 @@ window.ISTQB_QUESTIONS = [
       "test manager"
     ],
     "kw_answer": [
-      "testing"
+      "summary reports"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_26",
@@ -3504,7 +3568,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "ability"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_27",
@@ -3558,7 +3623,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "perform functional"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_28",
@@ -3611,7 +3677,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Defects cluster together"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_29",
@@ -3667,7 +3734,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "666, 999, 2222, 5555, 6666"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_30",
@@ -3722,7 +3790,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "DT2, DT4"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_31",
@@ -3771,12 +3840,14 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Ba dấu hiệu đều trỏ về INTEGRATION TESTING: test basis điển hình là đặc tả giao diện (interface/API specifications); mục tiêu tập trung vào tìm failure trong GIAO TIẾP/tương tác giữa các component hoặc hệ thống; và ở mức này thường kết hợp cả kiểm thử chức năng lẫn cấu trúc (ví dụ độ phủ giao diện) ⇒ (b). (a) component testing dựa trên thiết kế chi tiết/mã của từng đơn vị riêng lẻ. (c) system testing dựa trên yêu cầu hệ thống, nhìn hành vi end-to-end của cả hệ thống. (d) acceptance testing dựa trên nhu cầu người dùng/nghiệp vụ để ra quyết định chấp nhận.",
     "kw_stem": [
       "testing",
-      "performed"
+      "performed",
+      "attributes"
     ],
     "kw_answer": [
       "Integration testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_32",
@@ -3832,7 +3903,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "3, 5, 6"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_33",
@@ -3886,7 +3958,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "review initiation"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_34",
@@ -3942,7 +4015,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Walkthrough"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_35",
@@ -3993,9 +4067,10 @@ window.ISTQB_QUESTIONS = [
       "risk level"
     ],
     "kw_answer": [
-      "impact"
+      "expected impact"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_36",
@@ -4051,7 +4126,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "1 – B, 2 – A, 3 – D, 4 – C"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_37",
@@ -4102,9 +4178,10 @@ window.ISTQB_QUESTIONS = [
       "pilot project"
     ],
     "kw_answer": [
-      "processes"
+      "tool fits"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_38",
@@ -4160,7 +4237,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "2"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_39",
@@ -4213,7 +4291,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "quality assurance"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_40",
@@ -4266,7 +4345,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "CI/CD"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_41",
@@ -4318,9 +4398,10 @@ window.ISTQB_QUESTIONS = [
       "development"
     ],
     "kw_answer": [
-      "developer writes"
+      "automated component"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_42",
@@ -4373,7 +4454,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "necessary knowledge"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_02_43",
@@ -4426,7 +4508,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Card, Conversation, Confirmation"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_01",
@@ -4480,7 +4563,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Designing test data"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_02",
@@ -4534,7 +4618,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "non-functional test during the integration"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_03",
@@ -4585,7 +4670,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "regression testing during maintenance"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_04",
@@ -4638,7 +4724,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Adequate time to prepare"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_05",
@@ -4692,7 +4779,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "involve execution"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_06",
@@ -4746,7 +4834,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "customer session"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_07",
@@ -4800,7 +4889,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "reasonable cost"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_08",
@@ -4850,12 +4940,14 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Hãy xem xét bảng quyết định cho một phần của hệ thống đặt vé máy bay trực tuyến cho phép những khách hàng thường xuyên đổi điểm để nhận phần thưởng du lịch (xem hình). Giả sử có hai phân vùng tương đương cho điều kiện trong đó “Tài khoản/mật khẩu ổn” không đúng (tài khoản không hợp lệ; tài khoản hợp lệ nhưng mật khẩu không hợp lệ) và chỉ có một phân vùng đúng. Nếu bạn muốn thiết kế các bài kiểm tra để bao gồm các phân vùng tương đương cho “Tài khoản/mật khẩu được” và cả phần này của bảng quyết định, thì số lượng bài kiểm tra tối thiểu cần có là bao nhiêu?",
     "explanation_vi": "Bảng quyết định có 3 cột: cột 1 (Account/password okay = N) → không hiển thị lịch sử bay, không cho đổi thưởng; cột 2 (Y, điểm không đủ) → hiển thị lịch sử, không cho đổi; cột 3 (Y, đủ điểm) → hiển thị và cho đổi. Bình thường mỗi cột cần tối thiểu 1 test = 3 test. Nhưng điều kiện “Account/password okay = N” của cột 1 lại gồm HAI phân vùng tương đương: (i) tài khoản không hợp lệ; (ii) tài khoản hợp lệ nhưng mật khẩu sai — nên cột 1 cần 2 test để phủ đủ phân vùng. Tổng tối thiểu = 2 + 1 + 1 = 4 ⇒ (c).",
     "kw_stem": [
-      "decision table"
+      "decision table",
+      "Consider"
     ],
     "kw_answer": [
       "4"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_09",
@@ -4909,7 +5001,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Portability test"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_10",
@@ -4962,7 +5055,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Black-box"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_11",
@@ -5018,7 +5112,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Contradiction"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_12",
@@ -5072,7 +5167,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Approach of testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_13",
@@ -5126,7 +5222,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "0.2, 0.9, 29.5"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_14",
@@ -5180,7 +5277,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "3 = integration"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_15",
@@ -5233,7 +5331,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "tested similar"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_16",
@@ -5288,7 +5387,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "1D, 2B, 3A, 4C"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_17",
@@ -5342,7 +5442,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Attention to detail"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_18",
@@ -5396,7 +5497,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Checklist-based"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_19",
@@ -5449,7 +5551,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "0.4, 0.5, 25.0, 25.1"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_20",
@@ -5503,7 +5606,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Change-related tests"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_21",
@@ -5557,7 +5661,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Testing shows"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_22",
@@ -5609,9 +5714,10 @@ window.ISTQB_QUESTIONS = [
       "situation"
     ],
     "kw_answer": [
-      "design defects"
+      "fundamental design"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_23",
@@ -5661,12 +5767,14 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Hãy xem xét sơ đồ chuyển đổi trạng thái cho một máy bơm xăng không cần thẻ tín dụng, chỉ có trong hình. Giả sử rằng bạn muốn phát triển số lượng kiểm thử tối thiểu để bao gồm mỗi quá trình chuyển đổi trong sơ đồ, mỗi kiểm thử phải bắt đầu ở trạng thái bắt đầu (Đang chờ khách hàng) và mỗi kiểm thử kết thúc khi quá trình chuyển đổi đến trạng thái bắt đầu. Bạn cần bao nhiêu bài kiểm tra?",
     "explanation_vi": "Sơ đồ có 7 chuyển trạng thái: (T1) thẻ không hợp lệ — vòng tự quay về Waiting for customer; (T2) thẻ hợp lệ → Waiting for fuel type; (T3) hủy/timeout từ Waiting for fuel type → về đầu; (T4) bấm chọn loại xăng → Waiting for pumping; (T5) hủy/timeout từ Waiting for pumping → về đầu; (T6) khách bơm → Pumping; (T7) bơm xong/in hóa đơn → về đầu. Mỗi test phải xuất phát từ trạng thái đầu và KẾT THÚC ngay khi một chuyển đưa về trạng thái đầu, nên: Test 1 = T1; Test 2 = T2→T3; Test 3 = T2→T4→T5; Test 4 = T2→T4→T6→T7. Bốn test phủ đủ 7/7 chuyển ⇒ (a). Đáp án (b) 7 là số CHUYỂN, không phải số test; (c) 1 test không thể vì mỗi lần chạm trạng thái đầu là test phải dừng.",
     "kw_stem": [
-      "state transition diagram"
+      "state transition diagram",
+      "Consider"
     ],
     "kw_answer": [
       "4"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_24",
@@ -5720,7 +5828,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "C, D —"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_25",
@@ -5773,7 +5882,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "development productivity"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_26",
@@ -5827,7 +5937,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "0.0, 20.0, 60.0"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_27",
@@ -5883,7 +5994,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Configuration management"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_28",
@@ -5936,7 +6048,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "various stakeholders"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_29",
@@ -5989,7 +6102,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Facilitator"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_30",
@@ -6042,7 +6156,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Test case status"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_31",
@@ -6096,7 +6211,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Primarily an"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_32",
@@ -6149,7 +6265,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "The defect"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_33",
@@ -6203,7 +6320,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Challenging stakeholder"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_34",
@@ -6256,7 +6374,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Decision testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_35",
@@ -6309,7 +6428,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Decision testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_36",
@@ -6363,7 +6483,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Test management tool"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_37",
@@ -6419,7 +6540,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "01.001, 01.002, 01.004, 01.003"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_38",
@@ -6473,7 +6595,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "component integration testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_39",
@@ -6527,7 +6650,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Ready (entry"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_40",
@@ -6581,7 +6705,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Requirements-based prioritization"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_41",
@@ -6633,9 +6758,10 @@ window.ISTQB_QUESTIONS = [
       "techniques"
     ],
     "kw_answer": [
-      "estimation technique"
+      "consensus-based estimation"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_03_42",
@@ -6689,7 +6815,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "guarantee 100"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_01",
@@ -6744,7 +6871,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "a, b and e"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_02",
@@ -6795,9 +6923,10 @@ window.ISTQB_QUESTIONS = [
       "NOT"
     ],
     "kw_answer": [
-      "defect"
+      "reliability measures"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_03",
@@ -6850,7 +6979,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "list"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_04",
@@ -6904,7 +7034,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Equivalence partitioning"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_05",
@@ -6960,7 +7091,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "2, Decision coverage = 2"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_06",
@@ -7013,7 +7145,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "locations"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_07",
@@ -7064,9 +7197,10 @@ window.ISTQB_QUESTIONS = [
       "defect"
     ],
     "kw_answer": [
-      "code"
+      "tight deadline"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_08",
@@ -7119,7 +7253,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "quality assurance"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_09",
@@ -7173,7 +7308,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "A – Error, B – Fault"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_10",
@@ -7223,12 +7359,14 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Kiểm tra đoạn mã giả trong hình (một if lồng nhau để xử lý thanh toán). Cần ít nhất bao nhiêu test case (ca kiểm thử) để đạt được phạm vi quyết định đầy đủ?",
     "explanation_vi": "Mã có hai quyết định lồng nhau: D1 — thanh toán bằng tiền mặt? (2 kết cục); D2 — là Việt Nam Đồng? (2 kết cục, chỉ đạt tới được khi D1 = true). Để phủ decision coverage: cần D2 = true và D2 = false → 2 test đều phải có D1 = true (tiền mặt-VND: “Accept”; tiền mặt-ngoại tệ: “Exchange”); cộng thêm 1 test D1 = false (thanh toán thẻ: “Pay by Credit Card”). Không thể ít hơn vì hai kết cục của D2 buộc phải nằm ở hai test khác nhau và cả hai đều chưa phủ được D1 = false. Tối thiểu = 3 ⇒ (b).",
     "kw_stem": [
-      "decision coverage"
+      "decision coverage",
+      "payment"
     ],
     "kw_answer": [
       "3"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_11",
@@ -7279,9 +7417,10 @@ window.ISTQB_QUESTIONS = [
       "NOT"
     ],
     "kw_answer": [
-      "anticipated defects"
+      "testers anticipated"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_12",
@@ -7333,9 +7472,10 @@ window.ISTQB_QUESTIONS = [
       "independence"
     ],
     "kw_answer": [
-      "software"
+      "wrote"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_13",
@@ -7388,7 +7528,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "customer discount"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_14",
@@ -7441,7 +7582,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "formal reviews"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_15",
@@ -7494,7 +7636,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Greater consistency"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_16",
@@ -7548,7 +7691,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Coverage measurement tools"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_17",
@@ -7601,7 +7745,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "delivered code"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_18",
@@ -7654,7 +7799,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Configuration management tools"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_19",
@@ -7708,7 +7854,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "re-tested"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_20",
@@ -7761,7 +7908,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "improper attitude"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_21",
@@ -7817,7 +7965,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "A and C are true; B is false"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_22",
@@ -7873,7 +8022,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "0 – 100 – 2000 – 6000"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_23",
@@ -7926,7 +8076,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "test planning"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_24",
@@ -7980,7 +8131,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "designing solutions"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_25",
@@ -8034,7 +8186,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "organization"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_26",
@@ -8088,7 +8241,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Component testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_27",
@@ -8142,7 +8296,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Estimating"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_28",
@@ -8192,12 +8347,14 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Hãy xem xét mã giả trong hình (ba câu lệnh if độc lập liên tiếp: Thời gian < 12 → “sáng”; Thời gian > 12 → “chiều”; Thời gian = 12 → “trưa”). Cần bao nhiêu test case (ca kiểm thử) để đạt được độ bao phủ quyết định 100%?",
     "explanation_vi": "Mã có BA quyết định ĐỘC LẬP, tuần tự (không else): D1: Time < 12; D2: Time > 12; D3: Time = 12. Ba điều kiện này loại trừ lẫn nhau — với một giá trị Time bất kỳ, đúng MỘT quyết định nhận true và hai quyết định kia nhận false. Muốn D1 = true cần một test Time < 12 (vd 11); muốn D2 = true cần một test Time > 12 (vd 13); muốn D3 = true cần một test Time = 12 — ba kết cục true bắt buộc nằm ở BA test khác nhau. Với đúng 3 test đó, mỗi quyết định cũng đã nhận đủ kết cục false từ hai test còn lại → 100% decision coverage với tối thiểu 3 test ⇒ (c).",
     "kw_stem": [
-      "decision coverage"
+      "decision coverage",
+      "three"
     ],
     "kw_answer": [
       "3"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_29",
@@ -8252,7 +8409,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "3 test cases"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_30",
@@ -8307,7 +8465,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "(i) and (ii)"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_31",
@@ -8361,7 +8520,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "assessing user"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_32",
@@ -8415,7 +8575,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Technical review"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_33",
@@ -8468,7 +8629,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "regression testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_34",
@@ -8521,7 +8683,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "risk assessment"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_35",
@@ -8570,12 +8733,14 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Đây là kỹ thuật ƯỚC LƯỢNG DỰA TRÊN TỶ SỐ (estimation based on ratios) — một kỹ thuật dựa trên số đo (metrics-based): lấy tỷ số chuẩn thu thập từ các dự án TƯƠNG TỰ trong nội bộ tổ chức (ở đây tỷ lệ công sức phát triển : kiểm thử = 3:2), rồi áp vào con số của dự án hiện tại: 600 × 2/3 = 400 person-days ⇒ (c). (a) extrapolation ngoại suy từ số đo của CHÍNH dự án hiện tại (các iteration đầu). (b) Wideband Delphi dựa trên đồng thuận chuyên gia, không dùng tỷ số lịch sử. (d) three-point dùng ba ước lượng lạc quan/khả dĩ/bi quan với công thức (a + 4m + b)/6.",
     "kw_stem": [
       "project",
-      "technique"
+      "technique",
+      "estimates"
     ],
     "kw_answer": [
       "Estimation based on ratios"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_36",
@@ -8629,7 +8794,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Extrapolation"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_04_37",
@@ -8683,7 +8849,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "communicate defects"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_01",
@@ -8734,9 +8901,10 @@ window.ISTQB_QUESTIONS = [
       "absence-of-errors"
     ],
     "kw_answer": [
-      "testing found"
+      "system certainly"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_02",
@@ -8790,7 +8958,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "developers' interpretation"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_03",
@@ -8843,7 +9012,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "procedure specification specifies"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_04",
@@ -8897,7 +9067,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Test planning – Test monitoring and control – Test analysis – Test design – Test implementation – Test execution – Test completion"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_05",
@@ -8951,7 +9122,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Reduced testing cost and time"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_06",
@@ -9007,7 +9179,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "1, 4, 3, 5, 2, 7, 9, 10, 6, 8"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_07",
@@ -9060,7 +9233,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Inspection"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_08",
@@ -9113,7 +9287,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "functional as"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_09",
@@ -9167,7 +9342,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "A"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_10",
@@ -9220,7 +9396,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "C"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_11",
@@ -9273,7 +9450,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "test automation"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_12",
@@ -9327,7 +9505,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Regulation acceptance"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_13",
@@ -9381,7 +9560,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Plan"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_14",
@@ -9434,7 +9614,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "specification-based techniques"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_15",
@@ -9488,9 +9669,10 @@ window.ISTQB_QUESTIONS = [
       "figure"
     ],
     "kw_answer": [
-      "A, C"
+      "true; B"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_16",
@@ -9544,7 +9726,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "delays"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_17",
@@ -9597,7 +9780,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "software requirements"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_18",
@@ -9648,9 +9832,10 @@ window.ISTQB_QUESTIONS = [
       "reviews"
     ],
     "kw_answer": [
-      "review"
+      "cost savings"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_19",
@@ -9702,9 +9887,10 @@ window.ISTQB_QUESTIONS = [
       "information"
     ],
     "kw_answer": [
-      "testing"
+      "increased quality"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_20",
@@ -9758,7 +9944,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "continuing testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_21",
@@ -9809,9 +9996,10 @@ window.ISTQB_QUESTIONS = [
       "configuration management"
     ],
     "kw_answer": [
-      "item"
+      "tested item"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_22",
@@ -9866,7 +10054,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "B"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_23",
@@ -9916,12 +10105,14 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Mã chương trình trong hình được cung cấp (khối IF Age > 18 chứa IFGiới tính = \"Nam\" ... ELSE ..., theo sau là một Quốc gia IF = \"Việt Nam\" ... ELSE ...). Bạn cần bao nhiêu test case (ca kiểm thử) để bao phủ 100% câu lệnh?",
     "explanation_vi": "Các câu lệnh cần phủ: CustomerPotential := 1.000 (cần Age > 18); ProductSet := \"Technique\" (cần Age > 18 VÀ Male); ProductSet := \"Clothes\" (cần Age > 18 VÀ không Male); International := \"No\" (cần Country = Vietnam); International := \"Yes\" (cần Country ≠ Vietnam). Hai lệnh gán ProductSet loại trừ nhau nên tối thiểu phải 2 test; và 2 test là ĐỦ, ví dụ: T1 (Age 25, Male, Vietnam) phủ CustomerPotential + \"Technique\" + \"No\"; T2 (Age 30, Female, Nhật) phủ \"Clothes\" + \"Yes\" ⇒ (b). Lưu ý: 100% STATEMENT không đòi Age ≤ 18 (nhánh false của IF không chứa câu lệnh) — đó là điểm khác với decision coverage (Câu 35 – Đề 4 dùng đoạn mã tương tự cần 3 test cho decision).",
     "kw_stem": [
-      "statement coverage"
+      "statement coverage",
+      "block"
     ],
     "kw_answer": [
       "2"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_24",
@@ -9976,7 +10167,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "TC1 – £23 total charge including buggy hire; TC2 – £16 total charge but no buggy allowed"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_25",
@@ -10027,9 +10219,10 @@ window.ISTQB_QUESTIONS = [
       "impact"
     ],
     "kw_answer": [
-      "required"
+      "rework required"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_26",
@@ -10083,7 +10276,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "17, 18, 19, 29, 30, 31"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_27",
@@ -10137,7 +10331,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "test execution"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_28",
@@ -10190,7 +10385,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "coding standards"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_29",
@@ -10244,7 +10440,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "equivalence partitions"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_30",
@@ -10296,9 +10493,10 @@ window.ISTQB_QUESTIONS = [
       "product risk"
     ],
     "kw_answer": [
-      "testing"
+      "prioritization"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_31",
@@ -10351,7 +10549,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "exit criteria"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_32",
@@ -10405,7 +10604,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "test object"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_05_33",
@@ -10459,7 +10659,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "test case"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_01",
@@ -10513,7 +10714,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "I and IV"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_02",
@@ -10567,7 +10769,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Four equivalence partitions"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_03",
@@ -10621,7 +10824,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "valid equivalence"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_04",
@@ -10675,7 +10879,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "test execution"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_05",
@@ -10729,7 +10934,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "confirmation testing, structural"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_06",
@@ -10783,7 +10989,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "1 – a, 2 – a, 3 – a, 4 – b"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_07",
@@ -10834,9 +11041,10 @@ window.ISTQB_QUESTIONS = [
       "NOT"
     ],
     "kw_answer": [
-      "100"
+      "100% decision"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_08",
@@ -10890,7 +11098,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "tester competence"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_09",
@@ -10944,7 +11153,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Maintenance testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_10",
@@ -10998,7 +11208,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "systems"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_11",
@@ -11052,7 +11263,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "reviewing documents"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_12",
@@ -11106,7 +11318,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "processes, training"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_13",
@@ -11157,9 +11370,10 @@ window.ISTQB_QUESTIONS = [
       "NOT"
     ],
     "kw_answer": [
-      "associated phase"
+      "model demonstrates"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_14",
@@ -11210,9 +11424,10 @@ window.ISTQB_QUESTIONS = [
       "test manager"
     ],
     "kw_answer": [
-      "test data"
+      "organizational factors"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_15",
@@ -11268,7 +11483,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "and D"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_16",
@@ -11320,9 +11536,10 @@ window.ISTQB_QUESTIONS = [
       "review"
     ],
     "kw_answer": [
-      "Scribe"
+      "individual review"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_17",
@@ -11375,7 +11592,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "file"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_18",
@@ -11428,7 +11646,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Illustrating"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_19",
@@ -11481,7 +11700,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "static testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_20",
@@ -11532,9 +11752,10 @@ window.ISTQB_QUESTIONS = [
       "test manager"
     ],
     "kw_answer": [
-      "poor product"
+      "product characteristics"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_21",
@@ -11587,7 +11808,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "user community"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_22",
@@ -11638,9 +11860,10 @@ window.ISTQB_QUESTIONS = [
       "functional testing"
     ],
     "kw_answer": [
-      "concerned"
+      "primarily concerned"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_23",
@@ -11694,7 +11917,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "The Waterfall model"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_24",
@@ -11750,7 +11974,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "2-a, 4-a, 5-b, 6-c, 1-d, 3-d"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_25",
@@ -11806,7 +12031,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "a-2; b-4; c-3; d-1"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_26",
@@ -11858,9 +12084,10 @@ window.ISTQB_QUESTIONS = [
       "failure"
     ],
     "kw_answer": [
-      "testing checks"
+      "confirmation testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_27",
@@ -11913,7 +12140,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "quality control"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_28",
@@ -11965,9 +12193,10 @@ window.ISTQB_QUESTIONS = [
       "lifecycle"
     ],
     "kw_answer": [
-      "development activity"
+      "test analysis"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_29",
@@ -12018,9 +12247,10 @@ window.ISTQB_QUESTIONS = [
       "RETIRE"
     ],
     "kw_answer": [
-      "data migration"
+      "migration"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_06_30",
@@ -12072,9 +12302,10 @@ window.ISTQB_QUESTIONS = [
       "static testing"
     ],
     "kw_answer": [
-      "Defects"
+      "unreachable code"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_01",
@@ -12130,7 +12361,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "A"
     ],
-    "kw_unique": false
+    "kw_unique": false,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_02",
@@ -12185,7 +12417,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "(i) = S1 – S2 – S3 – S4 – S2 and (ii) = S4 – S2 – S4 – S4 – S4"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_03",
@@ -12241,7 +12474,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "‘Off’ from ‘Display Channel 1’"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_04",
@@ -12295,7 +12529,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Independent testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_05",
@@ -12350,7 +12585,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "23-year-old"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_06",
@@ -12404,9 +12640,10 @@ window.ISTQB_QUESTIONS = [
       "test basis"
     ],
     "kw_answer": [
-      "1, 3"
+      "4; White"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_07",
@@ -12460,7 +12697,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "interfaces correctly"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_08",
@@ -12511,9 +12749,10 @@ window.ISTQB_QUESTIONS = [
       "test case"
     ],
     "kw_answer": [
-      "postconditions"
+      "test conditions"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_09",
@@ -12568,7 +12807,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Business and"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_10",
@@ -12618,12 +12858,14 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Hãy xem xét đoạn mã trong hình: một if có điều kiện phức hợp (nhiệt độ < 0 hoặc nhiệt độ > 100) có nhánh thực chứa cảnh báo(\"DANGER\") và một if lồng nhau (tốc độ > 100 và tải <= 50) với câu lệnh speed = 50; nhánh khác chứa check = false. Cần bao nhiêu test case (ca kiểm thử) để đạt được mức độ bao phủ 100% câu lệnh?",
     "explanation_vi": "Các câu lệnh cần phủ: alert(\"DANGER\") — cần D1 (nhiệt độ ngoài [0,100]) đúng; speed = 50 — cần D1 đúng VÀ D2 (speed > 100 and load ≤ 50) đúng; check = false — cần D1 sai. Test 1: temperature = −5, speed = 120, load = 30 → vào nhánh true của D1 và true của D2 → phủ alert + speed = 50. Test 2: temperature = 50 → nhánh else → phủ check = false. Hai test phủ đủ mọi câu lệnh; không thể 1 test vì alert/speed=50 và check=false nằm trên hai nhánh loại trừ nhau ⇒ (b). (Nếu hỏi decision coverage thì cần 3 test — thêm trường hợp D1 đúng nhưng D2 sai.)",
     "kw_stem": [
-      "statement coverage"
+      "statement coverage",
+      "compound"
     ],
     "kw_answer": [
       "2"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_11",
@@ -12677,7 +12919,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "22, 23, 24"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_12",
@@ -12728,9 +12971,10 @@ window.ISTQB_QUESTIONS = [
       "test environment"
     ],
     "kw_answer": [
-      "Test implementation"
+      "implementation and"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_13",
@@ -12786,7 +13030,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "a, c and e"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_14",
@@ -12839,7 +13084,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Test planning and control"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_15",
@@ -12891,9 +13137,10 @@ window.ISTQB_QUESTIONS = [
       "principles"
     ],
     "kw_answer": [
-      "possible"
+      "output combinations"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_16",
@@ -12948,7 +13195,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "ii and iii"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_17",
@@ -13000,9 +13248,10 @@ window.ISTQB_QUESTIONS = [
       "case"
     ],
     "kw_answer": [
-      "error"
+      "including basic"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_18",
@@ -13058,7 +13307,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Event D from S4"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_19",
@@ -13109,9 +13359,10 @@ window.ISTQB_QUESTIONS = [
       "maintenance testing"
     ],
     "kw_answer": [
-      "field"
+      "operating system"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_20",
@@ -13162,12 +13413,14 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Soi các trường ĐÃ CÓ: “What occurred” chính là ACTUAL RESULTS và “What should have occurred” chính là EXPECTED RESULTS — nên (c) và (d) bị loại vì trùng lặp. Giữa hai trường còn thiếu, SEVERITY (mức độ nghiêm trọng — TÁC ĐỘNG của defect lên hệ thống/nghiệp vụ)\n\nbổ sung chiều thông tin mà PRIORITY (mức khẩn của việc sửa) chưa phản ánh: đội sprint đang chọn lọc defect để sửa và re-test cần biết cả tác động lẫn độ khẩn để quyết định đúng ⇒ (a). Test Script Id (b) hữu ích nhưng ít quan trọng hơn — các bước tái hiện đã có trong “What occurred” đủ để kiểm tra lại defect.",
     "kw_stem": [
       "defect report",
-      "priority"
+      "priority",
+      "Agile"
     ],
     "kw_answer": [
       "Severity"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_21",
@@ -13223,7 +13476,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "36, Q"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_22",
@@ -13276,7 +13530,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "developers locate"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_23",
@@ -13330,7 +13585,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "5800, 28000, 32000"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_24",
@@ -13386,7 +13642,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "to pay in cash, no"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_25",
@@ -13440,7 +13697,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "assess whether"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_26",
@@ -13495,7 +13753,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "2 is invalid"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_27",
@@ -13551,7 +13810,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "c and e"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_28",
@@ -13606,7 +13866,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "iv are true"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_29",
@@ -13662,7 +13923,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "benefits; b"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_30",
@@ -13716,9 +13978,10 @@ window.ISTQB_QUESTIONS = [
       "moderator"
     ],
     "kw_answer": [
-      "are true"
+      "true; ii"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_31",
@@ -13772,7 +14035,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "A walkthrough review type and a perspective-based review technique"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_32",
@@ -13825,7 +14089,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "uncovering issues"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_33",
@@ -13879,7 +14144,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "checklist-based testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_34",
@@ -13933,7 +14199,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Exploratory testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_35",
@@ -13984,9 +14251,10 @@ window.ISTQB_QUESTIONS = [
       "checklist-based testing"
     ],
     "kw_answer": [
-      "defect"
+      "updated regularly"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_36",
@@ -14038,9 +14306,10 @@ window.ISTQB_QUESTIONS = [
       "project"
     ],
     "kw_answer": [
-      "project constraints"
+      "technical factors"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_07_37",
@@ -14093,7 +14362,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "product backlog"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_08_01",
@@ -14146,7 +14416,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "executed"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_08_02",
@@ -14200,7 +14471,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Bring the two mindsets together"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_08_03",
@@ -14253,7 +14525,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "I, II and IV"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_08_04",
@@ -14307,7 +14580,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "b and d"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_08_05",
@@ -14361,7 +14635,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "a, b and d"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_08_06",
@@ -14414,7 +14689,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Load testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_08_07",
@@ -14467,7 +14743,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "code technically"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_08_08",
@@ -14523,7 +14800,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "3"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_08_09",
@@ -14571,13 +14849,14 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Công ty của bạn đang phát triển một hệ thống với các quy tắc kinh doanh phức tạp và nhiều nhánh trong cấu trúc các thành phần mã của nó. Bạn cần chọn MỘT kỹ thuật hộp đen và MỘT kỹ thuật hộp trắng để thiết kế ca kiểm thử. Điều nào sau đây mang lại sự lựa chọn TỐT NHẤT?",
     "explanation_vi": "Ánh xạ nhu cầu với kỹ thuật: “QUY TẮC NGHIỆP VỤ PHỨC TẠP” (tổ hợp nhiều điều kiện → hành động) là địa bàn sở trường của DECISION TABLE TESTING — black-box; “NHIỀU NHÁNH trong cấu trúc mã” đòi hỏi phủ các kết cục rẽ nhánh — DECISION/BRANCH TESTING — white-box. Cặp (c) đáp ứng đúng cả hai vế, mỗi vế một nhóm kỹ thuật ⇒ (c). Soi các phương án khác: (a) exploratory là EXPERIENCE-BASED chứ không phải black-box, và statement testing yếu hơn decision testing với mã nhiều nhánh; (b) EP là black-box hợp lệ nhưng không chuyên trị “quy tắc nghiệp vụ phức tạp” bằng decision table; (d) gồm HAI kỹ thuật black-box (BVA + decision table) — thiếu hẳn kỹ thuật white-box theo yêu cầu. (Đáp án in trong bộ đề gốc là (d) — sai vì lý do trên.)",
     "kw_stem": [
-      "test case",
-      "black-box"
+      "black-box",
+      "white-box"
     ],
     "kw_answer": [
       "testing and decision"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_08_10",
@@ -14630,7 +14909,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "0, 1, 60"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_08_11",
@@ -14686,7 +14966,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "45"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_08_12",
@@ -14740,7 +15021,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "1 – 2 – 6 – 7 – 4 – 5 – 3"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_08_13",
@@ -14793,7 +15075,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "testing approach"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_08_14",
@@ -14845,9 +15128,10 @@ window.ISTQB_QUESTIONS = [
       "technique"
     ],
     "kw_answer": [
-      "technique"
+      "test technique"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_08_15",
@@ -14901,7 +15185,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Acceptance test-driven"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_08_16",
@@ -14953,9 +15238,10 @@ window.ISTQB_QUESTIONS = [
       "test suite"
     ],
     "kw_answer": [
-      "unit tests"
+      "isolated unit"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_08_17",
@@ -15008,7 +15294,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Definition of Done"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_08_18",
@@ -15062,7 +15349,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "R2"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_08_19",
@@ -15115,7 +15403,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "10 person-days"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_01",
@@ -15169,7 +15458,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Exploratory testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_02",
@@ -15222,7 +15512,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Experience-based testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_03",
@@ -15275,7 +15566,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Test case identifier"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_04",
@@ -15329,7 +15621,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "observations"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_05",
@@ -15383,7 +15676,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "web browser"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_06",
@@ -15434,9 +15728,10 @@ window.ISTQB_QUESTIONS = [
       "NOT"
     ],
     "kw_answer": [
-      "module"
+      "program module"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_07",
@@ -15488,9 +15783,10 @@ window.ISTQB_QUESTIONS = [
       "BRANCH coverage"
     ],
     "kw_answer": [
-      "partial levels"
+      "direct relationship"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_08",
@@ -15544,7 +15840,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Multiple condition coverage"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_09",
@@ -15599,7 +15896,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "66%"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_10",
@@ -15655,7 +15953,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "executed tests"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_11",
@@ -15711,7 +16010,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "e, a, d, c, b"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_12",
@@ -15764,7 +16064,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "quality requirements"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_13",
@@ -15816,9 +16117,10 @@ window.ISTQB_QUESTIONS = [
       "goal"
     ],
     "kw_answer": [
-      "testers"
+      "software testers"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_14",
@@ -15869,9 +16171,10 @@ window.ISTQB_QUESTIONS = [
       "test automation"
     ],
     "kw_answer": [
-      "testers create"
+      "test script"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_15",
@@ -15923,9 +16226,10 @@ window.ISTQB_QUESTIONS = [
       "writing"
     ],
     "kw_answer": [
-      "acceptance criteria"
+      "automated tests"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_16",
@@ -15979,7 +16283,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "shift-left"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_17",
@@ -16033,7 +16338,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "technology-facing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_18",
@@ -16085,9 +16391,10 @@ window.ISTQB_QUESTIONS = [
       "risk analysis"
     ],
     "kw_answer": [
-      "test techniques"
+      "interest calculation"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_19",
@@ -16140,7 +16447,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "regression suite"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_20",
@@ -16191,9 +16499,10 @@ window.ISTQB_QUESTIONS = [
       "PLANNING POKER"
     ],
     "kw_answer": [
-      "tester"
+      "hidden complexity"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_21",
@@ -16247,7 +16556,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "exercised"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_22",
@@ -16301,7 +16611,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "QA: 1 and 3; QC: 2 and 4"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_23",
@@ -16353,9 +16664,10 @@ window.ISTQB_QUESTIONS = [
       "solve"
     ],
     "kw_answer": [
-      "environments"
+      "test environments"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_09_24",
@@ -16406,9 +16718,10 @@ window.ISTQB_QUESTIONS = [
       "independence of testing"
     ],
     "kw_answer": [
-      "cross-testing"
+      "Introduce cross-testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_01",
@@ -16461,7 +16774,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "non-functional testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_02",
@@ -16515,7 +16829,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "testware"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_03",
@@ -16567,9 +16882,10 @@ window.ISTQB_QUESTIONS = [
       "test suite"
     ],
     "kw_answer": [
-      "branches"
+      "remain untested"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_04",
@@ -16621,9 +16937,10 @@ window.ISTQB_QUESTIONS = [
       "IMPACT ANALYSIS"
     ],
     "kw_answer": [
-      "test basis"
+      "testware"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_05",
@@ -16677,7 +16994,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "whole-team approach"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_06",
@@ -16728,9 +17046,10 @@ window.ISTQB_QUESTIONS = [
       "equivalence partitioning"
     ],
     "kw_answer": [
-      "invalid values"
+      "called invalid"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_07",
@@ -16784,7 +17103,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "implementation faults"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_08",
@@ -16838,7 +17158,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "test environment"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_09",
@@ -16892,7 +17213,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "AVOID defects"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_10",
@@ -16945,7 +17267,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "risk checklists"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_11",
@@ -16999,7 +17322,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "likelihood ×"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_12",
@@ -17052,7 +17376,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "test basis"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_13",
@@ -17103,9 +17428,10 @@ window.ISTQB_QUESTIONS = [
       "test automation"
     ],
     "kw_answer": [
-      "test execution"
+      "objective measurement"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_14",
@@ -17158,7 +17484,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Performance efficiency"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_15",
@@ -17212,7 +17539,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Agile settings"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_16",
@@ -17266,7 +17594,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "confirm"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_17",
@@ -17319,7 +17648,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "8"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_18",
@@ -17373,7 +17703,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "risk analysis"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_19",
@@ -17427,7 +17758,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "test basis"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_20",
@@ -17479,9 +17811,10 @@ window.ISTQB_QUESTIONS = [
       "group"
     ],
     "kw_answer": [
-      "testing tools"
+      "supports reviews"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_21",
@@ -17535,7 +17868,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "responsibility"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_22",
@@ -17588,7 +17922,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Test implementation"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_23",
@@ -17641,7 +17976,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "regression testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_24",
@@ -17694,7 +18030,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "0-switch coverage"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_25",
@@ -17746,9 +18083,10 @@ window.ISTQB_QUESTIONS = [
       "test case"
     ],
     "kw_answer": [
-      "case"
+      "combining several"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_26",
@@ -17800,9 +18138,10 @@ window.ISTQB_QUESTIONS = [
       "pairs"
     ],
     "kw_answer": [
-      "testing role"
+      "management role"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_27",
@@ -17854,9 +18193,10 @@ window.ISTQB_QUESTIONS = [
       "product risk"
     ],
     "kw_answer": [
-      "testing"
+      "priority"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_28",
@@ -17910,7 +18250,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "stakeholder"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_29",
@@ -17962,9 +18303,10 @@ window.ISTQB_QUESTIONS = [
       "ATDD"
     ],
     "kw_answer": [
-      "acceptance criteria"
+      "drive"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_30",
@@ -18012,13 +18354,14 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Điều nào sau đây TỐT NHẤT mô tả giá trị đặc biệt của kiểm thử hộp trắng (white-box) so với kiểm thử hộp đen (black-box)?",
     "explanation_vi": "Giá trị đặc thù của white-box theo v4.0: kiểm thử black-box chỉ suy dẫn test từ ĐẶC TẢ, nên những phần mã đã được hiện thực nhưng KHÔNG được đặc tả mô tả (nhánh xử lý ngầm, code thừa, hành vi bổ sung) có thể không bao giờ được thực thi; các số đo độ phủ white-box (statement, branch) phát hiện những vùng mã chưa được test đó để bổ sung test — white-box “đo được sự thiếu hụt” mà black-box không nhìn thấy ⇒ (c). (a) vi phạm nguyên tắc 1 — kiểm thử không chứng minh được sự vắng mặt của defect (chạy hết code vẫn có thể sai so với nhu cầu). (b) sai: vẫn cần đặc tả để biết KẾT QUẢ MONG ĐỢI. (d) sai: white-box áp dụng được ở mọi test level.",
     "kw_stem": [
-      "black-box testing",
-      "white-box testing"
+      "white-box testing",
+      "black-box testing"
     ],
     "kw_answer": [
       "untested code"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_31",
@@ -18069,9 +18412,10 @@ window.ISTQB_QUESTIONS = [
       "acceptance criteria"
     ],
     "kw_answer": [
-      "Given/When/Then"
+      "scenario-oriented format"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_32",
@@ -18122,9 +18466,10 @@ window.ISTQB_QUESTIONS = [
       "test pyramid"
     ],
     "kw_answer": [
-      "unit tests"
+      "fast unit"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_33",
@@ -18178,7 +18523,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Quadrant Q3"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_34",
@@ -18231,7 +18577,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "6 person-days"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_35",
@@ -18285,7 +18632,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "testware"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_36",
@@ -18336,9 +18684,10 @@ window.ISTQB_QUESTIONS = [
       "PLANNING POKER"
     ],
     "kw_answer": [
-      "tester"
+      "hidden complexity"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_37",
@@ -18392,7 +18741,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "exercised"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_38",
@@ -18446,7 +18796,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "QA: 1 and 3; QC: 2 and 4"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_39",
@@ -18498,9 +18849,10 @@ window.ISTQB_QUESTIONS = [
       "solve"
     ],
     "kw_answer": [
-      "environments"
+      "test environments"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "de_10_40",
@@ -18551,9 +18903,10 @@ window.ISTQB_QUESTIONS = [
       "independence of testing"
     ],
     "kw_answer": [
-      "cross-testing"
+      "Introduce cross-testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_1",
@@ -18605,9 +18958,10 @@ window.ISTQB_QUESTIONS = [
       "objective"
     ],
     "kw_answer": [
-      "object"
+      "test object"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_2",
@@ -18661,7 +19015,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "SDLC"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_3",
@@ -18715,7 +19070,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Tests wear out"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_4",
@@ -18770,7 +19126,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Deciding"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_5",
@@ -18824,7 +19181,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "i, iii"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_6",
@@ -18884,7 +19242,8 @@ window.ISTQB_QUESTIONS = [
       "Configure test environments",
       "Analyze the test basis"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_7",
@@ -18938,7 +19297,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "i, iii and v are important"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_8",
@@ -18989,9 +19349,10 @@ window.ISTQB_QUESTIONS = [
       "whole team approach"
     ],
     "kw_answer": [
-      "acceptance tests"
+      "suitable acceptance"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_9",
@@ -19044,7 +19405,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "sequential, incremental"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_10",
@@ -19096,9 +19458,10 @@ window.ISTQB_QUESTIONS = [
       "ATDD"
     ],
     "kw_answer": [
-      "development"
+      "drive"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_11",
@@ -19152,7 +19515,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "configuration management"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_12",
@@ -19206,7 +19570,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "retrospective"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_13",
@@ -19260,7 +19625,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "1D, 2B, 3A, 4C"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_14",
@@ -19316,7 +19682,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Only 5, 7"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_15",
@@ -19368,9 +19735,10 @@ window.ISTQB_QUESTIONS = [
       "NOT"
     ],
     "kw_answer": [
-      "defect"
+      "SDLC"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_16",
@@ -19422,9 +19790,10 @@ window.ISTQB_QUESTIONS = [
       "feedback"
     ],
     "kw_answer": [
-      "misunderstandings"
+      "requirements misunderstandings"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_17",
@@ -19473,12 +19842,14 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Xem xét các thuộc tính: • Được chỉ định cho các hướng dẫn, đánh giá kỹ thuật và kiểm tra; do đó, các đánh giá đang được thực hiện không thể là đánh giá không chính thức • Mục đích đánh giá chất lượng là một trong những mục tiêu quan trọng nhất của quá trình hướng dẫn • Việc này không được phép thực hiện trong các cuộc thanh tra và thường không được thực hiện trong các đánh giá kỹ thuật. Cần có người kiểm duyệt trong quá trình hướng dẫn và được phép thực hiện các đánh giá không chính thức • Tất cả các loại đánh giá có thể bao gồm sự chuẩn bị riêng lẻ (thậm chí cả các đánh giá không chính thức) • Tất cả các loại đánh giá đều có thể tạo ra một báo cáo đánh giá, mặc dù các đánh giá không chính thức không yêu cầu tài liệu. Do đó:\na) Không đúng\nb) Đúng\nc) Không đúng\nđ) Không đúng",
     "kw_stem": [
       "scribe",
-      "author"
+      "author",
+      "main"
     ],
     "kw_answer": [
       "Walkthrough"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_18",
@@ -19531,7 +19902,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Failures found"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_19",
@@ -19584,7 +19956,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "techniques heavily"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_20",
@@ -19637,7 +20010,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "4"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_21",
@@ -19692,7 +20066,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "50%"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_22",
@@ -19747,7 +20122,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "R8"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_23",
@@ -19802,7 +20178,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "3"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_24",
@@ -19856,7 +20233,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "defect"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_25",
@@ -19910,7 +20288,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "requirements implementation"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_26",
@@ -19961,9 +20340,10 @@ window.ISTQB_QUESTIONS = [
       "error guessing"
     ],
     "kw_answer": [
-      "defects found"
+      "typical errors"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_27",
@@ -20017,7 +20397,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Exploratory testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_28",
@@ -20070,7 +20451,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "given/when/then"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_29",
@@ -20122,9 +20504,10 @@ window.ISTQB_QUESTIONS = [
       "ATDD"
     ],
     "kw_answer": [
-      "edit"
+      "page content"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_30",
@@ -20178,7 +20561,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "risk assessment"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_31",
@@ -20236,10 +20620,11 @@ window.ISTQB_QUESTIONS = [
       "TWO"
     ],
     "kw_answer": [
-      "defect",
+      "Estimated defect",
       "Regression tests are automated"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_32",
@@ -20292,7 +20677,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "10 person-hours"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_33",
@@ -20348,7 +20734,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "TC 003"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_34",
@@ -20397,12 +20784,13 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Xem xét: • Kiểm tra khả năng sử dụng nằm trong Q3 (1 – C) • Kiểm tra thành phần nằm trong Q1 (2 – A) • Kiểm tra chức năng nằm trong Q2 (3 – B) • Kiểm tra độ tin cậy nằm trong Q4 (4 – D) Như vậy:\na) Đúng\nb) Không đúng\nc) Không đúng\nđ) Không đúng",
     "kw_stem": [
       "Functional testing",
-      "Component testing"
+      "Usability testing"
     ],
     "kw_answer": [
       "1C, 2A, 3B, 4D"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_35",
@@ -20450,13 +20838,14 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Trong quá trình phân tích rủi ro, rủi ro sau đã được xác định và đánh giá: • Rủi ro: Thời gian phản hồi quá lâu để tạo báo cáo • Khả năng xảy ra rủi ro: trung bình; tác động của rủi ro: cao • Ứng phó với rủi ro: o nhóm kiểm thử độc lập thực hiện kiểm tra hiệu suất hiệu suất trong quá trình kiểm thử hệ thống o Một mẫu người dùng cuối được chọn thực thi kiểm thử alpha và kiểm thử beta trước khi phát hành Biện pháp nào được đề xuất thực hiện để ứng phó với rủi ro được phân tích này?",
     "explanation_vi": "A) Không đúng. Chúng tôi không chấp nhận rủi ro; hành động cụ thể được đề xuất\nb) Không đúng. Không có phương án dự phòng nào được đề xuất\nc) Đúng. Các hành động được đề xuất có liên quan đến kiểm thử, là một hình thức giảm thiểu rủi ro\nđ) Không đúng. Rủi ro không được chuyển giao mà được giảm nhẹ",
     "kw_stem": [
-      "risk analysis",
-      "alpha testing"
+      "alpha testing",
+      "risk analysis"
     ],
     "kw_answer": [
       "Risk mitigation"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_36",
@@ -20510,7 +20899,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Burndown chart"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_37",
@@ -20563,7 +20953,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Configuration management"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_38",
@@ -20617,7 +21008,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Test environment and test item"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_39",
@@ -20671,7 +21063,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Test design"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_40",
@@ -20724,7 +21117,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "maintain testware"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A1",
@@ -20778,7 +21172,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Debugging"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A2",
@@ -20831,7 +21226,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "detect defects"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A3",
@@ -20884,7 +21280,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "A defect"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A4",
@@ -20940,7 +21337,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Test design"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A5",
@@ -20993,7 +21391,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "regression testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A6",
@@ -21044,9 +21443,10 @@ window.ISTQB_QUESTIONS = [
       "independence of testing"
     ],
     "kw_answer": [
-      "tester"
+      "specifications contain"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A7",
@@ -21106,7 +21506,8 @@ window.ISTQB_QUESTIONS = [
       "Static testing",
       "Test planning"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A8",
@@ -21160,7 +21561,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "i, iii are advantages"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A9",
@@ -21214,7 +21616,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Non-functional"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A10",
@@ -21267,7 +21670,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Maintenance testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A11",
@@ -21316,12 +21720,13 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Chỉ mã thực thi của bên thứ ba mới không thể được xem xét.    Như vậy:\na) Không đúng\nb) Không đúng c) Đúng\nđ) Không đúng",
     "kw_stem": [
       "acceptance criteria",
-      "SDLC"
+      "list"
     ],
     "kw_answer": [
       "iii, and"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A12",
@@ -21372,9 +21777,10 @@ window.ISTQB_QUESTIONS = [
       "static testing"
     ],
     "kw_answer": [
-      "ii, iv"
+      "ii, iv, v"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A13",
@@ -21428,7 +21834,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "several activities"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A14",
@@ -21482,7 +21889,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Deciding what is to be reviewed"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A15",
@@ -21535,7 +21943,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "10, 11, 12, 13, 14"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A16",
@@ -21589,7 +21998,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "decision outcomes"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A17",
@@ -21643,7 +22053,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Checklist-based"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A18",
@@ -21695,9 +22106,10 @@ window.ISTQB_QUESTIONS = [
       "writing"
     ],
     "kw_answer": [
-      "together"
+      "testers together"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A19",
@@ -21751,7 +22163,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Test approach"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A20",
@@ -21807,7 +22220,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "test estimate"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A21",
@@ -21860,7 +22274,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "lower test"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A22",
@@ -21912,9 +22327,10 @@ window.ISTQB_QUESTIONS = [
       "likelihood"
     ],
     "kw_answer": [
-      "say anything"
+      "cannot say"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A23",
@@ -21967,7 +22383,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "i, iv are project risks"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A24",
@@ -22021,7 +22438,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Risk assessment"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A25",
@@ -22082,7 +22500,8 @@ window.ISTQB_QUESTIONS = [
       "system testing",
       "defects found"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_a_A26",
@@ -22136,7 +22555,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Branch coverage achieved"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_1",
@@ -22190,7 +22610,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "derived work"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_2",
@@ -22244,7 +22665,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "of QC"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_3",
@@ -22297,7 +22719,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "equivalence partitioning"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_4",
@@ -22351,7 +22774,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Test design"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_5",
@@ -22405,7 +22829,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "test team"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_6",
@@ -22458,7 +22883,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "measuring project"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_7",
@@ -22512,7 +22938,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "acceptance criteria"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_8",
@@ -22564,9 +22991,10 @@ window.ISTQB_QUESTIONS = [
       "approach"
     ],
     "kw_answer": [
-      "entire project"
+      "team synergy"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_9",
@@ -22618,9 +23046,10 @@ window.ISTQB_QUESTIONS = [
       "lifecycle"
     ],
     "kw_answer": [
-      "lifecycle"
+      "typically restricted"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_10",
@@ -22672,9 +23101,10 @@ window.ISTQB_QUESTIONS = [
       "lifecycles"
     ],
     "kw_answer": [
-      "available"
+      "drafts are"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_11",
@@ -22728,7 +23158,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Test-Driven Development"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": false
   },
   {
     "id": "istqb_b_12",
@@ -22781,7 +23212,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "regression tests"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_13",
@@ -22832,9 +23264,10 @@ window.ISTQB_QUESTIONS = [
       "system testing"
     ],
     "kw_answer": [
-      "test team"
+      "Security testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_14",
@@ -22883,9 +23316,10 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. các bài kiểm thử hồi quy tăng về số lượng khi dự án tiến triển, vì các bài kiểm thử hồi quy mới thường được yêu cầu khi có thay đổi đối với hệ thống. Tương tự, số lượng kiểm thử xác nhận cũng thường tăng lên khi dự án tiến triển vì cần có các kiểm thử xác nhận mới cho mỗi lần sửa lỗi được thực hiện đối với hệ thống.\nb) Không đúng. Đó là cách khác. Kiểm tra xác nhận được tạo và chạy khi đối tượng kiểm tra được cố định và kiểm tra hồi quy được chạy (lý tưởng) bất cứ khi nào đối tượng kiểm tra được nâng cao (thay đổi)\nc) Không đúng. Kiểm tra xác nhận xác minh rằng một lỗi đã được sửa một cách chính xác và do đó liên quan đến việc kiểm tra các thay đổi đối với đối tượng kiểm tra.  Tuy nhiên, kiểm tra hồi quy đảm bảo rằng những thay đổi (bao gồm cả những thay đổi đối với môi trường hoạt động) không có tác động tiêu cực đến phần mềm không thay đổi và do đó không kiểm tra xem môi trường hoạt động có không thay đổi hay không.\nđ) Đúng. Kiểm tra hồi quy đảm bảo rằng các thay đổi không có tác động tiêu cực đến phần mềm không thay đổi. Kiểm tra xác nhận xác minh rằng lỗi đã được sửa - và do đó liên quan đến mã đã thay đổi",
     "kw_stem": [],
     "kw_answer": [
-      "changed code"
+      "adverse effects"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_15",
@@ -22940,7 +23374,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "path"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_16",
@@ -22992,9 +23427,10 @@ window.ISTQB_QUESTIONS = [
       "feedback"
     ],
     "kw_answer": [
-      "early communication"
+      "facilitates early"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_17",
@@ -23043,12 +23479,13 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Xem xét từng mô tả nhiệm vụ được liệt kê: 1. Các đặc điểm chất lượng cần đánh giá và tiêu chí kết thúc được chọn - (Lập kế hoạch (C): Xác định phạm vi xem xét, mục đích, sản phẩm công việc cần xem xét, đặc điểm chất lượng cần đánh giá, các lĩnh vực trọng tâm, tiêu chí kết thúc, thông tin hỗ trợ như tiêu chuẩn, nỗ lực và khung thời gian.) 2. Mọi người đều có quyền truy cập vào sản phẩm công việc - (Bắt đầu xem xét (B): Đảm bảo tất cả những người tham gia đều có quyền truy cập vào sản phẩm công việc và các nguồn lực cần thiết, đồng thời làm rõ vai trò và trách nhiệm của họ.) 3. Các điểm bất thường được xác định trong sản phẩm công việc - (Đánh giá cá nhân (A): Đánh giá chất lượng của sản phẩm công việc, xác định và ghi lại các điểm bất thường, đề xuất và câu hỏi bằng cách sử dụng các kỹ thuật đánh giá như xem xét dựa trên danh sách kiểm tra và đánh giá dựa trên kịch bản.) 4. Các điểm bất thường được phân tích và thảo luận - (Giao tiếp và phân tích (D): Phân tích và thảo luận về từng điểm bất thường, xác định trạng thái, quyền sở hữu và các hành động cần thiết cũng như đưa ra các quyết định xem xét, thông thường trong một cuộc họp. Điều này có thể bao gồm việc xác định nhu cầu theo dõi xem xét.) Như vậy:\na) Không đúng\nb) Không đúng\nc) Không đúng\nđ) Đúng. Kết quả đúng là: 1C, 2B, 3A, 4D",
     "kw_stem": [
       "Communication and analysis",
-      "Individual review"
+      "Review initiation"
     ],
     "kw_answer": [
       "1C, 2B, 3A, 4D"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_18",
@@ -23102,7 +23539,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "1B, 2D, 3A, 4C"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_19",
@@ -23155,7 +23593,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "implementation"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_20",
@@ -23209,7 +23648,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "19, 20, 30"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_21",
@@ -23262,7 +23702,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "1, 4, 7, 11, 14 April 1, 2025"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_22",
@@ -23318,7 +23759,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "60%"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_23",
@@ -23373,7 +23815,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Add, Add, Add, Remove, Remove"
     ],
-    "kw_unique": false
+    "kw_unique": false,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_24",
@@ -23424,9 +23867,10 @@ window.ISTQB_QUESTIONS = [
       "statement coverage"
     ],
     "kw_answer": [
-      "executed"
+      "by both"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_25",
@@ -23479,7 +23923,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "of branches exercised"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_26",
@@ -23540,7 +23985,8 @@ window.ISTQB_QUESTIONS = [
       "test execution",
       "analytical skills"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_27",
@@ -23591,9 +24037,10 @@ window.ISTQB_QUESTIONS = [
       "checklist-based testing"
     ],
     "kw_answer": [
-      "understand"
+      "error messages"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_28",
@@ -23646,7 +24093,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Scenario-oriented"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_29",
@@ -23698,9 +24146,10 @@ window.ISTQB_QUESTIONS = [
       "NOT"
     ],
     "kw_answer": [
-      "registers"
+      "customer registers"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_30",
@@ -23754,7 +24203,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "submitted code"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_31",
@@ -23809,7 +24259,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "$80,000"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_32",
@@ -23865,7 +24316,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "TC1"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_33",
@@ -23918,7 +24370,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Component integration testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_34",
@@ -23971,7 +24424,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "1B,  2A,  3D,  4C"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_35",
@@ -24025,7 +24479,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Mean time to failure"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_36",
@@ -24079,7 +24534,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Face-to-face"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_37",
@@ -24132,7 +24588,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "drivers"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_38",
@@ -24186,7 +24643,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "sorting"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_39",
@@ -24240,7 +24698,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "1C, 2D, 3B, 4A"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_b_40",
@@ -24293,7 +24752,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "provides coverage"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_1",
@@ -24347,7 +24807,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Causing failures"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_2",
@@ -24398,9 +24859,10 @@ window.ISTQB_QUESTIONS = [
       "debugging"
     ],
     "kw_answer": [
-      "determines"
+      "Testing determines"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_3",
@@ -24453,7 +24915,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "acceptance testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_4",
@@ -24513,7 +24976,8 @@ window.ISTQB_QUESTIONS = [
       "Test design",
       "Test analysis March 25, 2025"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_5",
@@ -24567,7 +25031,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "1B, 2D, 3C, 4A"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_6",
@@ -24621,7 +25086,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "test manager"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_7",
@@ -24675,7 +25141,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Improved team dynamics"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_8",
@@ -24728,7 +25195,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "independence"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_9",
@@ -24782,7 +25250,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "development activity"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_10",
@@ -24834,9 +25303,10 @@ window.ISTQB_QUESTIONS = [
       "development"
     ],
     "kw_answer": [
-      "Acceptance Test-Driven Development"
+      "Development March"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_11",
@@ -24887,9 +25357,10 @@ window.ISTQB_QUESTIONS = [
       "shift-left"
     ],
     "kw_answer": [
-      "software development"
+      "moved earlier"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_12",
@@ -24941,9 +25412,10 @@ window.ISTQB_QUESTIONS = [
       "LEAST"
     ],
     "kw_answer": [
-      "End users"
+      "test processes"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_13",
@@ -24997,7 +25469,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Acceptance testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_14",
@@ -25051,7 +25524,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "then regression"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_15",
@@ -25105,7 +25579,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "i, iii, iv"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_16",
@@ -25157,9 +25632,10 @@ window.ISTQB_QUESTIONS = [
       "feedback"
     ],
     "kw_answer": [
-      "understood"
+      "implemented earlier"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_17",
@@ -25213,7 +25689,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "1A, 2D, 3C, 4B"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_18",
@@ -25267,7 +25744,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "smaller parts"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_19",
@@ -25321,7 +25799,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "The test basis"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_20",
@@ -25374,7 +25853,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "12, 1111, 1234, 12345"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_21",
@@ -25427,9 +25907,10 @@ window.ISTQB_QUESTIONS = [
       "boundary value analysis"
     ],
     "kw_answer": [
-      "199"
+      "200 March"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_22",
@@ -25485,7 +25966,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "March"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_23",
@@ -25541,7 +26023,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "3"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_24",
@@ -25592,12 +26075,14 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "Trong kiểm thử nhánh, các mục bao phủ là các nhánh, được biểu thị bằng các cạnh của biểu đồ luồng điều khiển. Có 8 cạnh trong biểu đồ luồng điều khiển.  Như vậy:\na) Không đúng\nb) Không đúng\nc) Đúng\nđ) Không đúng",
     "kw_stem": [
       "want",
-      "test"
+      "test",
+      "branch"
     ],
     "kw_answer": [
       "8"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_25",
@@ -25645,13 +26130,14 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Kiểm thử hộp trắng có thể hữu ích như thế nào trong việc hỗ trợ kiểm thử hộp đen?",
     "explanation_vi": "A) Đúng. Chỉ thực hiện kiểm tra hộp đen không cung cấp thước đo về mức độ bao phủ mã thực tế. Các biện pháp bao phủ hộp trắng cung cấp phép đo khách quan về phạm vi bao phủ và cung cấp thông tin cần thiết để cho phép tạo ra các bài kiểm thử bổ sung nhằm tăng phạm vi bao phủ này và sau đó tăng độ tin cậy của mã\nb) Không đúng. Tuyên bố này đúng, nhưng nó không liên quan gì đến kiểm thử hộp đen\nc) Không đúng. Nói chung không có mối quan hệ nào giữa kỹ thuật kiểm thử hộp trắng và kỹ thuật kiểm thử hộp đen\nđ) Không đúng. Kỹ thuật kiểm thử hộp trắng được sử dụng để thiết kế các kiểm thử dựa trên chính đối tượng kiểm thử, trong khi các kỹ thuật kiểm thử hộp đen được sử dụng để thiết kế các kiểm thử dựa trên đặc tả. Do đó, không có mối quan hệ nào giữa các hạng mục bao phủ xuất phát từ hai loại kỹ thuật kiểm thử này.",
     "kw_stem": [
-      "black-box testing",
-      "white-box testing"
+      "white-box testing",
+      "black-box testing"
     ],
     "kw_answer": [
-      "tests"
+      "coverage measures"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_26",
@@ -25704,7 +26190,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Fault attack"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_27",
@@ -25755,9 +26242,10 @@ window.ISTQB_QUESTIONS = [
       "checklist-based testing"
     ],
     "kw_answer": [
-      "testers designing"
+      "high-level checklist"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_28",
@@ -25811,7 +26299,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "customer adds"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_29",
@@ -25865,9 +26354,10 @@ window.ISTQB_QUESTIONS = [
       "Acceptance Criteria"
     ],
     "kw_answer": [
-      "1, 2"
+      "2 and"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_30",
@@ -25918,9 +26408,10 @@ window.ISTQB_QUESTIONS = [
       "NOT"
     ],
     "kw_answer": [
-      "test data"
+      "expected results"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_31",
@@ -25975,7 +26466,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "6.5 person-days"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_32",
@@ -26031,7 +26523,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "TC 3"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_33",
@@ -26084,7 +26577,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "granularity"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_34",
@@ -26137,7 +26631,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "several criteria"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_35",
@@ -26189,9 +26684,10 @@ window.ISTQB_QUESTIONS = [
       "product risk"
     ],
     "kw_answer": [
-      "testing"
+      "assessed risk"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_36",
@@ -26245,7 +26741,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Test completion"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_37",
@@ -26299,7 +26796,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "assigned status"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_38",
@@ -26350,12 +26848,13 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Không đúng. Điều này quan trọng nhưng không quan trọng bằng các yếu tố môi trường kiểm thử\nb) Đúng. Điều quan trọng còn thiếu là việc xác định trình duyệt và thiết bị được sử dụng để kiểm thử. Thông tin về trình duyệt và thiết bị rất quan trọng vì lỗi như vậy có thể xảy ra đối với từng trình duyệt hoặc thiết bị cụ thể. Ví dụ: nút đăng nhập có thể hoạt động tốt trên một trình duyệt (hoặc một phiên bản của trình duyệt cụ thể) nhưng không hoạt động tốt trên trình duyệt khác.  Do đó, thông tin về trình duyệt và thiết bị có thể giúp nhà phát triển tái tạo sự cố và tìm ra nguyên nhân gốc rễ của sự cố nhanh hơn\nc) Không đúng. test object (đối tượng kiểm thử) được xác định (WebShop v0.99)\nđ) Không đúng. Tác động được bao gồm – đây là mức độ nghiêm trọng (cao)",
     "kw_stem": [
       "defect report",
-      "Severity"
+      "Priority"
     ],
     "kw_answer": [
       "Test environment"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_39",
@@ -26408,7 +26907,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Test management tools"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_c_40",
@@ -26461,7 +26961,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "greater consistency"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_1",
@@ -26515,7 +27016,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Building confidence"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_2",
@@ -26567,9 +27069,10 @@ window.ISTQB_QUESTIONS = [
       "sometimes"
     ],
     "kw_answer": [
-      "severe time"
+      "programmer working"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_3",
@@ -26623,7 +27126,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Tests wear out"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_4",
@@ -26677,7 +27181,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "1B,  2D,  3C,  4A"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_5",
@@ -26731,7 +27236,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "ii, iv"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_6",
@@ -26785,7 +27291,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "test completion report"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_7",
@@ -26836,9 +27343,10 @@ window.ISTQB_QUESTIONS = [
       "whole team approach"
     ],
     "kw_answer": [
-      "team members"
+      "Improved communication"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_8",
@@ -26891,7 +27399,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "ii, v"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_9",
@@ -26943,9 +27452,10 @@ window.ISTQB_QUESTIONS = [
       "lifecycles"
     ],
     "kw_answer": [
-      "distinct test"
+      "test objectives"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_10",
@@ -26999,7 +27509,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Behavior-Driven Development"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": false
   },
   {
     "id": "istqb_d_11",
@@ -27052,7 +27563,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "test automation"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_12",
@@ -27103,9 +27615,10 @@ window.ISTQB_QUESTIONS = [
       "retrospectives"
     ],
     "kw_answer": [
-      "improvements"
+      "potential improvements"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_13",
@@ -27158,7 +27671,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "list"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_14",
@@ -27209,9 +27723,10 @@ window.ISTQB_QUESTIONS = [
       "maintenance testing"
     ],
     "kw_answer": [
-      "refund"
+      "always repay"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_15",
@@ -27264,7 +27779,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Encrypted code"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_16",
@@ -27315,9 +27831,10 @@ window.ISTQB_QUESTIONS = [
       "static testing"
     ],
     "kw_answer": [
-      "defects"
+      "identify some"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_17",
@@ -27371,7 +27888,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "4 – 5 – 3 – 1 – 2"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_18",
@@ -27425,7 +27943,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Moderator"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_19",
@@ -27478,7 +27997,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Black-box test techniques"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_20",
@@ -27539,7 +28059,8 @@ window.ISTQB_QUESTIONS = [
       "BY = 1900, CY = 1965",
       "BY = 2000, CY = 2000"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_21",
@@ -27592,7 +28113,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "–1, 0, 2, 3"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_22",
@@ -27645,9 +28167,10 @@ window.ISTQB_QUESTIONS = [
       "decision table"
     ],
     "kw_answer": [
-      "66-year-old"
+      "unregistered man"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_23",
@@ -27703,7 +28226,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "ChangeRoom, NotAvailable, Available"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_24",
@@ -27755,9 +28279,10 @@ window.ISTQB_QUESTIONS = [
       "test suite"
     ],
     "kw_answer": [
-      "defect"
+      "Every executable"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_25",
@@ -27811,7 +28336,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "specification"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_26",
@@ -27863,9 +28389,10 @@ window.ISTQB_QUESTIONS = [
       "NOT"
     ],
     "kw_answer": [
-      "compound interest"
+      "rate legislation"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_27",
@@ -27916,9 +28443,10 @@ window.ISTQB_QUESTIONS = [
       "exploratory testing"
     ],
     "kw_answer": [
-      "black-box"
+      "During exploratory"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_28",
@@ -27971,7 +28499,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "understand"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_29",
@@ -28027,7 +28556,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "now include"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_30",
@@ -28085,9 +28615,10 @@ window.ISTQB_QUESTIONS = [
     ],
     "kw_answer": [
       "Budget runs out",
-      "statement coverage"
+      "cases achieved"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_31",
@@ -28141,7 +28672,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "14 hours"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_32",
@@ -28198,7 +28730,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "TC2"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_33",
@@ -28249,9 +28782,10 @@ window.ISTQB_QUESTIONS = [
       "testing quadrants"
     ],
     "kw_answer": [
-      "stakeholders"
+      "non-technical stakeholders"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_34",
@@ -28299,13 +28833,14 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Đối với một rủi ro nhất định, mức rủi ro của nó là 1.000 USD và khả năng rủi ro của nó được ước tính là 50%.  Tác động rủi ro là gì?",
     "explanation_vi": "Đánh giá rủi ro có thể sử dụng phương pháp định lượng hoặc định tính hoặc kết hợp cả hai. Trong phương pháp định lượng, mức độ rủi ro được tính bằng phép nhân giữa khả năng xảy ra rủi ro và tác động của rủi ro. Vì vậy, Mức độ rủi ro = Khả năng xảy ra rủi ro * Tác động của rủi ro Sau đó, Tác động của rủi ro = Mức độ rủi ro / Khả năng xảy ra rủi ro.  Trong trường hợp của chúng tôi, Tác động rủi ro = 1.000 USD / 50% = 1.000 USD / 0,5 = 2.000 USD.  Như vậy:\na) Không đúng\nb) Đúng\nc) Không đúng\nđ) Không đúng",
     "kw_stem": [
-      "likelihood",
-      "risk level"
+      "risk level",
+      "likelihood"
     ],
     "kw_answer": [
       "$2,000"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_35",
@@ -28366,7 +28901,8 @@ window.ISTQB_QUESTIONS = [
       "Poor architecture",
       "Too long response time"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_36",
@@ -28417,9 +28953,10 @@ window.ISTQB_QUESTIONS = [
       "NOT"
     ],
     "kw_answer": [
-      "defect"
+      "information about"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_37",
@@ -28473,7 +29010,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Configuration management"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_38",
@@ -28524,12 +29062,13 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "A) Đúng. Việc thêm thông tin này cho phép nhà phát triển sử dụng cùng một dữ liệu đầu vào, do đó có nhiều khả năng họ sẽ có thể tái tạo lỗi nhanh chóng và do đó xác định lỗi nhanh hơn\nb) Không đúng. Việc thêm giá trị Ưu tiên sẽ không giúp tái tạo lỗi\nc) Không đúng. Mặc dù một số thông tin này có thể có giá trị, nhưng việc thêm các kết xuất bộ nhớ và ảnh chụp nhanh cơ sở dữ liệu sau mỗi bước sẽ là quá nhiều vì hầu hết các thành phần tạo tác này sẽ chứa thông tin vô dụng đối với nhà phát triển và khiến báo cáo lỗi khó đọc hơn.  Nó cũng sẽ yêu cầu nhà phát triển phải dành nhiều thời gian để phân tích thông tin này, điều này sẽ kéo dài quá trình sửa chữa\nđ) Không đúng. Câu hỏi đặt ra là giúp nhà phát triển tái tạo lỗi đối với cấu hình môi trường cụ thể",
     "kw_stem": [
       "defect report",
-      "Severity"
+      "Priority"
     ],
     "kw_answer": [
       "failure affects"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_39",
@@ -28583,7 +29122,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "ii, iv"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "istqb_d_40",
@@ -28636,7 +29176,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "development platform"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_01",
@@ -28689,7 +29230,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Evaluating work products"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_02",
@@ -28743,7 +29285,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Whole Team"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_03",
@@ -28794,7 +29337,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "failure during"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_04",
@@ -28848,7 +29392,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "reduce"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_05",
@@ -28902,7 +29447,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "During all the activities"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_06",
@@ -28956,7 +29502,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Test monitoring"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_07",
@@ -29008,9 +29555,10 @@ window.ISTQB_QUESTIONS = [
       "adjusted"
     ],
     "kw_answer": [
-      "time"
+      "test case"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_08",
@@ -29064,7 +29612,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "objective"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_09",
@@ -29118,7 +29667,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "requirements documents"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_10",
@@ -29172,7 +29722,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "TDD"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_11",
@@ -29226,7 +29777,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Unit, integration"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_12",
@@ -29279,7 +29831,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Data migration testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_13",
@@ -29333,7 +29886,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "corresponding testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_14",
@@ -29385,9 +29939,10 @@ window.ISTQB_QUESTIONS = [
       "CI/CD"
     ],
     "kw_answer": [
-      "continuous testing"
+      "requires continuous"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_15",
@@ -29441,7 +29996,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "The scribe"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_16",
@@ -29493,9 +30049,10 @@ window.ISTQB_QUESTIONS = [
       "developed"
     ],
     "kw_answer": [
-      "product"
+      "ensure"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_17",
@@ -29548,7 +30105,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "dynamic testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_18",
@@ -29602,7 +30160,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Planning"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_19",
@@ -29650,12 +30209,14 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Kỹ thuật kiểm thử nào sau đây sử dụng các đặc tả yêu cầu làm cơ sở kiểm thử?",
     "explanation_vi": "B đúng, theo giáo trình. Kiểm thử hộp đen dựa trên các tài liệu yêu cầu. A và C không đúng vì chúng sử dụng cấu trúc của phần mềm làm cơ sở kiểm thử. D sai vì kiểm thử thăm dò thường được thực hiện khi không có thông số kỹ thuật, do đó mang lại cho người kiểm thử cơ hội tìm hiểu về phần mềm trong khi kiểm thử.",
     "kw_stem": [
-      "test basis"
+      "test basis",
+      "uses"
     ],
     "kw_answer": [
       "Black-box"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_20",
@@ -29706,9 +30267,10 @@ window.ISTQB_QUESTIONS = [
       "branch coverage"
     ],
     "kw_answer": [
-      "branches in"
+      "branches in the module"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_21",
@@ -29762,7 +30324,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "2"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_22",
@@ -29815,7 +30378,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "formal techniques"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_23",
@@ -29866,9 +30430,10 @@ window.ISTQB_QUESTIONS = [
       "error guessing"
     ],
     "kw_answer": [
-      "guess"
+      "mistake"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_24",
@@ -29922,7 +30487,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Acceptance Criteria"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_25",
@@ -29975,7 +30541,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "8"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_26",
@@ -30028,7 +30595,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "69, 70, 75, 76"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_27",
@@ -30082,7 +30650,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "15"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_28",
@@ -30130,12 +30699,14 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn đã được đưa ra yêu cầu sau:\n\nNgười dùng phải đăng nhập vào hệ thống bằng tên người dùng và mật khẩu hợp lệ. Nếu không nhập đúng tổ hợp ba lần, họ sẽ gặp lỗi và phải đợi 10 phút trước khi thử lại. Quá trình kiểm tra kết thúc khi người dùng đăng nhập thành công.\n\nCần bao nhiêu test case (ca kiểm thử) để cung cấp phạm vi chuyển tiếp hợp lệ 100%?",
     "explanation_vi": "A là đúng. Theo sơ đồ bên dưới, chỉ cần một bài kiểm tra: Đăng nhập, Thất bại, Thất bại, Thất bại =3, Đợi, Đăng nhập, Trang chủ. Nếu bạn được yêu cầu thoát ra sau thời gian Chờ, thì bạn sẽ phải thực hiện bài kiểm tra thứ hai nhưng câu hỏi không chỉ ra rằng cần phải thoát ra.",
     "kw_stem": [
-      "error"
+      "error",
+      "username"
     ],
     "kw_answer": [
       "1"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_29",
@@ -30189,7 +30760,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "full, overbooked"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_30",
@@ -30243,7 +30815,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Execution"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_31",
@@ -30296,7 +30869,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "The test plan"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_32",
@@ -30350,7 +30924,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Q1"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_33",
@@ -30403,7 +30978,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "development manager"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_34",
@@ -30454,9 +31030,10 @@ window.ISTQB_QUESTIONS = [
       "Test Summary Report"
     ],
     "kw_answer": [
-      "testing"
+      "actually tested"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_35",
@@ -30510,7 +31087,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Configuration management"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_36",
@@ -30564,7 +31142,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "5 because that was the consensus"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_37",
@@ -30618,7 +31197,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "2, 4, 5, 6, 1, 3"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_38",
@@ -30666,13 +31246,14 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Bạn đang kiểm thử phần mềm sẽ được sử dụng để theo dõi việc mua hàng bằng thẻ tín dụng. Bạn đã tìm thấy một lỗi khiến hệ thống gặp sự cố nhưng chỉ khi một người đã thực hiện và hủy 10 lần mua hàng liên tiếp. Mức độ ưu tiên và mức độ nghiêm trọng thích hợp cho lỗi này là gì?",
     "explanation_vi": "D là đúng. Điều này khó có khả năng xảy ra nên mức độ khẩn cấp cần khắc phục thấp nhưng nó làm hỏng hệ thống nên mức độ ảnh hưởng đến hệ thống cao nên mức độ nghiêm trọng phải cao.",
     "kw_stem": [
-      "severity",
-      "priority"
+      "priority",
+      "severity"
     ],
     "kw_answer": [
       "Priority low, severity high"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_39",
@@ -30723,9 +31304,10 @@ window.ISTQB_QUESTIONS = [
       "static testing"
     ],
     "kw_answer": [
-      "reviews"
+      "assists"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_3_40",
@@ -30778,7 +31360,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Test execution is faster"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_01",
@@ -30829,9 +31412,10 @@ window.ISTQB_QUESTIONS = [
       "root cause"
     ],
     "kw_answer": [
-      "cause"
+      "better identify"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_02",
@@ -30884,7 +31468,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Whole Team"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_03",
@@ -30935,9 +31520,10 @@ window.ISTQB_QUESTIONS = [
       "debugging"
     ],
     "kw_answer": [
-      "fixes"
+      "developer finds"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_04",
@@ -30991,7 +31577,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "feasible except"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_05",
@@ -31044,7 +31631,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "cases and"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_06",
@@ -31098,7 +31686,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "The test manager"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_07",
@@ -31152,7 +31741,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Risk register"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_08",
@@ -31206,7 +31796,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Creativity"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_09",
@@ -31258,9 +31849,10 @@ window.ISTQB_QUESTIONS = [
       "practice"
     ],
     "kw_answer": [
-      "specific test"
+      "test objectives"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_10",
@@ -31313,7 +31905,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "BDD"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_11",
@@ -31366,7 +31959,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Non-functional"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_12",
@@ -31420,7 +32014,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Confirmation testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_13",
@@ -31473,7 +32068,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "accepted changes"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_14",
@@ -31527,7 +32123,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "CI/CD pipeline"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_15",
@@ -31580,7 +32177,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Code review"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_16",
@@ -31632,9 +32230,10 @@ window.ISTQB_QUESTIONS = [
       "process"
     ],
     "kw_answer": [
-      "adequate time"
+      "Allowing adequate"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_17",
@@ -31686,9 +32285,10 @@ window.ISTQB_QUESTIONS = [
       "testing"
     ],
     "kw_answer": [
-      "software"
+      "requires executing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_18",
@@ -31736,12 +32336,14 @@ window.ISTQB_QUESTIONS = [
     "stem_vi": "Nếu phiên đánh giá được dẫn dắt bởi tác giả của sản phẩm thì đó là loại đánh giá gì?",
     "explanation_vi": "B đúng. Trong phần hướng dẫn, tác giả thường dẫn dắt buổi đánh giá. A không đúng vì đây thường không phải là một phiên họp có tổ chức. C không đúng vì việc kiểm tra thường do người điều phối (người điều hành) chủ trì. D không đúng vì việc kiểm tra thường do bên thứ ba chủ trì.",
     "kw_stem": [
-      "author"
+      "author",
+      "session"
     ],
     "kw_answer": [
       "Walkthrough"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_19",
@@ -31790,12 +32392,14 @@ window.ISTQB_QUESTIONS = [
     "explanation_vi": "B đúng. A, C và D đều là hộp đen và sử dụng các thông số kỹ thuật hoặc yêu cầu cho thiết kế kiểm thử.",
     "kw_stem": [
       "test",
-      "technique"
+      "technique",
+      "looking"
     ],
     "kw_answer": [
       "White-box"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_20",
@@ -31848,7 +32452,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "statements tested"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_21",
@@ -31902,7 +32507,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "White-box"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_22",
@@ -31955,7 +32561,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Experience-based"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_23",
@@ -32008,7 +32615,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Session-based testing"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_24",
@@ -32062,7 +32670,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Rules-oriented"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_25",
@@ -32115,7 +32724,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "4"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_26",
@@ -32169,7 +32779,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "10"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_27",
@@ -32231,7 +32842,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "án (B"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_28",
@@ -32285,7 +32897,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "8"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_29",
@@ -32339,7 +32952,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "full"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_30",
@@ -32393,7 +33007,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Likelihood and impact"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_31",
@@ -32446,7 +33061,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "severity"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_32",
@@ -32499,7 +33115,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Q3"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_33",
@@ -32552,7 +33169,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Christmas shutdown"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_34",
@@ -32606,7 +33224,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "Formal test completion"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_35",
@@ -32658,9 +33277,10 @@ window.ISTQB_QUESTIONS = [
       "defect report"
     ],
     "kw_answer": [
-      "iterations"
+      "retest iterations"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_36",
@@ -32715,7 +33335,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "54.17 ± 7.5"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_37",
@@ -32771,7 +33392,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "1, 2, 4, 5, 3"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_38",
@@ -32822,9 +33444,10 @@ window.ISTQB_QUESTIONS = [
       "defect report"
     ],
     "kw_answer": [
-      "expected"
+      "tester expected"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_39",
@@ -32877,7 +33500,8 @@ window.ISTQB_QUESTIONS = [
     "kw_answer": [
       "test object"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   },
   {
     "id": "astqb_4_40",
@@ -32928,8 +33552,9 @@ window.ISTQB_QUESTIONS = [
       "test automation"
     ],
     "kw_answer": [
-      "tool"
+      "supported"
     ],
-    "kw_unique": true
+    "kw_unique": true,
+    "kw_global_safe": true
   }
 ];
