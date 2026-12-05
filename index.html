@@ -359,6 +359,34 @@
       flex-shrink: 0;
     }
 
+    .nav-item-right {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    .nav-reset-btn {
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      width: 22px;
+      height: 22px;
+      border-radius: 5px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      transition: all 0.14s ease;
+    }
+
+    .nav-reset-btn:hover {
+      background: var(--accent-brand-soft);
+      color: var(--accent-brand);
+      border-color: var(--accent-brand);
+    }
+
     /* Main Content Area */
     .main-area {
       flex: 1;
@@ -1432,7 +1460,7 @@
         <button class="action-btn" id="bilingualBtn" onclick="toggleAlwaysBilingual()" title="Mặc định: Dịch nghĩa hiện ra ngay khi chọn đáp án. Bấm nút này nếu muốn hiện sẵn tiếng Việt từ đầu">🌐 Dịch khi có đáp án</button>
         <button class="action-btn" id="revealAllBtn" onclick="toggleRevealAll()">👁 Hiện hết đáp án</button>
         <button class="action-btn" onclick="shuffleCurrentQuestions()" title="Đảo thứ tự câu hỏi để tránh học vẹt vị trí">⇄ Đảo câu</button>
-        <button class="action-btn" onclick="resetCurrentSet()" title="Làm lại bộ đề đang mở">↺ Làm lại</button>
+        <button class="action-btn" onclick="resetCurrentSet()" title="Xóa toàn bộ đáp án đã chọn của RIÊNG bộ đề đang mở để làm lại">↺ Làm lại đề này</button>
         <button class="action-btn brand" onclick="openGoogleFormsModal()">+ Xuất Google Form</button>
         <button class="icon-btn" id="fullscreenBtn" onclick="toggleFullscreen()" title="Chế độ Toàn màn hình (Fullscreen)">⛶</button>
       </div>
@@ -1734,6 +1762,10 @@
       const container = document.getElementById("sidebarList");
       let html = "";
 
+      const resetBtnHtml = (setId, setLabel, doneCount) => doneCount > 0
+        ? `<span class="nav-reset-btn" role="button" tabindex="0" onclick="event.stopPropagation(); resetSpecificSet('${setId}', '${setLabel.replace(/'/g, "\\'")}')" title="Làm lại riêng ${setLabel}">↺</span>`
+        : "";
+
       if (uiState.sidebarTab === "exams") {
         // Group 1: 10 Đề Giải Chi Tiết TV
         html += `<div class="nav-section-label"><span>10 Đề Giải Chi Tiết Tiếng Việt</span><span>${pool.filter(q=>q.group==='10De_VN').length} câu</span></div>`;
@@ -1742,13 +1774,17 @@
           const qs = pool.filter(q => q.exam_id === eid);
           const doneCount = qs.filter(q => savedState.answers[q.id]).length;
           const allDone = qs.length > 0 && doneCount === qs.length;
+          const label = `Đề thi thử số ${String(i).padStart(2, "0")}`;
           html += `
             <button class="nav-item ${uiState.activeSetId === eid ? 'active' : ''}" onclick="selectSet('${eid}', 'Đề thi thử ${String(i).padStart(2, '0')} (Giải chi tiết TV)')">
               <div class="nav-item-left">
                 <span class="nav-dot ${allDone ? 'done' : ''}"></span>
-                <span class="nav-item-title">Đề thi thử số ${String(i).padStart(2, "0")}</span>
+                <span class="nav-item-title">${label}</span>
               </div>
-              <span class="nav-badge mono">${doneCount}/${qs.length}</span>
+              <div class="nav-item-right">
+                ${resetBtnHtml(eid, label, doneCount)}
+                <span class="nav-badge mono">${doneCount}/${qs.length}</span>
+              </div>
             </button>`;
         }
 
@@ -1770,7 +1806,10 @@
                 <span class="nav-dot ${doneCount === qs.length && qs.length ? 'done' : ''}"></span>
                 <span class="nav-item-title">${s.title}</span>
               </div>
-              <span class="nav-badge mono">${doneCount}/${qs.length}</span>
+              <div class="nav-item-right">
+                ${resetBtnHtml(s.id, s.title, doneCount)}
+                <span class="nav-badge mono">${doneCount}/${qs.length}</span>
+              </div>
             </button>`;
         }
 
@@ -1787,7 +1826,10 @@
                 <span class="nav-dot ${doneCount === qs.length && qs.length ? 'done' : ''}"></span>
                 <span class="nav-item-title">${title}</span>
               </div>
-              <span class="nav-badge mono">${doneCount}/${qs.length}</span>
+              <div class="nav-item-right">
+                ${resetBtnHtml(eid, title, doneCount)}
+                <span class="nav-badge mono">${doneCount}/${qs.length}</span>
+              </div>
             </button>`;
         }
       } else if (uiState.sidebarTab === "chapters") {
@@ -1805,7 +1847,10 @@
                   <div style="font-size:10.5px; color:var(--text-muted);">${CHAPTER_META[ch].sub}</div>
                 </div>
               </div>
-              <span class="nav-badge mono">${doneCount}/${qs.length}</span>
+              <div class="nav-item-right">
+                ${resetBtnHtml(cid, CHAPTER_META[ch].title, doneCount)}
+                <span class="nav-badge mono">${doneCount}/${qs.length}</span>
+              </div>
             </button>`;
         }
 
@@ -1815,13 +1860,17 @@
           const pid = `part_${p}`;
           const qs = getQuestionsForSet(pid);
           const doneCount = qs.filter(q => savedState.answers[q.id]).length;
+          const partLabel = `Form Phần ${String(p).padStart(2, "0")}`;
           html += `
             <button class="nav-item ${uiState.activeSetId === pid ? 'active' : ''}" onclick="selectSet('${pid}', 'Phần ${p} (Câu ${(p-1)*40+1} – ${(p-1)*40+qs.length})')">
               <div class="nav-item-left">
                 <span class="nav-dot ${doneCount === qs.length && qs.length ? 'done' : ''}"></span>
-                <span class="nav-item-title">Form Phần ${String(p).padStart(2, "0")} (Câu ${(p-1)*40+1}–${(p-1)*40+qs.length})</span>
+                <span class="nav-item-title">${partLabel} (Câu ${(p-1)*40+1}–${(p-1)*40+qs.length})</span>
               </div>
-              <span class="nav-badge mono">${doneCount}/${qs.length}</span>
+              <div class="nav-item-right">
+                ${resetBtnHtml(pid, partLabel, doneCount)}
+                <span class="nav-badge mono">${doneCount}/${qs.length}</span>
+              </div>
             </button>`;
         }
       } else {
@@ -2427,18 +2476,28 @@
       renderWorkspace();
     }
 
-    function resetCurrentSet() {
-      const qs = getQuestionsForSet(uiState.activeSetId);
+    function resetSpecificSet(setId, label) {
+      const qs = getQuestionsForSet(setId);
+      const answeredInSet = qs.filter(q => savedState.answers[q.id]).length;
+      if (answeredInSet === 0 && !(uiState.activeSetId === setId && uiState.studyMode === "exam")) return;
+      if (!confirm(`Làm lại riêng "${label}"?\n(Sẽ xóa ${answeredInSet} câu đã chọn trong bộ này, các đề khác vẫn giữ nguyên)`)) {
+        return;
+      }
       for (const q of qs) {
         delete savedState.answers[q.id];
       }
       saveProgress();
-      if (uiState.studyMode === "exam") {
+      if (uiState.activeSetId === setId && uiState.studyMode === "exam") {
         startExamTimerMode();
       } else {
         renderWorkspace();
         renderSidebar();
       }
+    }
+
+    function resetCurrentSet() {
+      const title = document.getElementById("currentSetTitle").textContent;
+      resetSpecificSet(uiState.activeSetId, title);
     }
 
     function jumpToQuestion(idx, qId) {
