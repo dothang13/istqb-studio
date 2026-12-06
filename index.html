@@ -236,6 +236,60 @@
       cursor: pointer;
     }
 
+    /* Overall Study Progress Bar in Left Sidebar */
+    .progress-widget {
+      margin-top: 4px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border-hairline);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .progress-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      font-size: 11.5px;
+      color: var(--text-secondary);
+    }
+
+    .progress-pct {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 7px;
+      border-radius: 99px;
+      background: var(--bg-kbd);
+      overflow: hidden;
+      display: flex;
+    }
+
+    .progress-fill-correct {
+      height: 100%;
+      background: var(--state-correct);
+      transition: width 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .progress-fill-wrong {
+      height: 100%;
+      background: var(--state-wrong);
+      opacity: 0.72;
+      transition: width 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .progress-sub {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 10.8px;
+      color: var(--text-muted);
+    }
+
     /* Sidebar Navigation Tabs */
     .nav-tabs {
       display: grid;
@@ -1736,6 +1790,22 @@
         <input type="checkbox" id="dedupCheckbox" onchange="toggleDedup(this.checked)" />
         <span>Ẩn các câu trùng lặp giữa các đề</span>
       </label>
+
+      <div class="progress-widget" title="Tiến độ học trên toàn bộ nguồn câu hỏi đang chọn (Xanh: Đúng · Đỏ: Sai)">
+        <div class="progress-header">
+          <span>Tiến độ học (<strong class="mono" id="overallDoneText">0/565</strong>)</span>
+          <span class="progress-pct mono" id="overallPctText">0%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill-correct" id="overallBarCorrect" style="width:0%"></div>
+          <div class="progress-fill-wrong" id="overallBarWrong" style="width:0%"></div>
+        </div>
+        <div class="progress-sub mono">
+          <span style="color:var(--state-correct)">✓ Đúng: <strong id="overallCorrectCnt">0</strong></span>
+          <span style="color:var(--state-wrong)">✕ Sai: <strong id="overallWrongCnt">0</strong></span>
+          <span>Còn: <strong id="overallLeftCnt">565</strong></span>
+        </div>
+      </div>
     </div>
 
     <!-- Navigation Category Tabs -->
@@ -2074,6 +2144,30 @@
       document.getElementById("scope565Btn").classList.toggle("active", savedState.datasetScope === "core565");
       document.getElementById("scope610Btn").classList.toggle("active", savedState.datasetScope === "full610");
       document.getElementById("dedupCheckbox").checked = !!savedState.dedup;
+
+      // Update overall progress bar in sidebar
+      let totalCorrect = 0;
+      let totalWrong = 0;
+      for (const q of pool) {
+        const u = savedState.answers[q.id];
+        if (u && u.length >= q.correct.length) {
+          if (isAnswerMatch(u, q.correct)) totalCorrect++;
+          else totalWrong++;
+        }
+      }
+      const totalDone = totalCorrect + totalWrong;
+      const totalLen = pool.length || 1;
+      const donePct = Math.round((totalDone / totalLen) * 100);
+      const correctPct = (totalCorrect / totalLen) * 100;
+      const wrongPct = (totalWrong / totalLen) * 100;
+
+      document.getElementById("overallDoneText").textContent = `${totalDone}/${pool.length}`;
+      document.getElementById("overallPctText").textContent = `${donePct}%`;
+      document.getElementById("overallBarCorrect").style.width = `${correctPct.toFixed(2)}%`;
+      document.getElementById("overallBarWrong").style.width = `${wrongPct.toFixed(2)}%`;
+      document.getElementById("overallCorrectCnt").textContent = totalCorrect;
+      document.getElementById("overallWrongCnt").textContent = totalWrong;
+      document.getElementById("overallLeftCnt").textContent = Math.max(0, pool.length - totalDone);
 
       const container = document.getElementById("sidebarList");
       let html = "";
