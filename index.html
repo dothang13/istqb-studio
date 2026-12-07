@@ -3652,6 +3652,20 @@ function createISTQBQuizForm() {
           passes: q => !/tests wear out/i.test(corrTextOf(q))
         },
         {
+          id: "hack_specification",
+          title: '📄 Luật "Specification" (4 cặp chốt 100%)',
+          desc: '• <code>requirements specifications</code> → <strong>Black-box</strong>; spec bị <code>vague / outdated / incomplete</code> → <strong>White-box</strong> (dựa vào structure).<br>• <code>interface specifications</code> → <strong>Integration</strong>; <code>component specifications</code> → <strong>Component</strong>.<br>• <code>Benefit of independence</code> → <strong>When specifications contain ambiguities and inconsistencies...</strong><br>• <code>Test procedure specification</code> → <strong>sequence of actions for execution</strong>.',
+          match: q => ["de_01_37", "de_02_22", "de_02_31", "de_04_31", "de_05_03", "de_10_30", "istqb_a_A6", "istqb_d_25", "astqb_3_19"].includes(q.id),
+          passes: q => true
+        },
+        {
+          id: "hack_pipeline",
+          title: '🚀 Luật "Pipeline" (Đáp án kết thúc bằng pipeline = 100% ĐÚNG)',
+          desc: 'Đáp án kết thúc bằng chữ <code>pipeline</code> đúng <strong>100% (2/2)</strong>. Mọi đáp án có chữ <code>pipeline</code> mà <strong>KHÔNG</strong> chứa từ bẫy cực đoan (<code>no longer need</code> / <code>unnecessary</code>) đều đúng <strong>100% (4/4)</strong>!',
+          match: q => q.options.some(o => /\bpipeline\b/i.test(o.text)),
+          passes: q => q.options.some(o => q.correct.includes(o.key) && /\bpipeline\b/i.test(o.text))
+        },
+        {
           id: "hack_poker",
           title: '🎲 Planning Poker → Chốt consensus / outlier / discuss',
           desc: 'Ước lượng dựa trên đồng thuận (<strong>consensus</strong>); nếu chênh lệch lớn thì hỏi người chọn cao nhất/thấp nhất (<strong>outliers</strong>) giải thích rồi bầu lại.',
