@@ -2080,6 +2080,10 @@
         title: "🔢 Cụm Câu Sắp Xếp Thứ Tự & Ưu Tiên (TC1 → TC2...)",
         hint: "Mẹo làm câu Sắp xếp: Kiểm tra Dependency (phụ thuộc) trước tiên — test nào không có phụ thuộc (none) luôn đứng đầu; sau đó mới xét Risk Priority / Duration."
       },
+      conf_roman: {
+        title: "📋 Cụm Tổ Hợp Mệnh Đề (i, ii, iii, iv / 1, 2, 3)",
+        hint: "Mẹo làm câu i, ii, iii, iv cực nhanh: Không cần đọc hết cả 5 ý! Chỉ cần tìm 1 ý CHẮC CHẮN SAI (hoặc CHẮC CHẮN ĐÚNG) rồi loại trừ ngay 2–3 đáp án."
+      },
       conf_twins: {
         title: "👯 Cụm Đáp Án Giống Hệt Nhau (Khác Câu Hỏi)",
         hint: "Các câu có CÙNG bộ 4 đáp án A/B/C/D (đã lọc câu trùng nguyên văn) được xếp nằm sát cạnh nhau để bạn so sánh trực tiếp điểm khác biệt ở đề bài!"
@@ -2143,6 +2147,11 @@
         if (clusterId === "conf_ordering") {
           const hasSeq = optsList.some(ot => /(?:tc\d\s*[-–→,]\s*tc\d|\b[1-6]\s*,\s*[1-6]\s*,\s*[1-6]\s*,\s*[1-6]|→.*→)/.test(ot));
           return hasSeq || ["execution schedule", "proper order", "best order", "order in which", "sequence of events", "prioritiz"].some(w => stem.includes(w));
+        }
+        if (clusterId === "conf_roman") {
+          const hasRoman = /\b(?:i|ii|iii|iv|v)\b.*\b(?:ii|iii|iv|v)\b/.test(optsTxt) && optsList.some(ot => /\b(?:ii|iii|iv)\b/.test(ot));
+          const hasNumCombo = !stem.includes("order") && optsList.some(ot => /^(?:[1-6](?:,\s*[1-6]){1,3}|(?:[1-6],?\s*)+and\s+[1-6])(?:\s|$)/.test(ot.trim()));
+          return hasRoman || hasNumCombo;
         }
         if (clusterId === "conf_review") {
           const rTypes = ["walkthrough", "inspection", "technical review", "informal review"].filter(k => optsTxt.includes(k)).length;
