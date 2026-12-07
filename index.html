@@ -2230,6 +2230,10 @@
         title: "👁️ Cụm Walkthrough / Inspection / Review Roles",
         hint: "Phân biệt nhanh: Informal (buddy, không quy trình) · Walkthrough (Author dẫn dắt) · Technical Review (chuyên gia kỹ thuật) · Inspection (chính thức nhất, checklist, metrics, Author ≠ Moderator)."
       },
+      conf_static_dynamic: {
+        title: "⚡ Cụm Static Testing vs Dynamic Testing",
+        hint: "Phân biệt nhanh: Static = KHÔNG chạy code (review, static analysis) → tìm trực tiếp DEFECTS sớm & rẻ (thiếu/mâu thuẫn yêu cầu, dead code, sai chuẩn code). Dynamic = CHẠY code → tìm FAILURES (hiệu năng, tương tác thực tế). Static KHÔNG thay thế được Dynamic, cả hai bổ trợ nhau!"
+      },
       conf_levels: {
         title: "🏗️ Cụm Test Levels & Test Activities",
         hint: "Levels: Component (isolated/stub) → Integration (interfaces) → System (whole) → Acceptance (business needs). Activities: Plan (objectives) → Analysis (WHAT) → Design (HOW) → Impl (testware) → Exec (run) → Completion (lessons/archive)."
@@ -2295,6 +2299,11 @@
           const rTypes = ["walkthrough", "inspection", "technical review", "informal review"].filter(k => optsTxt.includes(k)).length;
           const rRoles = ["moderator", "facilitator", "author", "scribe", "reviewer", "review leader"].filter(k => optsTxt.includes(k)).length;
           return rTypes >= 2 || rRoles >= 3;
+        }
+        if (clusterId === "conf_static_dynamic") {
+          const inStem = ["static testing", "static analysis", "dynamic testing", "dynamic analysis"].some(k => stem.includes(k));
+          const bothInOpts = (optsTxt.includes("static testing") || optsTxt.includes("static analysis")) && optsTxt.includes("dynamic testing");
+          return inStem || (bothInOpts && (q.chapter === 3 || q.chapter === 1));
         }
         if (clusterId === "conf_levels") {
           const lvls = ["component testing", "integration testing", "system testing", "acceptance testing", "unit testing"].filter(k => optsTxt.includes(k)).length;
