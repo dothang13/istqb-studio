@@ -3328,7 +3328,25 @@ function createISTQBQuizForm() {
               <td style="text-align:right; font-weight:700; color:var(--accent-brand);">Mẹo tốc độ</td>
             </tr>
           </tbody>
-        </table>`,
+        </table>
+        <div style="margin-top:14px; padding:12px 15px; border-radius:10px; background:var(--state-warn-bg); border:1px solid var(--state-warn-border); font-size:12.5px; line-height:1.6;">
+          <div style="font-weight:700; color:var(--state-warn); margin-bottom:6px;">⚠️ Ngoại lệ cần nhớ để ăn trọn 100% (chỉ có 8 câu duy nhất):</div>
+          <div><strong>1. Ngoại lệ nhóm "CTFL v4.0 chọn câu dài nhất" (4 câu):</strong></div>
+          <ul style="margin:3px 0 6px 18px;">
+            <li><strong>Đề 09 BS8 / Đề 10 Câu 38</strong> (Phân loại 4 hoạt động QA vs QC) → Chốt <code>QA: 1 and 3; QC: 2 and 4</code></li>
+            <li><strong>Đề 10 Câu 14</strong> (Non-functional theo ISO 25010) → Chốt <code>Performance efficiency, security, usability, reliability, portability</code></li>
+            <li><strong>Đề 10 Câu 23</strong> (State transition coverage) → Chốt <code>100% valid transitions (0-switch) guarantees 100% all-states</code></li>
+            <li><strong>Đề 10 Câu 26</strong> (2 vai trò chính trong testing) → Chốt <code>The test management role and the testing role</code></li>
+          </ul>
+          <div><strong>2. Ngoại lệ nhóm "45 Câu bổ sung chọn câu dài nhất" (4 câu thêm):</strong></div>
+          <ul style="margin:3px 0 6px 18px;">
+            <li><strong>Đề 02 BS4</strong> (Whole team approach) → Chốt <code>Any team member with the necessary knowledge and skills...</code></li>
+            <li><strong>Đề 02 BS5</strong> (3 C's của User Story) → Chốt <code>Card, Conversation, Confirmation</code></li>
+            <li><strong>Đề 04 BS4</strong> (Agile 3 iterations ước lượng) → Chốt <code>Extrapolation</code></li>
+            <li><strong>Đề 08 BS4</strong> (Risk R1..R4 ưu tiên rủi ro) → Chốt <code>R2</code></li>
+          </ul>
+          <div><strong>3. Ngoại lệ khác:</strong> <strong>ASTQB #3 Câu 14</strong> (CI/CD & Shift-left) → Chốt <code>continuous testing throughout the pipeline</code> · <strong>ISTQB C Câu 37</strong> (<code>NOT</code> Configuration management) → Chốt <code>All identified defects have an assigned status</code>.</div>
+        </div>`,
       traps: `
         <div style="font-size:13.5px; color:var(--text-secondary); margin-bottom:10px;">
           Thống kê trực tiếp trên toàn bộ <strong>610 câu hỏi ISTQB</strong>: Khi thấy các từ mang tính tuyệt đối dưới đây trong đáp án (trừ câu hỏi tìm phát biểu <em>FALSE / NOT</em>), <strong>90–100% là bẫy — Loại ngay!</strong>
