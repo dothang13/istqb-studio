@@ -1812,7 +1812,7 @@
     <div class="nav-tabs">
       <button class="nav-tab active" id="tabExams" onclick="switchSidebarTab('exams')">17 Bộ Đề</button>
       <button class="nav-tab" id="tabChapters" onclick="switchSidebarTab('chapters')">6 Chương</button>
-      <button class="nav-tab" id="tabSmart" onclick="switchSidebarTab('smart')">Luyện Thông Minh</button>
+      <button class="nav-tab" id="tabSmart" onclick="switchSidebarTab('smart')">🔥 Dễ Nhầm</button>
     </div>
 
     <!-- Scrollable List of Sets -->
@@ -2052,6 +2052,9 @@
       if (setId === "smart_multi") {
         return pool.filter(q => q.multi);
       }
+      if (setId.startsWith("conf_")) {
+        return getConfusingClusterQuestions(setId, pool);
+      }
       if (setId.startsWith("part_")) {
         const partIdx = parseInt(setId.split("_")[1], 10) - 1;
         const chunkSize = 40;
@@ -2063,6 +2066,112 @@
         return uiState.mock40Ids.map(id => map.get(id)).filter(Boolean);
       }
       return pool;
+    }
+
+    // =========================================================================
+    // CONFUSING CLUSTERS (MATCHING, ORDERING, SAME-ANSWER TWINS, LOOK-ALIKES)
+    // =========================================================================
+    const CONFUSION_CLUSTER_META = {
+      conf_matching: {
+        title: "🔗 Cụm Câu Nối Cặp (1-A, 2-B, 3-C, 4-D)",
+        hint: "Mẹo làm câu Nối cực nhanh: Chỉ cần tìm chắc chắn 1 cặp dễ nhất (VD: 1-A hoặc 4-D) rồi loại trừ ngay 2–3 đáp án sai trong 3 giây!"
+      },
+      conf_ordering: {
+        title: "🔢 Cụm Câu Sắp Xếp Thứ Tự & Ưu Tiên (TC1 → TC2...)",
+        hint: "Mẹo làm câu Sắp xếp: Kiểm tra Dependency (phụ thuộc) trước tiên — test nào không có phụ thuộc (none) luôn đứng đầu; sau đó mới xét Risk Priority / Duration."
+      },
+      conf_twins: {
+        title: "👯 Cụm Đáp Án Giống Hệt Nhau (Khác Câu Hỏi)",
+        hint: "Các câu có CÙNG bộ 4 đáp án A/B/C/D (đã lọc câu trùng nguyên văn) được xếp nằm sát cạnh nhau để bạn so sánh trực tiếp điểm khác biệt ở đề bài!"
+      },
+      conf_review: {
+        title: "👁️ Cụm Walkthrough / Inspection / Review Roles",
+        hint: "Phân biệt nhanh: Informal (buddy, không quy trình) · Walkthrough (Author dẫn dắt) · Technical Review (chuyên gia kỹ thuật) · Inspection (chính thức nhất, checklist, metrics, Author ≠ Moderator)."
+      },
+      conf_levels: {
+        title: "🏗️ Cụm Test Levels & Test Activities",
+        hint: "Levels: Component (isolated/stub) → Integration (interfaces) → System (whole) → Acceptance (business needs). Activities: Plan (objectives) → Analysis (WHAT) → Design (HOW) → Impl (testware) → Exec (run) → Completion (lessons/archive)."
+      },
+      conf_tech: {
+        title: "🧩 Cụm Kỹ Thuật Kiểm Thử (EP / BVA / DT / ST...)",
+        hint: "Black-box (EP, BVA, Decision Table, State Transition) dựa trên Spec · White-box (Statement, Branch) dựa trên Code · Experience-based (Error Guessing, Exploratory, Checklist) dựa trên Kinh nghiệm."
+      },
+      conf_pairs: {
+        title: "⚖️ Cụm Cặp Khái Niệm Dễ Đảo Ngược",
+        hint: "Entry (bắt đầu) vs Exit (kết thúc) · Product Risk (lỗi PM) vs Project Risk (tiến độ/nhân sự) · Confirmation (check fix) vs Regression (side effects) · QA (process) vs QC (product)."
+      },
+      conf_principles: {
+        title: "📐 Cụm 7 Nguyên Tắc & TDD / BDD / ATDD",
+        hint: "TDD = unit test trước → code → refactor · BDD = Given/When/Then · ATDD = acceptance criteria trước. 7 nguyên tắc: Wear out → viết test mới; Absence-of-defects → phải đúng nhu cầu user."
+      }
+    };
+
+    function getConfusingClusterQuestions(clusterId, pool) {
+      if (clusterId === "conf_twins") {
+        // Group non-duplicate questions that share the exact same sorted 4-option signature
+        const nonDup = pool.filter(q => !q.is_duplicate);
+        const groups = new Map();
+        for (const q of nonDup) {
+          const sig = q.options
+            .map(o => o.text.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().slice(0, 26))
+            .sort()
+            .join("||");
+          if (!groups.has(sig)) groups.set(sig, []);
+          groups.get(sig).push(q);
+        }
+        const clustered = [];
+        const sortedGroups = [...groups.values()]
+          .filter(arr => arr.length >= 2)
+          .sort((a, b) => b.length - a.length);
+        for (const arr of sortedGroups) {
+          for (const q of arr) clustered.push(q);
+        }
+        return clustered;
+      }
+
+      return pool.filter(q => {
+        const stem = q.stem.toLowerCase();
+        const optsList = q.options.map(o => o.text.toLowerCase());
+        const optsTxt = optsList.join(" | ");
+
+        if (clusterId === "conf_matching") {
+          const hasPairs = optsList.some(ot =>
+            (ot.match(/\b(?:[1-4]\s*[-–=:]?\s*[a-d]|[a-d]\s*[-–=:]?\s*[1-4]|[1-4]\s*=\s*\w+)\b/g) || []).length >= 3
+          );
+          return hasPairs || (stem.includes("match") && ["1-4", "1–4", "a-d", "a–d", "with the", "following"].some(k => stem.includes(k)));
+        }
+        if (clusterId === "conf_ordering") {
+          const hasSeq = optsList.some(ot => /(?:tc\d\s*[-–→,]\s*tc\d|\b[1-6]\s*,\s*[1-6]\s*,\s*[1-6]\s*,\s*[1-6]|→.*→)/.test(ot));
+          return hasSeq || ["execution schedule", "proper order", "best order", "order in which", "sequence of events", "prioritiz"].some(w => stem.includes(w));
+        }
+        if (clusterId === "conf_review") {
+          const rTypes = ["walkthrough", "inspection", "technical review", "informal review"].filter(k => optsTxt.includes(k)).length;
+          const rRoles = ["moderator", "facilitator", "author", "scribe", "reviewer", "review leader"].filter(k => optsTxt.includes(k)).length;
+          return rTypes >= 2 || rRoles >= 3;
+        }
+        if (clusterId === "conf_levels") {
+          const lvls = ["component testing", "integration testing", "system testing", "acceptance testing", "unit testing"].filter(k => optsTxt.includes(k)).length;
+          const acts = ["test planning", "test analysis", "test design", "test implementation", "test execution", "test completion", "test monitoring"].filter(k => optsTxt.includes(k)).length;
+          return lvls >= 3 || acts >= 3;
+        }
+        if (clusterId === "conf_tech") {
+          return ["equivalence partitioning", "boundary value", "decision table", "state transition", "exploratory", "error guessing", "checklist-based"].filter(k => optsTxt.includes(k)).length >= 2;
+        }
+        if (clusterId === "conf_pairs") {
+          const c1 = ["entry criteria", "exit criteria"].filter(k => stem.includes(k) || optsTxt.includes(k)).length >= 2;
+          const c2 = ["product risk", "project risk"].filter(k => stem.includes(k) || optsTxt.includes(k)).length >= 2;
+          const c3 = ["confirmation testing", "regression testing"].filter(k => stem.includes(k) || optsTxt.includes(k)).length >= 2;
+          const c4 = ["quality assurance", "quality control"].filter(k => stem.includes(k) || optsTxt.includes(k)).length >= 2;
+          const c5 = ["mistake", "defect", "failure"].filter(k => optsTxt.includes(k)).length >= 3;
+          return c1 || c2 || c3 || c4 || c5;
+        }
+        if (clusterId === "conf_principles") {
+          const p1 = ["exhaustive", "pesticide", "wear out", "cluster", "absence-of", "context", "early testing"].filter(k => optsTxt.includes(k)).length >= 2;
+          const p2 = ["tdd", "bdd", "atdd"].filter(k => optsTxt.includes(k)).length >= 2;
+          return p1 || p2;
+        }
+        return false;
+      });
     }
 
     function generateMock40() {
@@ -2284,13 +2393,30 @@
             </button>`;
         }
       } else {
-        // Smart Sets
+        // Confusing Clusters (top priority) + Smart Sets
+        html += `<div class="nav-section-label"><span>🔥 Cụm Câu Dễ Nhầm Lẫn</span></div>`;
+        for (const [cid, meta] of Object.entries(CONFUSION_CLUSTER_META)) {
+          const cqs = getConfusingClusterQuestions(cid, pool);
+          const doneCnt = cqs.filter(q => savedState.answers[q.id]).length;
+          html += `
+            <button class="nav-item ${uiState.activeSetId === cid ? 'active' : ''}" onclick="selectSet('${cid}', '${meta.title.replace(/'/g, "\\'")}')">
+              <div class="nav-item-left">
+                <span class="nav-dot ${doneCnt === cqs.length && cqs.length ? 'done' : ''}"></span>
+                <span class="nav-item-title">${meta.title}</span>
+              </div>
+              <div class="nav-item-right">
+                ${resetBtnHtml(cid, meta.title, doneCnt)}
+                <span class="nav-badge mono">${doneCnt}/${cqs.length}</span>
+              </div>
+            </button>`;
+        }
+
         const wrongQs = getQuestionsForSet("smart_wrong");
         const starQs = getQuestionsForSet("smart_starred");
         const figQs = getQuestionsForSet("smart_figures");
         const multiQs = getQuestionsForSet("smart_multi");
 
-        html += `<div class="nav-section-label"><span>Chế Độ Đặc Biệt</span></div>`;
+        html += `<div class="nav-section-label"><span>Chế Độ Luyện Thông Minh</span></div>`;
         html += `
           <button class="nav-item ${uiState.activeSetId === 'smart_mock40' ? 'active' : ''}" onclick="startRandomMock40()">
             <div class="nav-item-left">
@@ -2407,6 +2533,16 @@
       }
 
       let html = "";
+
+      // Confusion Cluster Tip Banner (when viewing any conf_* set)
+      if (uiState.activeSetId.startsWith("conf_") && CONFUSION_CLUSTER_META[uiState.activeSetId]) {
+        const meta = CONFUSION_CLUSTER_META[uiState.activeSetId];
+        html += `
+          <div style="background:var(--bg-surface); border:1px solid var(--border-strong); border-left:4px solid var(--accent-brand); border-radius:10px; padding:12px 16px; font-size:13px; color:var(--text-secondary); box-shadow:var(--shadow-card);">
+            <div style="font-weight:700; color:var(--text-primary); margin-bottom:3px;">💡 Mẹo phân biệt nhanh cho cụm này</div>
+            <div>${meta.hint}</div>
+          </div>`;
+      }
 
       // Exam Mode Header Banner & Score Report
       if (uiState.studyMode === "exam") {
