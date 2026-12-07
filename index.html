@@ -3635,6 +3635,14 @@ function createISTQBQuizForm() {
           passes: q => /card,\s*conversation,\s*confirmation|acceptance criteria|fit|existing|assess|learn/i.test(corrTextOf(q))
         },
         {
+          id: "hack_regression",
+          title: '🔁 Luật "Regression vs Confirmation" (Tránh bẫy nhiễu)',
+          desc: '<strong>Confirmation</strong> = check lỗi gốc đã fix chưa (<strong>chạy TRƯỚC</strong>). <strong>Regression</strong> = check <strong>side effects / adverse effects</strong> ở phần không đổi (<strong>chạy SAU</strong>). Ngoài ra: <code>Impact analysis / Traceability / DevOps / Execution tools</code> luôn đi cặp với <strong>regression</strong>. <em>Cẩn thận bẫy:</em> Chạy lại regression mãi không ra lỗi mới → chọn <strong>Tests wear out</strong>!',
+          match: q => (/regression/i.test(q.stem) && /confirmation|maintenance|impact|wear out|pilot|characteristic/i.test(q.stem))
+                   || (/regression/i.test(corrTextOf(q)) && /side effects|adverse effects|impact analysis|confirmation testing then regression|run regression|automated regression/i.test(corrTextOf(q))),
+          passes: q => !/tests wear out/i.test(corrTextOf(q))
+        },
+        {
           id: "hack_poker",
           title: '🎲 Planning Poker → Chốt consensus / outlier / discuss',
           desc: 'Ước lượng dựa trên đồng thuận (<strong>consensus</strong>); nếu chênh lệch lớn thì hỏi người chọn cao nhất/thấp nhất (<strong>outliers</strong>) giải thích rồi bầu lại.',
