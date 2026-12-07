@@ -123,7 +123,7 @@ function createISTQBQuizForm() {
       },
       {
         "k": "e",
-        "t": "E) Test analysis March 25, 2025"
+        "t": "E) Test analysis"
       }
     ],
     "ans": [
@@ -131,7 +131,7 @@ function createISTQBQuizForm() {
       "e"
     ],
     "multi": true,
-    "exp": "[DỊCH CÂU HỎI]\nHoạt động kiểm tra nào sau đây có nhiều khả năng liên quan đến việc áp dụng phân tích giá trị biên và phân vùng tương đương?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) Thực thi kiểm thử\n  B) Thiết kế kiểm thử\n  C) Thực thi kiểm thử\n  D) Giám sát kiểm tra\n  E) Phân tích kiểm thử ngày 25 tháng 3 năm 2025\n\n[GIẢI THÍCH CHI TIẾT]\nĐưa ra mô tả về phân tích kiểm thử sau: Để xác định các tính năng cần kiểm thử, cơ sở kiểm thử được phân tích và xác định là các điều kiện kiểm thử, sau đó được ưu tiên cùng với các rủi ro liên quan. Việc xác định một cách có hệ thống các điều kiện kiểm thử như các hạng mục bao phủ thường liên quan đến việc sử dụng các kỹ thuật kiểm thử cả trong quá trình phân tích kiểm thử và như một phần của hoạt động thiết kế kiểm thử.  Từ mô tả trên, có thể thấy rằng các kỹ thuật kiểm thử thường được sử dụng trong các hoạt động phân tích kiểm thử và thiết kế kiểm thử. Phân tích giá trị biên và phân vùng tương đương là các kỹ thuật kiểm tra.\na) Không đúng. Việc thực hiện kiểm thử không có khả năng liên quan đến việc sử dụng các kỹ thuật kiểm thử vì nó chủ yếu liên quan đến việc tập hợp các trường hợp kiểm thử thành quy trình kiểm thử, trong khi các kỹ thuật kiểm thử tạo ra các trường hợp kiểm thử.\nb) Đúng. Thiết kế kiểm thử có thể liên quan đến việc sử dụng các kỹ thuật kiểm thử để tạo ra các trường hợp kiểm thử từ các điều kiện kiểm thử và các hạng mục bao phủ.\nc) Không đúng. Việc thực hiện kiểm thử không có khả năng liên quan đến việc sử dụng các kỹ thuật kiểm thử vì nó chủ yếu liên quan đến việc thực hiện các thủ tục kiểm thử (và các trường hợp kiểm thử), trong khi các kỹ thuật kiểm thử tạo ra các trường hợp kiểm thử\nđ) Không đúng. Giám sát kiểm tra không có khả năng liên quan đến việc sử dụng các kỹ thuật kiểm tra. Giám sát kiểm thử chủ yếu liên quan đến việc kiểm tra liên tục để đảm bảo kế hoạch được tuân thủ, "
+    "exp": "[DỊCH CÂU HỎI]\nHoạt động kiểm tra nào sau đây có nhiều khả năng liên quan đến việc áp dụng phân tích giá trị biên và phân vùng tương đương?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) Thực thi kiểm thử\n  B) Thiết kế kiểm thử\n  C) Thực thi kiểm thử\n  D) Giám sát kiểm tra\n  E) Phân tích kiểm thử\n\n[GIẢI THÍCH CHI TIẾT]\nĐưa ra mô tả về phân tích kiểm thử sau: Để xác định các tính năng cần kiểm thử, cơ sở kiểm thử được phân tích và xác định là các điều kiện kiểm thử, sau đó được ưu tiên cùng với các rủi ro liên quan. Việc xác định một cách có hệ thống các điều kiện kiểm thử như các hạng mục bao phủ thường liên quan đến việc sử dụng các kỹ thuật kiểm thử cả trong quá trình phân tích kiểm thử và như một phần của hoạt động thiết kế kiểm thử.  Từ mô tả trên, có thể thấy rằng các kỹ thuật kiểm thử thường được sử dụng trong các hoạt động phân tích kiểm thử và thiết kế kiểm thử. Phân tích giá trị biên và phân vùng tương đương là các kỹ thuật kiểm tra.\na) Không đúng. Việc thực hiện kiểm thử không có khả năng liên quan đến việc sử dụng các kỹ thuật kiểm thử vì nó chủ yếu liên quan đến việc tập hợp các trường hợp kiểm thử thành quy trình kiểm thử, trong khi các kỹ thuật kiểm thử tạo ra các trường hợp kiểm thử.\nb) Đúng. Thiết kế kiểm thử có thể liên quan đến việc sử dụng các kỹ thuật kiểm thử để tạo ra các trường hợp kiểm thử từ các điều kiện kiểm thử và các hạng mục bao phủ.\nc) Không đúng. Việc thực hiện kiểm thử không có khả năng liên quan đến việc sử dụng các kỹ thuật kiểm thử vì nó chủ yếu liên quan đến việc thực hiện các thủ tục kiểm thử (và các trường hợp kiểm thử), trong khi các kỹ thuật kiểm thử tạo ra các trường hợp kiểm thử\nđ) Không đúng. Giám sát kiểm tra không có khả năng liên quan đến việc sử dụng các kỹ thuật kiểm tra. Giám sát kiểm thử chủ yếu liên quan đến việc kiểm tra liên tục để đảm bảo kế hoạch được tuân thủ, trong khi các kỹ thuật ki"
   },
   {
     "n": 5,
@@ -208,14 +208,14 @@ function createISTQBQuizForm() {
       },
       {
         "k": "d",
-        "t": "D) Larger team sizes March 25, 2025"
+        "t": "D) Larger team sizes"
       }
     ],
     "ans": [
       "b"
     ],
     "multi": false,
-    "exp": "[DỊCH CÂU HỎI]\nĐiều nào sau đây là ưu điểm của cách tiếp cận toàn nhóm?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) Các đội không có tester (kiểm thử viên)\n  B) Cải thiện tính năng động của nhóm\n  C) Các thành viên nhóm chuyên môn\n  D) Quy mô nhóm lớn hơn Ngày 25 tháng 3 năm 2025\n\n[GIẢI THÍCH CHI TIẾT]\nA) Không đúng. Trong cách tiếp cận toàn nhóm, tester (kiểm thử viên) đóng một vai trò quan trọng bằng cách chia sẻ chuyên môn kiểm thử của họ với nhóm và hướng dẫn phát triển sản phẩm. Họ cộng tác với các thành viên khác trong nhóm để đạt được mức chất lượng mong muốn và làm việc với đại diện doanh nghiệp để tạo ra các bài kiểm tra chấp nhận. tester (kiểm thử viên) cũng hợp tác với các nhà phát triển để xác định chiến lược kiểm thử tối ưu và phương pháp tự động hóa kiểm thử (test automation)\nb) Đúng. Bằng cách tận dụng các bộ kỹ năng đa dạng của từng thành viên trong nhóm một cách hiệu quả nhất, cách tiếp cận toàn nhóm sẽ thúc đẩy động lực vượt trội của nhóm, thúc đẩy giao tiếp và hợp tác mạnh mẽ, đồng thời tạo ra hiệu ứng hiệp đồng mang lại lợi ích cho toàn bộ dự án.\nc) Không đúng. Cách tiếp cận toàn nhóm cho phép bất kỳ thành viên nào trong nhóm có kỹ năng và kiến thức cần thiết để thực hiện bất kỳ nhiệm vụ nào, do đó, các thành viên nhóm chuyên môn không phải là lợi thế của phương pháp này\nđ) Không đúng. Không có hướng dẫn cụ thể nào về quy mô tối ưu của các nhóm sử dụng phương pháp tiếp cận toàn nhóm và không có gợi ý nào cho rằng các nhóm lớn hơn sẽ tốt hơn\n\nTham chiếu: FL-1.5.2 (K1)"
+    "exp": "[DỊCH CÂU HỎI]\nĐiều nào sau đây là ưu điểm của cách tiếp cận toàn nhóm?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) Các đội không có tester (kiểm thử viên)\n  B) Cải thiện tính năng động của nhóm\n  C) Các thành viên nhóm chuyên môn\n  D) Quy mô nhóm lớn hơn\n\n[GIẢI THÍCH CHI TIẾT]\nA) Không đúng. Trong cách tiếp cận toàn nhóm, tester (kiểm thử viên) đóng một vai trò quan trọng bằng cách chia sẻ chuyên môn kiểm thử của họ với nhóm và hướng dẫn phát triển sản phẩm. Họ cộng tác với các thành viên khác trong nhóm để đạt được mức chất lượng mong muốn và làm việc với đại diện doanh nghiệp để tạo ra các bài kiểm tra chấp nhận. tester (kiểm thử viên) cũng hợp tác với các nhà phát triển để xác định chiến lược kiểm thử tối ưu và phương pháp tự động hóa kiểm thử (test automation)\nb) Đúng. Bằng cách tận dụng các bộ kỹ năng đa dạng của từng thành viên trong nhóm một cách hiệu quả nhất, cách tiếp cận toàn nhóm sẽ thúc đẩy động lực vượt trội của nhóm, thúc đẩy giao tiếp và hợp tác mạnh mẽ, đồng thời tạo ra hiệu ứng hiệp đồng mang lại lợi ích cho toàn bộ dự án.\nc) Không đúng. Cách tiếp cận toàn nhóm cho phép bất kỳ thành viên nào trong nhóm có kỹ năng và kiến thức cần thiết để thực hiện bất kỳ nhiệm vụ nào, do đó, các thành viên nhóm chuyên môn không phải là lợi thế của phương pháp này\nđ) Không đúng. Không có hướng dẫn cụ thể nào về quy mô tối ưu của các nhóm sử dụng phương pháp tiếp cận toàn nhóm và không có gợi ý nào cho rằng các nhóm lớn hơn sẽ tốt hơn\n\nTham chiếu: FL-1.5.2 (K1)"
   },
   {
     "n": 8,
@@ -292,14 +292,14 @@ function createISTQBQuizForm() {
       },
       {
         "k": "d",
-        "t": "D) Acceptance Test-Driven Development March 25, 2025"
+        "t": "D) Acceptance Test-Driven Development"
       }
     ],
     "ans": [
       "d"
     ],
     "multi": false,
-    "exp": "[DỊCH CÂU HỎI]\nĐiều nào sau đây là ví dụ về phương pháp phát triển kiểm thử đầu tiên?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) Phát triển dựa trên kiểm thử thành phần (component testing)\n  B) Phát triển dựa trên kiểm thử tích hợp (integration testing)\n  C) Phát triển dựa trên kiểm thử hệ thống (system testing)\n  D) Chấp nhận phát triển dựa trên kiểm thử ngày 25 tháng 3 năm 2025\n\n[GIẢI THÍCH CHI TIẾT]\nA) Không đúng. Phát triển dựa trên kiểm thử thành phần (component testing) không phải là một ví dụ chính xác về cách tiếp cận phát triển kiểm thử đầu tiên\nb) Không đúng. Tích hợp Phát triển dựa trên kiểm thử không phải là một ví dụ chính xác về cách tiếp cận phát triển kiểm thử đầu tiên\nc) Không đúng. Phát triển dựa trên kiểm thử hệ thống (system testing) không phải là một ví dụ chính xác về cách tiếp cận phát triển kiểm thử đầu tiên\nđ) Đúng. Chấp nhận Phát triển dựa trên kiểm thử (ATDD) là một ví dụ nổi tiếng về cách tiếp cận kiểm thử đầu tiên để phát triển\n\nTham chiếu: FL-2.1.3 (K1)"
+    "exp": "[DỊCH CÂU HỎI]\nĐiều nào sau đây là ví dụ về phương pháp phát triển kiểm thử đầu tiên?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) Phát triển dựa trên kiểm thử thành phần (component testing)\n  B) Phát triển dựa trên kiểm thử tích hợp (integration testing)\n  C) Phát triển dựa trên kiểm thử hệ thống (system testing)\n  D) Chấp nhận phát triển dựa trên kiểm thử\n\n[GIẢI THÍCH CHI TIẾT]\nA) Không đúng. Phát triển dựa trên kiểm thử thành phần (component testing) không phải là một ví dụ chính xác về cách tiếp cận phát triển kiểm thử đầu tiên\nb) Không đúng. Tích hợp Phát triển dựa trên kiểm thử không phải là một ví dụ chính xác về cách tiếp cận phát triển kiểm thử đầu tiên\nc) Không đúng. Phát triển dựa trên kiểm thử hệ thống (system testing) không phải là một ví dụ chính xác về cách tiếp cận phát triển kiểm thử đầu tiên\nđ) Đúng. Chấp nhận Phát triển dựa trên kiểm thử (ATDD) là một ví dụ nổi tiếng về cách tiếp cận kiểm thử đầu tiên để phát triển\n\nTham chiếu: FL-2.1.3 (K1)"
   },
   {
     "n": 11,
@@ -404,14 +404,14 @@ function createISTQBQuizForm() {
       },
       {
         "k": "d",
-        "t": "D) Regression testing then confirmation testing March 25, 2025"
+        "t": "D) Regression testing then confirmation testing"
       }
     ],
     "ans": [
       "b"
     ],
     "multi": false,
-    "exp": "[DỊCH CÂU HỎI]\nPhần mềm hệ thống định vị đã được cập nhật do nó gợi ý các tuyến đường vi phạm luật giao thông, chẳng hạn như lái xe sai đường xuống đường một chiều. Điều nào sau đây TỐT NHẤT mô tả kiểm thử sẽ được thực hiện?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) Chỉ kiểm tra xác nhận\n  B) Kiểm tra xác nhận sau đó kiểm tra hồi quy\n  C) Chỉ kiểm tra hồi quy\n  D) Kiểm tra hồi quy sau đó kiểm tra xác nhận 25 Tháng Ba, 2025\n\n[GIẢI THÍCH CHI TIẾT]\nA) Không đúng. Kiểm tra xác nhận để kiểm tra xem các bản cập nhật có dẫn đến việc triển khai chính xác hay không là cần thiết, tuy nhiên, sau đó sẽ là hợp lý khi thực hiện kiểm tra hồi quy để đảm bảo rằng không có lỗi nào được đưa ra hoặc phát hiện trong các khu vực không thay đổi của hệ thống\nb) Đúng. Kiểm tra xác nhận sẽ kiểm tra xem các bản cập nhật có dẫn đến việc triển khai chính xác hay không, sau đó kiểm tra hồi quy sẽ được sử dụng để đảm bảo rằng không có lỗi nào được phát hiện hoặc phát hiện trong các khu vực không thay đổi của hệ thống.\nc) Không đúng. Kiểm tra hồi quy nên được sử dụng để đảm bảo rằng không có lỗi nào được đưa ra hoặc phát hiện trong các khu vực không thay đổi của hệ thống khi cập nhật được thực hiện, tuy nhiên cũng cần phải thực hiện kiểm tra xác nhận để kiểm tra xem các bản cập nhật có dẫn đến việc triển khai chính xác hay không\nđ) Không đúng. Kiểm tra xác nhận sẽ kiểm tra xem các bản cập nhật có dẫn đến việc triển khai chính xác hay không và kiểm tra hồi quy sẽ được sử dụng để đảm bảo rằng không có lỗi nào được đưa ra hoặc phát hiện trong các khu vực không thay đổi của hệ thống. Tuy nhiên, khi được thực hiện (tức là khi cần kiểm tra một bản cập nhật), kiểm tra xác nhận sẽ đi trước kiểm tra hồi quy.\n\nTham chiếu: FL-2.2.3 (K2)"
+    "exp": "[DỊCH CÂU HỎI]\nPhần mềm hệ thống định vị đã được cập nhật do nó gợi ý các tuyến đường vi phạm luật giao thông, chẳng hạn như lái xe sai đường xuống đường một chiều. Điều nào sau đây TỐT NHẤT mô tả kiểm thử sẽ được thực hiện?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) Chỉ kiểm tra xác nhận\n  B) Kiểm tra xác nhận sau đó kiểm tra hồi quy\n  C) Chỉ kiểm tra hồi quy\n  D) Kiểm tra hồi quy sau đó kiểm tra xác nhận\n\n[GIẢI THÍCH CHI TIẾT]\nA) Không đúng. Kiểm tra xác nhận để kiểm tra xem các bản cập nhật có dẫn đến việc triển khai chính xác hay không là cần thiết, tuy nhiên, sau đó sẽ là hợp lý khi thực hiện kiểm tra hồi quy để đảm bảo rằng không có lỗi nào được đưa ra hoặc phát hiện trong các khu vực không thay đổi của hệ thống\nb) Đúng. Kiểm tra xác nhận sẽ kiểm tra xem các bản cập nhật có dẫn đến việc triển khai chính xác hay không, sau đó kiểm tra hồi quy sẽ được sử dụng để đảm bảo rằng không có lỗi nào được phát hiện hoặc phát hiện trong các khu vực không thay đổi của hệ thống.\nc) Không đúng. Kiểm tra hồi quy nên được sử dụng để đảm bảo rằng không có lỗi nào được đưa ra hoặc phát hiện trong các khu vực không thay đổi của hệ thống khi cập nhật được thực hiện, tuy nhiên cũng cần phải thực hiện kiểm tra xác nhận để kiểm tra xem các bản cập nhật có dẫn đến việc triển khai chính xác hay không\nđ) Không đúng. Kiểm tra xác nhận sẽ kiểm tra xem các bản cập nhật có dẫn đến việc triển khai chính xác hay không và kiểm tra hồi quy sẽ được sử dụng để đảm bảo rằng không có lỗi nào được đưa ra hoặc phát hiện trong các khu vực không thay đổi của hệ thống. Tuy nhiên, khi được thực hiện (tức là khi cần kiểm tra một bản cập nhật), kiểm tra xác nhận sẽ đi trước kiểm tra hồi quy.\n\nTham chiếu: FL-2.2.3 (K2)"
   },
   {
     "n": 15,
@@ -460,14 +460,14 @@ function createISTQBQuizForm() {
       },
       {
         "k": "d",
-        "t": "D) End users are told which requirements will not be implemented prior to release March 25, 2025"
+        "t": "D) End users are told which requirements will not be implemented prior to release"
       }
     ],
     "ans": [
       "a"
     ],
     "multi": false,
-    "exp": "[DỊCH CÂU HỎI]\nĐiều nào sau đây là lợi ích của phản hồi sớm và thường xuyên của các bên liên quan?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) Những thay đổi về yêu cầu được hiểu và thực hiện sớm hơn\n  B) Nó đảm bảo các bên liên quan trong kinh doanh hiểu được yêu cầu của người dùng\n  C) Nó cho phép chủ sở hữu sản phẩm thay đổi yêu cầu của họ thường xuyên như họ muốn\n  D) Người dùng cuối được thông báo những yêu cầu nào sẽ không được triển khai trước khi phát hành Ngày 25 tháng 3 năm 2025\n\n[GIẢI THÍCH CHI TIẾT]\nA) Đúng. Nhận được phản hồi từ các bên liên quan sớm và thường xuyên trong quá trình phát triển phần mềm có thể rất có lợi. Nó tạo điều kiện thông tin sớm về các vấn đề chất lượng tiềm ẩn, có thể ngăn ngừa sự hiểu lầm về các yêu cầu và đảm bảo rằng mọi thay đổi trong yêu cầu của các bên liên quan đều được hiểu và thực hiện sớm hơn.\nb) Không đúng. Phản hồi là từ các bên liên quan, vì vậy việc cung cấp phản hồi khó có thể cải thiện sự hiểu biết của họ về yêu cầu của người dùng.\nc) Không đúng. Nhận được phản hồi từ các bên liên quan sớm và thường xuyên trong quá trình phát triển phần mềm có thể rất có lợi. Nó tạo điều kiện thuận lợi cho việc trao đổi sớm về các vấn đề chất lượng tiềm ẩn, có thể ngăn ngừa sự hiểu lầm về các yêu cầu và đảm bảo rằng mọi thay đổi trong yêu cầu của các bên liên quan đều được hiểu và thực hiện sớm hơn.  Tuy nhiên, vì những thay đổi trong yêu cầu có thể được hiểu và thực hiện sớm hơn, điều đó không có nghĩa là khuyến khích những thay đổi không giới hạn về yêu cầu.\nđ) Không đúng. Phản hồi là từ các bên liên quan và không bao gồm việc giao tiếp với họ. Việc liên lạc với người dùng cuối có thể bao gồm việc cho họ biết những yêu cầu nào sẽ không được triển khai trước khi phát hành, nhưng lý tưởng nhất là điều này hoàn toàn không nên xảy ra.\n\nTham chiếu: FL-3.2.1 (K1)"
+    "exp": "[DỊCH CÂU HỎI]\nĐiều nào sau đây là lợi ích của phản hồi sớm và thường xuyên của các bên liên quan?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) Những thay đổi về yêu cầu được hiểu và thực hiện sớm hơn\n  B) Nó đảm bảo các bên liên quan trong kinh doanh hiểu được yêu cầu của người dùng\n  C) Nó cho phép chủ sở hữu sản phẩm thay đổi yêu cầu của họ thường xuyên như họ muốn\n  D) Người dùng cuối được thông báo những yêu cầu nào sẽ không được triển khai trước khi phát hành\n\n[GIẢI THÍCH CHI TIẾT]\nA) Đúng. Nhận được phản hồi từ các bên liên quan sớm và thường xuyên trong quá trình phát triển phần mềm có thể rất có lợi. Nó tạo điều kiện thông tin sớm về các vấn đề chất lượng tiềm ẩn, có thể ngăn ngừa sự hiểu lầm về các yêu cầu và đảm bảo rằng mọi thay đổi trong yêu cầu của các bên liên quan đều được hiểu và thực hiện sớm hơn.\nb) Không đúng. Phản hồi là từ các bên liên quan, vì vậy việc cung cấp phản hồi khó có thể cải thiện sự hiểu biết của họ về yêu cầu của người dùng.\nc) Không đúng. Nhận được phản hồi từ các bên liên quan sớm và thường xuyên trong quá trình phát triển phần mềm có thể rất có lợi. Nó tạo điều kiện thuận lợi cho việc trao đổi sớm về các vấn đề chất lượng tiềm ẩn, có thể ngăn ngừa sự hiểu lầm về các yêu cầu và đảm bảo rằng mọi thay đổi trong yêu cầu của các bên liên quan đều được hiểu và thực hiện sớm hơn.  Tuy nhiên, vì những thay đổi trong yêu cầu có thể được hiểu và thực hiện sớm hơn, điều đó không có nghĩa là khuyến khích những thay đổi không giới hạn về yêu cầu.\nđ) Không đúng. Phản hồi là từ các bên liên quan và không bao gồm việc giao tiếp với họ. Việc liên lạc với người dùng cuối có thể bao gồm việc cho họ biết những yêu cầu nào sẽ không được triển khai trước khi phát hành, nhưng lý tưởng nhất là điều này hoàn toàn không nên xảy ra.\n\nTham chiếu: FL-3.2.1 (K1)"
   },
   {
     "n": 17,
@@ -544,14 +544,14 @@ function createISTQBQuizForm() {
       },
       {
         "k": "d",
-        "t": "D) The software development lifecycle (SDLC) in which the test technique can be used March 25, 2025"
+        "t": "D) The software development lifecycle (SDLC) in which the test technique can be used"
       }
     ],
     "ans": [
       "c"
     ],
     "multi": false,
-    "exp": "[DỊCH CÂU HỎI]\nSự khác biệt CHÍNH giữa kỹ thuật kiểm thử hộp đen và kỹ thuật kiểm thử dựa trên kinh nghiệm là gì?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) Test object (đối tượng kiểm thử)\n  B) Mức độ kiểm tra mà kỹ thuật kiểm tra được sử dụng\n  C) Test basis (cơ sở kiểm thử)\n  D) Vòng đời phát triển phần mềm (SDLC) trong đó kỹ thuật kiểm tra có thể được sử dụng 25 tháng 3 năm 2025\n\n[GIẢI THÍCH CHI TIẾT]\nA) Không đúng. Trong hầu hết các trường hợp, cả kỹ thuật kiểm thử hộp đen và kỹ thuật kiểm thử dựa trên kinh nghiệm đều có thể được sử dụng cho cùng một đối tượng kiểm thử.\nb) Không đúng. Cả kỹ thuật kiểm thử hộp đen và kỹ thuật kiểm thử dựa trên kinh nghiệm đều có thể được sử dụng ở mọi cấp độ kiểm thử.\nc) Đúng. Các kỹ thuật kiểm thử hộp đen (còn được gọi là kỹ thuật dựa trên đặc tả) dựa trên phân tích hành vi được chỉ định của đối tượng kiểm thử mà không tham chiếu đến cấu trúc bên trong của nó. Vì vậy, cơ sở kiểm tra thường là một đặc điểm kỹ thuật. Các kỹ thuật kiểm thử dựa trên kinh nghiệm sử dụng hiệu quả kiến ​​thức và kinh nghiệm của người kiểm thử để thiết kế và thực hiện các trường hợp kiểm thử. Điều này có nghĩa là người kiểm thử khi thiết kế các bài kiểm thử có thể không sử dụng thông số kỹ thuật nào cả.\nđ) Không đúng. Kỹ thuật kiểm tra dựa trên kinh nghiệm có thể phát hiện các lỗi có thể bị bỏ sót khi sử dụng kỹ thuật kiểm tra hộp đen (và hộp trắng). Do đó, các kỹ thuật kiểm thử dựa trên kinh nghiệm bổ sung cho các kỹ thuật kiểm thử hộp đen và kỹ thuật kiểm thử hộp trắng và cả kỹ thuật kiểm thử hộp đen và kỹ thuật kiểm thử dựa trên kinh nghiệm đều có thể được sử dụng trong tất cả các SDLC.\n\nTham chiếu: FL-4.1.1 (K2)"
+    "exp": "[DỊCH CÂU HỎI]\nSự khác biệt CHÍNH giữa kỹ thuật kiểm thử hộp đen và kỹ thuật kiểm thử dựa trên kinh nghiệm là gì?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) Test object (đối tượng kiểm thử)\n  B) Mức độ kiểm tra mà kỹ thuật kiểm tra được sử dụng\n  C) Test basis (cơ sở kiểm thử)\n  D) Vòng đời phát triển phần mềm (SDLC) trong đó kỹ thuật kiểm tra có thể được sử dụng\n\n[GIẢI THÍCH CHI TIẾT]\nA) Không đúng. Trong hầu hết các trường hợp, cả kỹ thuật kiểm thử hộp đen và kỹ thuật kiểm thử dựa trên kinh nghiệm đều có thể được sử dụng cho cùng một đối tượng kiểm thử.\nb) Không đúng. Cả kỹ thuật kiểm thử hộp đen và kỹ thuật kiểm thử dựa trên kinh nghiệm đều có thể được sử dụng ở mọi cấp độ kiểm thử.\nc) Đúng. Các kỹ thuật kiểm thử hộp đen (còn được gọi là kỹ thuật dựa trên đặc tả) dựa trên phân tích hành vi được chỉ định của đối tượng kiểm thử mà không tham chiếu đến cấu trúc bên trong của nó. Vì vậy, cơ sở kiểm tra thường là một đặc điểm kỹ thuật. Các kỹ thuật kiểm thử dựa trên kinh nghiệm sử dụng hiệu quả kiến ​​thức và kinh nghiệm của người kiểm thử để thiết kế và thực hiện các trường hợp kiểm thử. Điều này có nghĩa là người kiểm thử khi thiết kế các bài kiểm thử có thể không sử dụng thông số kỹ thuật nào cả.\nđ) Không đúng. Kỹ thuật kiểm tra dựa trên kinh nghiệm có thể phát hiện các lỗi có thể bị bỏ sót khi sử dụng kỹ thuật kiểm tra hộp đen (và hộp trắng). Do đó, các kỹ thuật kiểm thử dựa trên kinh nghiệm bổ sung cho các kỹ thuật kiểm thử hộp đen và kỹ thuật kiểm thử hộp trắng và cả kỹ thuật kiểm thử hộp đen và kỹ thuật kiểm thử dựa trên kinh nghiệm đều có thể được sử dụng trong tất cả các SDLC.\n\nTham chiếu: FL-4.1.1 (K2)"
   },
   {
     "n": 20,
@@ -600,14 +600,14 @@ function createISTQBQuizForm() {
       },
       {
         "k": "d",
-        "t": "D) 101,  150,  199,  200 March 25, 2025"
+        "t": "D) 101, 150, 199, 200"
       }
     ],
     "ans": [
       "d"
     ],
     "multi": false,
-    "exp": "[DỊCH CÂU HỎI]\nNhà phát triển được yêu cầu triển khai quy tắc kinh doanh sau: INPUT: value (số nguyên) IF (giá trị ≤ 100 HOẶC giá trị ≥ 200) THÌ viết “giá trị không chính xác” ELSE ghi “giá trị OK” Bạn thiết kế các test case (ca kiểm thử) bằng cách sử dụng phân tích giá trị biên 2 giá trị.  Bộ đầu vào kiểm thử nào sau đây đạt được phạm vi bao phủ lớn nhất?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) 100, 150, 200, 201\n  B) 99, 100, 200, 201\n  C) 98, 99, 100, 101\n  D) 101, 150, 199, 200 Ngày 25 tháng 3 năm 2025\n\n[GIẢI THÍCH CHI TIẾT]\nCác phân vùng tương đương là: {…, 99, 100}, {101, 102, …, 198, 199}, {200, 201, …}.  Do đó, có 4 giá trị biên là: 100, 101, 199 và 200. Trong BVA 2 giá trị, với mỗi giá trị biên có hai mục bao phủ (giá trị biên và lân cận gần nhất của nó thuộc phân vùng liền kề).  Vì những người hàng xóm gần nhất cũng là những giá trị biên trong phân vùng liền kề nên chỉ có bốn mục phủ sóng.  Như vậy:\na) Không đúng. Chỉ 100 và 200 là các mục bảo hiểm hợp lệ cho BVA 2 giá trị, vì vậy chúng tôi đạt được mức bảo hiểm 50%\nb) Không đúng. Chỉ 100 và 200 là các mục bảo hiểm hợp lệ cho BVA 2 giá trị, vì vậy chúng tôi đạt được mức bảo hiểm 50%\nc) Không đúng. Chỉ 100 và 101 là các mục bảo hiểm hợp lệ cho BVA 2 giá trị, vì vậy chúng tôi đạt được mức bảo hiểm 50%\nđ) Đúng. 101, 199 và 200 là các mục phù hợp hợp lệ cho BVA 2 giá trị, vì vậy chúng tôi đạt được mức độ phù hợp 75%\n\nTham chiếu: FL-4.2.2 (K3)"
+    "exp": "[DỊCH CÂU HỎI]\nNhà phát triển được yêu cầu triển khai quy tắc kinh doanh sau: INPUT: value (số nguyên) IF (giá trị ≤ 100 HOẶC giá trị ≥ 200) THÌ viết “giá trị không chính xác” ELSE ghi “giá trị OK” Bạn thiết kế các test case (ca kiểm thử) bằng cách sử dụng phân tích giá trị biên 2 giá trị.  Bộ đầu vào kiểm thử nào sau đây đạt được phạm vi bao phủ lớn nhất?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) 100, 150, 200, 201\n  B) 99, 100, 200, 201\n  C) 98, 99, 100, 101\n  D) 101, 150, 199, 200\n\n[GIẢI THÍCH CHI TIẾT]\nCác phân vùng tương đương là: {…, 99, 100}, {101, 102, …, 198, 199}, {200, 201, …}.  Do đó, có 4 giá trị biên là: 100, 101, 199 và 200. Trong BVA 2 giá trị, với mỗi giá trị biên có hai mục bao phủ (giá trị biên và lân cận gần nhất của nó thuộc phân vùng liền kề).  Vì những người hàng xóm gần nhất cũng là những giá trị biên trong phân vùng liền kề nên chỉ có bốn mục phủ sóng.  Như vậy:\na) Không đúng. Chỉ 100 và 200 là các mục bảo hiểm hợp lệ cho BVA 2 giá trị, vì vậy chúng tôi đạt được mức bảo hiểm 50%\nb) Không đúng. Chỉ 100 và 200 là các mục bảo hiểm hợp lệ cho BVA 2 giá trị, vì vậy chúng tôi đạt được mức bảo hiểm 50%\nc) Không đúng. Chỉ 100 và 101 là các mục bảo hiểm hợp lệ cho BVA 2 giá trị, vì vậy chúng tôi đạt được mức bảo hiểm 50%\nđ) Đúng. 101, 199 và 200 là các mục phù hợp hợp lệ cho BVA 2 giá trị, vì vậy chúng tôi đạt được mức độ phù hợp 75%\n\nTham chiếu: FL-4.2.2 (K3)"
   },
   {
     "n": 22,
@@ -628,14 +628,14 @@ function createISTQBQuizForm() {
       },
       {
         "k": "d",
-        "t": "D) C1 = F,  C2 = F,  C3 = F March 25, 2025"
+        "t": "D) C1 = F, C2 = F, C3 = F"
       }
     ],
     "ans": [
       "d"
     ],
     "multi": false,
-    "exp": "[DỊCH CÂU HỎI]\nBạn đang thực hiện dự án phát triển hệ thống phân tích kết quả sát hạch lái xe. Bạn được yêu cầu thiết kế các ca kiểm thử dựa trên bảng quyết định sau.    R1 R2 R3 C1: Lần đầu tham gia kỳ thi?  - - F C2: Thi lý thuyết đỗ?  T F - C3: Thi thực hành đậu?  T – F Cấp giấy phép lái xe?  X Yêu cầu học lái xe bổ sung?      X Yêu cầu thi lại?    X Dữ liệu kiểm thử nào sẽ cho thấy có những quy tắc trái ngược nhau trong bảng quyết định?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) C1 = T, C2 = T, C3 = F\n  B) C1 = T, C2 = F, C3 = T\n  C) C1 = T, C2 = T, C3 = T và C1 = F, C2 = T, C3 = T\n  D) C1 = F, C2 = F, C3 = F Ngày 25 tháng 3 năm 2025\n\n[GIẢI THÍCH CHI TIẾT]\nA) Không đúng. Sự kết hợp (T, T, F) không khớp với bất kỳ quy tắc nào. Đây là một ví dụ về sự thiếu sót, không phải là mâu thuẫn\nb) Không đúng. Tổ hợp (T,F,T) chỉ khớp với một cột R2 nên không có mâu thuẫn\nc) Không đúng. Cả hai kết hợp (T, T, T) và (F, T, T) chỉ khớp với một cột, R1, do đó không có mâu thuẫn\nđ) Đúng. Tổ hợp (F,F,F) trùng khớp với cả R2 và R3 nhưng R2 và R3 có hành động khác nhau nên điều này thể hiện sự mâu thuẫn giữa R2 và R3.\n\nTham chiếu: FL-4.2.3 (K3)"
+    "exp": "[DỊCH CÂU HỎI]\nBạn đang thực hiện dự án phát triển hệ thống phân tích kết quả sát hạch lái xe. Bạn được yêu cầu thiết kế các ca kiểm thử dựa trên bảng quyết định sau.    R1 R2 R3 C1: Lần đầu tham gia kỳ thi?  - - F C2: Thi lý thuyết đỗ?  T F - C3: Thi thực hành đậu?  T – F Cấp giấy phép lái xe?  X Yêu cầu học lái xe bổ sung?      X Yêu cầu thi lại?    X Dữ liệu kiểm thử nào sẽ cho thấy có những quy tắc trái ngược nhau trong bảng quyết định?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) C1 = T, C2 = T, C3 = F\n  B) C1 = T, C2 = F, C3 = T\n  C) C1 = T, C2 = T, C3 = T và C1 = F, C2 = T, C3 = T\n  D) C1 = F, C2 = F, C3 = F\n\n[GIẢI THÍCH CHI TIẾT]\nA) Không đúng. Sự kết hợp (T, T, F) không khớp với bất kỳ quy tắc nào. Đây là một ví dụ về sự thiếu sót, không phải là mâu thuẫn\nb) Không đúng. Tổ hợp (T,F,T) chỉ khớp với một cột R2 nên không có mâu thuẫn\nc) Không đúng. Cả hai kết hợp (T, T, T) và (F, T, T) chỉ khớp với một cột, R1, do đó không có mâu thuẫn\nđ) Đúng. Tổ hợp (F,F,F) trùng khớp với cả R2 và R3 nhưng R2 và R3 có hành động khác nhau nên điều này thể hiện sự mâu thuẫn giữa R2 và R3.\n\nTham chiếu: FL-4.2.3 (K3)"
   },
   {
     "n": 23,
@@ -656,14 +656,14 @@ function createISTQBQuizForm() {
       },
       {
         "k": "d",
-        "t": "D) 6 March 25, 2025"
+        "t": "D) 6"
       }
     ],
     "ans": [
       "a"
     ],
     "multi": false,
-    "exp": "[DỊCH CÂU HỎI]\nBạn đang thiết kế các test case (ca kiểm thử) dựa trên sơ đồ chuyển đổi trạng thái sau: Số lượng test case (ca kiểm thử) TỐI THIỂU cần có để đạt được phạm vi chuyển đổi hợp lệ 100% là bao nhiêu?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) 3\n  B) 2\n  C) 5\n  D) 6 Ngày 25 tháng 3 năm 2025\n\n[GIẢI THÍCH CHI TIẾT]\nBa lần chuyển đổi sau: “YÊU CẦU -> XÁC NHẬN” “ DANH SÁCH CHỜ -> XÁC NHẬN” “ DANH SÁCH CHỜ -> KẾT THÚC ” không thể xuất hiện trong cùng một test case (ca kiểm thử), điều này cho thấy rằng cần phải có ít nhất ba test case (ca kiểm thử). Tất cả các chuyển đổi khác có thể xuất hiện kết hợp với một hoặc nhiều trong số ba chuyển đổi này, vì vậy chúng tôi cần tối thiểu ba test case (ca kiểm thử). Trên thực tế, chỉ có thể thực hiện được ba trình tự: TC1: START (Yêu cầu phòng) → YÊU CẦU (Có sẵn) → XÁC NHẬN (Trả tiền) → KẾT THÚC TC2: BẮT ĐẦU (Yêu cầu phòng) → YÊU CẦU (Không có sẵn) → DANH SÁCH CHỜ (Có sẵn) → XÁC NHẬN (Trả tiền) → KẾT THÚC TC3: START (Yêu cầu phòng) → YÊU CẦU (Không có sẵn) → DANH SÁCH CHỜ (Hủy) → KẾT THÚC Như vậy:\na) Đúng\nb) Không đúng\nc) Không đúng\nđ) Không đúng\n\nTham chiếu: FL-4.2.4 (K3)"
+    "exp": "[DỊCH CÂU HỎI]\nBạn đang thiết kế các test case (ca kiểm thử) dựa trên sơ đồ chuyển đổi trạng thái sau: Số lượng test case (ca kiểm thử) TỐI THIỂU cần có để đạt được phạm vi chuyển đổi hợp lệ 100% là bao nhiêu?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) 3\n  B) 2\n  C) 5\n  D) 6\n\n[GIẢI THÍCH CHI TIẾT]\nBa lần chuyển đổi sau: “YÊU CẦU -> XÁC NHẬN” “ DANH SÁCH CHỜ -> XÁC NHẬN” “ DANH SÁCH CHỜ -> KẾT THÚC ” không thể xuất hiện trong cùng một test case (ca kiểm thử), điều này cho thấy rằng cần phải có ít nhất ba test case (ca kiểm thử). Tất cả các chuyển đổi khác có thể xuất hiện kết hợp với một hoặc nhiều trong số ba chuyển đổi này, vì vậy chúng tôi cần tối thiểu ba test case (ca kiểm thử). Trên thực tế, chỉ có thể thực hiện được ba trình tự: TC1: START (Yêu cầu phòng) → YÊU CẦU (Có sẵn) → XÁC NHẬN (Trả tiền) → KẾT THÚC TC2: BẮT ĐẦU (Yêu cầu phòng) → YÊU CẦU (Không có sẵn) → DANH SÁCH CHỜ (Có sẵn) → XÁC NHẬN (Trả tiền) → KẾT THÚC TC3: START (Yêu cầu phòng) → YÊU CẦU (Không có sẵn) → DANH SÁCH CHỜ (Hủy) → KẾT THÚC Như vậy:\na) Đúng\nb) Không đúng\nc) Không đúng\nđ) Không đúng\n\nTham chiếu: FL-4.2.4 (K3)"
   },
   {
     "n": 24,
@@ -712,14 +712,14 @@ function createISTQBQuizForm() {
       },
       {
         "k": "d",
-        "t": "D) White-box test techniques can provide coverage items for black-box techniques March 25, 2025"
+        "t": "D) White-box test techniques can provide coverage items for black-box techniques"
       }
     ],
     "ans": [
       "a"
     ],
     "multi": false,
-    "exp": "[DỊCH CÂU HỎI]\nKiểm thử hộp trắng có thể hữu ích như thế nào trong việc hỗ trợ kiểm thử hộp đen?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) Các biện pháp bao phủ hộp trắng có thể giúp người kiểm tra đánh giá các bài kiểm thử hộp đen về phạm vi bao phủ mã đạt được bởi các bài kiểm thử hộp đen này\n  B) Phân tích phạm vi hộp trắng có thể giúp người kiểm tra xác định các đoạn mã nguồn không thể truy cập được\n  C) Kiểm thử nhánh bao gồm các kỹ thuật kiểm thử hộp đen, do đó việc đạt được phạm vi bao phủ toàn bộ nhánh đảm bảo đạt được phạm vi bao phủ đầy đủ của bất kỳ kỹ thuật hộp đen nào\n  D) Kỹ thuật kiểm tra hộp trắng có thể cung cấp các mục bao phủ cho kỹ thuật hộp đen 25/03/2025\n\n[GIẢI THÍCH CHI TIẾT]\nA) Đúng. Chỉ thực hiện kiểm tra hộp đen không cung cấp thước đo về mức độ bao phủ mã thực tế. Các biện pháp bao phủ hộp trắng cung cấp phép đo khách quan về phạm vi bao phủ và cung cấp thông tin cần thiết để cho phép tạo ra các bài kiểm thử bổ sung nhằm tăng phạm vi bao phủ này và sau đó tăng độ tin cậy của mã\nb) Không đúng. Tuyên bố này đúng, nhưng nó không liên quan gì đến kiểm thử hộp đen\nc) Không đúng. Nói chung không có mối quan hệ nào giữa kỹ thuật kiểm thử hộp trắng và kỹ thuật kiểm thử hộp đen\nđ) Không đúng. Kỹ thuật kiểm thử hộp trắng được sử dụng để thiết kế các kiểm thử dựa trên chính đối tượng kiểm thử, trong khi các kỹ thuật kiểm thử hộp đen được sử dụng để thiết kế các kiểm thử dựa trên đặc tả. Do đó, không có mối quan hệ nào giữa các hạng mục bao phủ xuất phát từ hai loại kỹ thuật kiểm thử này.\n\nTham chiếu: FL-4.3.3 (K2)"
+    "exp": "[DỊCH CÂU HỎI]\nKiểm thử hộp trắng có thể hữu ích như thế nào trong việc hỗ trợ kiểm thử hộp đen?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) Các biện pháp bao phủ hộp trắng có thể giúp người kiểm tra đánh giá các bài kiểm thử hộp đen về phạm vi bao phủ mã đạt được bởi các bài kiểm thử hộp đen này\n  B) Phân tích phạm vi hộp trắng có thể giúp người kiểm tra xác định các đoạn mã nguồn không thể truy cập được\n  C) Kiểm thử nhánh bao gồm các kỹ thuật kiểm thử hộp đen, do đó việc đạt được phạm vi bao phủ toàn bộ nhánh đảm bảo đạt được phạm vi bao phủ đầy đủ của bất kỳ kỹ thuật hộp đen nào\n  D) Kỹ thuật kiểm tra hộp trắng có thể cung cấp các mục bao phủ cho kỹ thuật hộp đen\n\n[GIẢI THÍCH CHI TIẾT]\nA) Đúng. Chỉ thực hiện kiểm tra hộp đen không cung cấp thước đo về mức độ bao phủ mã thực tế. Các biện pháp bao phủ hộp trắng cung cấp phép đo khách quan về phạm vi bao phủ và cung cấp thông tin cần thiết để cho phép tạo ra các bài kiểm thử bổ sung nhằm tăng phạm vi bao phủ này và sau đó tăng độ tin cậy của mã\nb) Không đúng. Tuyên bố này đúng, nhưng nó không liên quan gì đến kiểm thử hộp đen\nc) Không đúng. Nói chung không có mối quan hệ nào giữa kỹ thuật kiểm thử hộp trắng và kỹ thuật kiểm thử hộp đen\nđ) Không đúng. Kỹ thuật kiểm thử hộp trắng được sử dụng để thiết kế các kiểm thử dựa trên chính đối tượng kiểm thử, trong khi các kỹ thuật kiểm thử hộp đen được sử dụng để thiết kế các kiểm thử dựa trên đặc tả. Do đó, không có mối quan hệ nào giữa các hạng mục bao phủ xuất phát từ hai loại kỹ thuật kiểm thử này.\n\nTham chiếu: FL-4.3.3 (K2)"
   },
   {
     "n": 26,
@@ -796,14 +796,14 @@ function createISTQBQuizForm() {
       },
       {
         "k": "d",
-        "t": "D) The website must comply with the ICT Accessibility 508 Standards and ensure that all content is accessible to users with disabilities March 25, 2025"
+        "t": "D) The website must comply with the ICT Accessibility 508 Standards and ensure that all content is accessible to users with disabilities"
       }
     ],
     "ans": [
       "b"
     ],
     "multi": false,
-    "exp": "[DỊCH CÂU HỎI]\nĐiều nào sau đây cung cấp ví dụ TỐT NHẤT về tiêu chí chấp nhận theo định hướng kịch bản?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) Ứng dụng phải cho phép người dùng xóa tài khoản của họ và tất cả dữ liệu liên quan theo yêu cầu\n  B) Khi khách hàng thêm một mặt hàng vào giỏ hàng và tiến hành thanh toán, họ sẽ được nhắc đăng nhập hoặc tạo tài khoản nếu họ chưa làm như vậy\n  C) NẾU (contain(product(23).Name, cart.products())) THÌ trả về SAI\n  D) Trang web phải tuân thủ Tiêu chuẩn 508 về khả năng tiếp cận CNTT và đảm bảo rằng tất cả nội dung đều có thể truy cập được đối với người dùng khiếm khuyết (defect) Ngày 25 tháng 3 năm 2025\n\n[GIẢI THÍCH CHI TIẾT]\nA) Không đúng. Tiêu chí chấp nhận này mô tả những quy tắc hoặc quy định nào mà hệ thống phải tuân thủ (trong trường hợp này là quyền được lãng quên). Đây là một ví dụ về tiêu chí chấp nhận theo định hướng quy tắc\nb) Đúng. Tiêu chí chấp nhận này mô tả một kịch bản mẫu mà hệ thống phải thực hiện. Đây là một ví dụ về tiêu chí chấp nhận theo định hướng kịch bản\nc) Không đúng. Câu này trông giống một dòng mã thực hiện một số quy tắc kinh doanh hơn. Tiêu chí chấp nhận phải được viết với sự cộng tác của đại diện doanh nghiệp và do đó phải được viết bằng ngôn ngữ mà họ hiểu. Câu này rất có thể sẽ khó hiểu đối với những bên liên quan này\nđ) Không đúng. Tiêu chí chấp nhận này mô tả những quy tắc hoặc quy định nào mà hệ thống phải tuân thủ và cách đảm bảo sự tuân thủ. Vì vậy, đây là ví dụ về tiêu chí chấp nhận theo quy tắc chứ không phải tiêu chí chấp nhận dựa trên kịch bản\n\nTham chiếu: FL-4.5.2 (K2)"
+    "exp": "[DỊCH CÂU HỎI]\nĐiều nào sau đây cung cấp ví dụ TỐT NHẤT về tiêu chí chấp nhận theo định hướng kịch bản?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) Ứng dụng phải cho phép người dùng xóa tài khoản của họ và tất cả dữ liệu liên quan theo yêu cầu\n  B) Khi khách hàng thêm một mặt hàng vào giỏ hàng và tiến hành thanh toán, họ sẽ được nhắc đăng nhập hoặc tạo tài khoản nếu họ chưa làm như vậy\n  C) NẾU (contain(product(23).Name, cart.products())) THÌ trả về SAI\n  D) Trang web phải tuân thủ Tiêu chuẩn 508 về khả năng tiếp cận CNTT và đảm bảo rằng tất cả nội dung đều có thể truy cập được đối với người dùng khiếm khuyết (defect)\n\n[GIẢI THÍCH CHI TIẾT]\nA) Không đúng. Tiêu chí chấp nhận này mô tả những quy tắc hoặc quy định nào mà hệ thống phải tuân thủ (trong trường hợp này là quyền được lãng quên). Đây là một ví dụ về tiêu chí chấp nhận theo định hướng quy tắc\nb) Đúng. Tiêu chí chấp nhận này mô tả một kịch bản mẫu mà hệ thống phải thực hiện. Đây là một ví dụ về tiêu chí chấp nhận theo định hướng kịch bản\nc) Không đúng. Câu này trông giống một dòng mã thực hiện một số quy tắc kinh doanh hơn. Tiêu chí chấp nhận phải được viết với sự cộng tác của đại diện doanh nghiệp và do đó phải được viết bằng ngôn ngữ mà họ hiểu. Câu này rất có thể sẽ khó hiểu đối với những bên liên quan này\nđ) Không đúng. Tiêu chí chấp nhận này mô tả những quy tắc hoặc quy định nào mà hệ thống phải tuân thủ và cách đảm bảo sự tuân thủ. Vì vậy, đây là ví dụ về tiêu chí chấp nhận theo quy tắc chứ không phải tiêu chí chấp nhận dựa trên kịch bản\n\nTham chiếu: FL-4.5.2 (K2)"
   },
   {
     "n": 29,
@@ -852,14 +852,14 @@ function createISTQBQuizForm() {
       },
       {
         "k": "d",
-        "t": "D) To explain why system integration testing will be excluded from testing, although the test strategy requires this test level March 25, 2025"
+        "t": "D) To explain why system integration testing will be excluded from testing, although the test strategy requires this test level"
       }
     ],
     "ans": [
       "a"
     ],
     "multi": false,
-    "exp": "[DỊCH CÂU HỎI]\nĐiều nào sau đây KHÔNG phải là mục đích của kế hoạch kiểm tra?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) Để xác định dữ liệu kiểm thử và kết quả mong đợi cho kiểm thử thành phần (component testing) và kiểm thử tích hợp (integration testing) thành phần\n  B) Để xác định tiêu chí đầu ra (exit criteria) khỏi cấp độ kiểm tra thành phần là “phải đạt được phạm vi bao phủ 100% câu lệnh và phạm vi bao phủ 100% nhánh”\n  C) Để mô tả những trường nào sẽ có trong báo cáo tiến trình kiểm thử và hình thức của báo cáo này là gì\n  D) Để giải thích tại sao kiểm thử tích hợp (integration testing) hệ thống sẽ bị loại khỏi kiểm thử, mặc dù chiến lược kiểm thử yêu cầu mức độ kiểm thử này 25/03/2025\n\n[GIẢI THÍCH CHI TIẾT]\nA) Đúng. Kế hoạch kiểm thử có thể bao gồm các yêu cầu về dữ liệu kiểm thử (như một phần của phương pháp kiểm thử), nhưng không bao gồm dữ liệu kiểm thử chi tiết cho các trường hợp kiểm thử. Dữ liệu kiểm thử là một phần của các test case (ca kiểm thử), không phải là kế hoạch kiểm thử (test plan). Ngoài ra, thường không thể xác định dữ liệu đó khi kế hoạch kiểm tra được tạo, bởi vì không biết chính xác các thành phần sẽ trông như thế nào.\nb) Không đúng. Một trong những mục đích của kế hoạch kiểm thử là giúp đảm bảo rằng các hoạt động kiểm thử sẽ đáp ứng các tiêu chí đã thiết lập, bằng cách bao gồm các tiêu chí đầu vào và tiêu chí đầu ra. Tiêu chí bao phủ mã là một ví dụ về các tiêu chí đó cho cấp độ kiểm tra thành phần\nc) Không đúng. Mẫu tài liệu là nội dung điển hình của một kế hoạch kiểm tra. Điều này giúp tạo điều kiện thuận lợi cho việc giao tiếp giữa các bên liên quan bằng cách xác định cách thức giao tiếp hoặc báo cáo tiêu chuẩn\nđ) Không đúng. Một trong những mục đích của kế hoạch kiểm tra là chứng minh rằng việc kiểm tra sẽ tuân thủ chính sách kiểm tra và chiến lược kiểm tra hiện có hoặc để giải thích lý do tại sao việc k"
+    "exp": "[DỊCH CÂU HỎI]\nĐiều nào sau đây KHÔNG phải là mục đích của kế hoạch kiểm tra?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) Để xác định dữ liệu kiểm thử và kết quả mong đợi cho kiểm thử thành phần (component testing) và kiểm thử tích hợp (integration testing) thành phần\n  B) Để xác định tiêu chí đầu ra (exit criteria) khỏi cấp độ kiểm tra thành phần là “phải đạt được phạm vi bao phủ 100% câu lệnh và phạm vi bao phủ 100% nhánh”\n  C) Để mô tả những trường nào sẽ có trong báo cáo tiến trình kiểm thử và hình thức của báo cáo này là gì\n  D) Để giải thích tại sao kiểm thử tích hợp (integration testing) hệ thống sẽ bị loại khỏi kiểm thử, mặc dù chiến lược kiểm thử yêu cầu mức độ kiểm thử này\n\n[GIẢI THÍCH CHI TIẾT]\nA) Đúng. Kế hoạch kiểm thử có thể bao gồm các yêu cầu về dữ liệu kiểm thử (như một phần của phương pháp kiểm thử), nhưng không bao gồm dữ liệu kiểm thử chi tiết cho các trường hợp kiểm thử. Dữ liệu kiểm thử là một phần của các test case (ca kiểm thử), không phải là kế hoạch kiểm thử (test plan). Ngoài ra, thường không thể xác định dữ liệu đó khi kế hoạch kiểm tra được tạo, bởi vì không biết chính xác các thành phần sẽ trông như thế nào.\nb) Không đúng. Một trong những mục đích của kế hoạch kiểm thử là giúp đảm bảo rằng các hoạt động kiểm thử sẽ đáp ứng các tiêu chí đã thiết lập, bằng cách bao gồm các tiêu chí đầu vào và tiêu chí đầu ra. Tiêu chí bao phủ mã là một ví dụ về các tiêu chí đó cho cấp độ kiểm tra thành phần\nc) Không đúng. Mẫu tài liệu là nội dung điển hình của một kế hoạch kiểm tra. Điều này giúp tạo điều kiện thuận lợi cho việc giao tiếp giữa các bên liên quan bằng cách xác định cách thức giao tiếp hoặc báo cáo tiêu chuẩn\nđ) Không đúng. Một trong những mục đích của kế hoạch kiểm tra là chứng minh rằng việc kiểm tra sẽ tuân thủ chính sách kiểm tra và chiến lược kiểm tra hiện có hoặc để giải thích lý do tại sao việc kiểm tra sẽ "
   },
   {
     "n": 31,
@@ -880,14 +880,14 @@ function createISTQBQuizForm() {
       },
       {
         "k": "d",
-        "t": "D) 9.4 person-days 0 1 2 3 4 5 6 7 8 9 10 11 12 13 Iteration #1 Iteration #2 Iteration #3 Iteration #4 Estimated and actual effort (in person-days) Estimated Actual March 25, 2025"
+        "t": "D) 9.4 person-days 0 1 2 3 4 5 6 7 8 9 10 11 12 13 Iteration #1 Iteration #2 Iteration #3 Iteration #4 Estimated and actual effort (in person-days) Estimated Actual"
       }
     ],
     "ans": [
       "c"
     ],
     "multi": false,
-    "exp": "[DỊCH CÂU HỎI]\nKhi bắt đầu mỗi lần lặp, nhóm ước tính số lượng công việc (tính theo ngày công) mà họ sẽ cần hoàn thành trong quá trình lặp. Gọi E(n) là lượng công việc ước tính cho lần lặp n và gọi A(n) là lượng công việc thực tế được thực hiện trong lần lặp n. Từ lần lặp thứ ba, nhóm sử dụng mô hình ước tính sau dựa trên phép ngoại suy: 𝐸(𝑛) = 3 ∗𝐴(𝑛−1) + 𝐴(𝑛−2) 4 Biểu đồ hiển thị khối lượng công việc ước tính và thực tế cho bốn lần lặp đầu tiên.    Khối lượng công việc ước tính cho lần lặp thứ 5 là bao nhiêu?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) 10,5 người-ngày\n  B) 8,25 người-ngày\n  C) 6,5 người-ngày\n  D) 9,4 người-ngày 0 1 2 3 4 5 6 7 8 9 10 11 12 13 Lần lặp #1 Lần lặp #2 Lần lặp #3 Lần lặp #4 Nỗ lực ước tính và thực tế (tính theo ngày người) Thực tế ước tính Ngày 25 tháng 3 năm 2025\n\n[GIẢI THÍCH CHI TIẾT]\nTừ biểu đồ chúng ta có: A(4)=6 và A(3)=8 (hai ô màu xám cuối cùng).  Từ công thức, chúng ta thu được: E(5) = (3*A(4) + A(3)) / 4 = (3*6+8) / 4 = 26/4 = 6,5 ngày-người.  Như vậy:\na) Không đúng\nb) Không đúng\nc) Đúng\nđ) Không đúng\n\nTham chiếu: FL-5.1.4 (K3)"
+    "exp": "[DỊCH CÂU HỎI]\nKhi bắt đầu mỗi lần lặp, nhóm ước tính số lượng công việc (tính theo ngày công) mà họ sẽ cần hoàn thành trong quá trình lặp. Gọi E(n) là lượng công việc ước tính cho lần lặp n và gọi A(n) là lượng công việc thực tế được thực hiện trong lần lặp n. Từ lần lặp thứ ba, nhóm sử dụng mô hình ước tính sau dựa trên phép ngoại suy: 𝐸(𝑛) = 3 ∗𝐴(𝑛−1) + 𝐴(𝑛−2) 4 Biểu đồ hiển thị khối lượng công việc ước tính và thực tế cho bốn lần lặp đầu tiên.    Khối lượng công việc ước tính cho lần lặp thứ 5 là bao nhiêu?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) 10,5 người-ngày\n  B) 8,25 người-ngày\n  C) 6,5 người-ngày\n  D) 9,4 người-ngày 0 1 2 3 4 5 6 7 8 9 10 11 12 13 Lần lặp #1 Lần lặp #2 Lần lặp #3 Lần lặp #4 Nỗ lực ước tính và thực tế (tính theo ngày người) Thực tế ước tính\n\n[GIẢI THÍCH CHI TIẾT]\nTừ biểu đồ chúng ta có: A(4)=6 và A(3)=8 (hai ô màu xám cuối cùng).  Từ công thức, chúng ta thu được: E(5) = (3*A(4) + A(3)) / 4 = (3*6+8) / 4 = 26/4 = 6,5 ngày-người.  Như vậy:\na) Không đúng\nb) Không đúng\nc) Đúng\nđ) Không đúng\n\nTham chiếu: FL-5.1.4 (K3)"
   },
   {
     "n": 32,
@@ -964,14 +964,14 @@ function createISTQBQuizForm() {
       },
       {
         "k": "d",
-        "t": "D) Testing quadrants group test levels and test types by several criteria such as targeting specific stakeholders March 25, 2025"
+        "t": "D) Testing quadrants group test levels and test types by several criteria such as targeting specific stakeholders"
       }
     ],
     "ans": [
       "d"
     ],
     "multi": false,
-    "exp": "[DỊCH CÂU HỎI]\nMối quan hệ giữa các tứ phân vị kiểm thử (testing quadrants), cấp độ kiểm thử (test level) và loại kiểm thử (test type) là gì?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) Tứ phân vị kiểm thử (testing quadrants) thể hiện sự kết hợp cụ thể giữa cấp độ kiểm thử (test level) và loại kiểm thử (test type), xác định vị trí của chúng trong vòng đời phát triển phần mềm\n  B) Tứ phân vị kiểm thử (testing quadrants) mô tả mức độ chi tiết của các loại kiểm thử (test type) riêng lẻ được thực hiện ở mỗi cấp độ kiểm thử (test level)\n  C) Các tứ phân vị kiểm thử (testing quadrants) chỉ định các loại kiểm thử (test type) có thể được thực hiện cho các cấp độ kiểm thử (test level)\n  D) Kiểm tra các cấp độ kiểm tra nhóm các góc phần tư và các loại kiểm tra theo một số tiêu chí, chẳng hạn như nhắm mục tiêu vào các bên liên quan cụ thể. Ngày 25 tháng 3 năm 2025\n\n[GIẢI THÍCH CHI TIẾT]\nA) Không đúng. Kiểm tra các cấp độ kiểm tra nhóm các góc phần tư và các loại kiểm tra riêng biệt theo một số tiêu chí. Chúng không đại diện cho bất kỳ sự kết hợp nào giữa các cấp độ kiểm thử và loại kiểm thử và chúng không liên quan đến bất kỳ vị trí nào trong vòng đời phát triển phần mềm. Cả cấp độ kiểm tra và loại kiểm tra đều được xử lý riêng biệt trong mô hình góc phần tư kiểm tra\nb) Không đúng. Kiểm tra các cấp độ kiểm tra nhóm góc phần tư và các loại kiểm tra theo một số tiêu chí. Chúng không mô tả mức độ chi tiết của các loại kiểm thử (test type) riêng lẻ được thực hiện ở mỗi cấp độ kiểm thử (test level). Một mô hình như vậy, xét về các cấp độ kiểm tra, được gọi là kim tự tháp kiểm tra\nc) Không đúng. Tuyên bố này sai vì nhìn chung mọi loại kiểm thử (test type) đều có thể được thực hiện ở mọi cấp độ kiểm thử (test level)\nđ) Đúng. Các tứ phân vị kiểm thử (testing quadrants) nhóm các cấp độ kiểm tra, loại kiểm thử (test type), hoạt động kiểm thử, kỹ thuật kiểm th"
+    "exp": "[DỊCH CÂU HỎI]\nMối quan hệ giữa các tứ phân vị kiểm thử (testing quadrants), cấp độ kiểm thử (test level) và loại kiểm thử (test type) là gì?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) Tứ phân vị kiểm thử (testing quadrants) thể hiện sự kết hợp cụ thể giữa cấp độ kiểm thử (test level) và loại kiểm thử (test type), xác định vị trí của chúng trong vòng đời phát triển phần mềm\n  B) Tứ phân vị kiểm thử (testing quadrants) mô tả mức độ chi tiết của các loại kiểm thử (test type) riêng lẻ được thực hiện ở mỗi cấp độ kiểm thử (test level)\n  C) Các tứ phân vị kiểm thử (testing quadrants) chỉ định các loại kiểm thử (test type) có thể được thực hiện cho các cấp độ kiểm thử (test level)\n  D) Kiểm tra các cấp độ kiểm tra nhóm các góc phần tư và các loại kiểm tra theo một số tiêu chí, chẳng hạn như nhắm mục tiêu vào các bên liên quan cụ thể.\n\n[GIẢI THÍCH CHI TIẾT]\nA) Không đúng. Kiểm tra các cấp độ kiểm tra nhóm các góc phần tư và các loại kiểm tra riêng biệt theo một số tiêu chí. Chúng không đại diện cho bất kỳ sự kết hợp nào giữa các cấp độ kiểm thử và loại kiểm thử và chúng không liên quan đến bất kỳ vị trí nào trong vòng đời phát triển phần mềm. Cả cấp độ kiểm tra và loại kiểm tra đều được xử lý riêng biệt trong mô hình góc phần tư kiểm tra\nb) Không đúng. Kiểm tra các cấp độ kiểm tra nhóm góc phần tư và các loại kiểm tra theo một số tiêu chí. Chúng không mô tả mức độ chi tiết của các loại kiểm thử (test type) riêng lẻ được thực hiện ở mỗi cấp độ kiểm thử (test level). Một mô hình như vậy, xét về các cấp độ kiểm tra, được gọi là kim tự tháp kiểm tra\nc) Không đúng. Tuyên bố này sai vì nhìn chung mọi loại kiểm thử (test type) đều có thể được thực hiện ở mọi cấp độ kiểm thử (test level)\nđ) Đúng. Các tứ phân vị kiểm thử (testing quadrants) nhóm các cấp độ kiểm tra, loại kiểm thử (test type), hoạt động kiểm thử, kỹ thuật kiểm thử (test technique) và sản"
   },
   {
     "n": 35,
@@ -1048,14 +1048,14 @@ function createISTQBQuizForm() {
       },
       {
         "k": "d",
-        "t": "D) All identified defects have an assigned status March 25, 2025"
+        "t": "D) All identified defects have an assigned status"
       }
     ],
     "ans": [
       "d"
     ],
     "multi": false,
-    "exp": "[DỊCH CÂU HỎI]\nĐiều nào sau đây KHÔNG phải là ví dụ về cách quản lý cấu hình hỗ trợ kiểm thử?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) Tất cả các cam kết đối với kho lưu trữ đều được xác định duy nhất và được kiểm soát phiên bản\n  B) Tất cả các thay đổi trong các thành phần môi trường kiểm thử đều được theo dõi\n  C) Tất cả các thông số kỹ thuật yêu cầu được tham chiếu rõ ràng trong kế hoạch kiểm tra\n  D) Tất cả các lỗi được xác định đều có trạng thái được chỉ định ngày 25 tháng 3 năm 2025\n\n[GIẢI THÍCH CHI TIẾT]\nA) Không đúng. Khi người dùng báo cáo lỗi phần mềm, nhờ nhận dạng duy nhất của các cam kết, có thể tập hợp lại các tệp từ phiên bản phần mềm mà người dùng đã sử dụng (cũng như các phiên bản tương ứng của tập lệnh kiểm tra) và do đó tái tạo lỗi và xác định lỗi nhanh hơn\nb) Không đúng. Nếu một thay đổi đối với môi trường kiểm thử gây ra sự cố không mong muốn trong quá trình kiểm thử thì việc quản lý cấu hình sẽ cho phép tester (kiểm thử viên) quay lại phiên bản trước của môi trường. Điều này đảm bảo rằng việc kiểm thử có thể tiếp tục mà không bị ảnh hưởng bởi sự thay đổi\nc) Không đúng. Quản lý cấu hình đảm bảo rằng tất cả tài liệu đã xác định (ví dụ: thông số kỹ thuật yêu cầu) và các mục phần mềm đều được tham chiếu rõ ràng trong tài liệu kiểm tra (ví dụ: kế hoạch kiểm tra)\nđ) Đúng. Điều này được đảm bảo bằng cách quản lý lỗi chứ không phải bằng quy trình quản lý cấu hình\n\nTham chiếu: FL-5.4.1 (K2)"
+    "exp": "[DỊCH CÂU HỎI]\nĐiều nào sau đây KHÔNG phải là ví dụ về cách quản lý cấu hình hỗ trợ kiểm thử?\n\n[DỊCH CÁC ĐÁP ÁN]\n  A) Tất cả các cam kết đối với kho lưu trữ đều được xác định duy nhất và được kiểm soát phiên bản\n  B) Tất cả các thay đổi trong các thành phần môi trường kiểm thử đều được theo dõi\n  C) Tất cả các thông số kỹ thuật yêu cầu được tham chiếu rõ ràng trong kế hoạch kiểm tra\n  D) Tất cả các lỗi được xác định đều có trạng thái được chỉ định\n\n[GIẢI THÍCH CHI TIẾT]\nA) Không đúng. Khi người dùng báo cáo lỗi phần mềm, nhờ nhận dạng duy nhất của các cam kết, có thể tập hợp lại các tệp từ phiên bản phần mềm mà người dùng đã sử dụng (cũng như các phiên bản tương ứng của tập lệnh kiểm tra) và do đó tái tạo lỗi và xác định lỗi nhanh hơn\nb) Không đúng. Nếu một thay đổi đối với môi trường kiểm thử gây ra sự cố không mong muốn trong quá trình kiểm thử thì việc quản lý cấu hình sẽ cho phép tester (kiểm thử viên) quay lại phiên bản trước của môi trường. Điều này đảm bảo rằng việc kiểm thử có thể tiếp tục mà không bị ảnh hưởng bởi sự thay đổi\nc) Không đúng. Quản lý cấu hình đảm bảo rằng tất cả tài liệu đã xác định (ví dụ: thông số kỹ thuật yêu cầu) và các mục phần mềm đều được tham chiếu rõ ràng trong tài liệu kiểm tra (ví dụ: kế hoạch kiểm tra)\nđ) Đúng. Điều này được đảm bảo bằng cách quản lý lỗi chứ không phải bằng quy trình quản lý cấu hình\n\nTham chiếu: FL-5.4.1 (K2)"
   },
   {
     "n": 38,

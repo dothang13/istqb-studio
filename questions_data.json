@@ -21226,7 +21226,7 @@
     "knowledge_ref": "FL-5.5.1 (K3)",
     "is_duplicate": false,
     "duplicate_of": null,
-    "stem_vi": "Bạn đã nhận được báo cáo lỗi sau đây từ các nhà phát triển cho biết rằng điểm bất thường được mô tả trong báo cáo kiểm thử này không thể tái tạo được.  Ứng dụng bị treo 03/05/2022 – John Doe – Bị từ chối Ứng dụng bị treo sau khi nhập “Đầu vào kiểm tra: $ä” vào trường Tên trên màn hình tạo người dùng mới. Đã thử đăng xuất, đăng nhập bằng tài khoản test_admin01, vấn đề tương tự. Đã thử với các tài khoản quản trị viên kiểm thử khác, vấn đề tương tự. Không nhận được thông báo lỗi; log (xem đính kèm) chứa thông báo lỗi nghiêm trọng. Dựa trên test case (ca kiểm thử) TC-1305, ứng dụng phải chấp nhận đầu vào được cung cấp và tạo người dùng. Vui lòng khắc phục ở mức độ ưu tiên cao, tính năng này có liên quan đến REQ-0012, đây là một yêu cầu kinh doanh mới quan trọng.  Thông tin quan trọng nào bị THIẾU trong báo cáo kiểm thử này mà có thể hữu ích cho các nhà phát triển?",
+    "stem_vi": "Bạn đã nhận được báo cáo lỗi sau đây từ các nhà phát triển cho biết rằng điểm bất thường được mô tả trong báo cáo kiểm thử này không thể tái tạo được. Ứng dụng bị treo – John Doe – Bị từ chối Ứng dụng bị treo sau khi nhập “Đầu vào kiểm tra: $ä” vào trường Tên trên màn hình tạo người dùng mới. Đã thử đăng xuất, đăng nhập bằng tài khoản test_admin01, vấn đề tương tự. Đã thử với các tài khoản quản trị viên kiểm thử khác, vấn đề tương tự. Không nhận được thông báo lỗi; log (xem đính kèm) chứa thông báo lỗi nghiêm trọng. Dựa trên test case (ca kiểm thử) TC-1305, ứng dụng phải chấp nhận đầu vào được cung cấp và tạo người dùng. Vui lòng khắc phục ở mức độ ưu tiên cao, tính năng này có liên quan đến REQ-0012, đây là một yêu cầu kinh doanh mới quan trọng. Thông tin quan trọng nào bị THIẾU trong báo cáo kiểm thử này mà có thể hữu ích cho các nhà phát triển?",
     "explanation_vi": "A) Không đúng. Kết quả mong đợi là “ứng dụng phải chấp nhận đầu vào được cung cấp và tạo người dùng”. Kết quả thực tế là “Ứng dụng bị treo sau khi nhập” Kiểm tra đầu vào. $ä””.\nb) Không đúng. Có một tham chiếu đến trường hợp kiểm thử và yêu cầu liên quan và nó nói rằng lỗi bị loại bỏ. Ngoài ra, trạng thái lỗi sẽ không hữu ích lắm cho các nhà phát triển\nc) Đúng. Chúng tôi không biết phát hiện sự bất thường trong môi trường kiểm thử nào và chúng tôi cũng không biết ứng dụng nào (và phiên bản của nó) bị ảnh hưởng\nđ) Không đúng. Báo cáo lỗi nêu rõ rằng sự bất thường này là khẩn cấp, đó là một vấn đề toàn cầu (tức là, nhiều, nếu không phải tất cả, các tài khoản quản trị kiểm thử đều bị ảnh hưởng) và cho biết tác động này rất cao đối với các bên liên quan trong kinh doanh",
     "kw_stem": [
       "defect report",
@@ -23002,8 +23002,8 @@
       },
       {
         "key": "d",
-        "text": "Test implementation April 1, 2025",
-        "text_vi": "Triển khai kiểm thử ngày 1 tháng 4 năm 2025"
+        "text": "Test implementation",
+        "text_vi": "Triển khai kiểm thử"
       }
     ],
     "correct": [
@@ -23223,8 +23223,8 @@
       },
       {
         "key": "d",
-        "text": "It generates a team synergy that benefits the entire project April 1, 2025",
-        "text_vi": "Nó tạo ra sức mạnh tổng hợp của nhóm mang lại lợi ích cho toàn bộ dự án Ngày 1 tháng 4 năm 2025"
+        "text": "It generates a team synergy that benefits the entire project",
+        "text_vi": "Nó tạo ra sức mạnh tổng hợp của nhóm mang lại lợi ích cho toàn bộ dự án"
       }
     ],
     "correct": [
@@ -23444,8 +23444,8 @@
       },
       {
         "key": "d",
-        "text": "To create increased synergy between testers, developers and operations, the testing must become fully automated with no manual testing April 1, 2025",
-        "text_vi": "Để tăng cường sức mạnh tổng hợp giữa tester (kiểm thử viên), nhà phát triển và người vận hành, quá trình kiểm thử phải trở nên hoàn toàn tự động mà không cần kiểm thử thủ công. Ngày 1 tháng 4 năm 2025"
+        "text": "To create increased synergy between testers, developers and operations, the testing must become fully automated with no manual testing",
+        "text_vi": "Để tăng cường sức mạnh tổng hợp giữa tester (kiểm thử viên), nhà phát triển và người vận hành, quá trình kiểm thử phải trở nên hoàn toàn tự động mà không cần kiểm thử thủ công."
       }
     ],
     "correct": [
@@ -23661,8 +23661,8 @@
       },
       {
         "key": "d",
-        "text": "End users better understand why the delivery of the work product is delayed April 1, 2025",
-        "text_vi": "Người dùng cuối hiểu rõ hơn lý do tại sao việc giao sản phẩm công việc bị trì hoãn Ngày 1 tháng 4 năm 2025"
+        "text": "End users better understand why the delivery of the work product is delayed",
+        "text_vi": "Người dùng cuối hiểu rõ hơn lý do tại sao việc giao sản phẩm công việc bị trì hoãn"
       }
     ],
     "correct": [
@@ -23772,8 +23772,8 @@
       },
       {
         "key": "d",
-        "text": "1B, 2D, 3C, 4A April 1, 2025",
-        "text_vi": "1B, 2D, 3C, 4A Ngày 1 tháng 4 năm 2025"
+        "text": "1B, 2D, 3C, 4A",
+        "text_vi": "1B, 2D, 3C, 4A"
       }
     ],
     "correct": [
@@ -23882,8 +23882,8 @@
       },
       {
         "key": "d",
-        "text": "10, 29, 30, 31 April 1, 2025",
-        "text_vi": "10, 29, 30, 31 ngày 1 tháng 4 năm 2025"
+        "text": "10, 29, 30, 31",
+        "text_vi": "10, 29, 30, 31"
       }
     ],
     "correct": [
@@ -23938,8 +23938,8 @@
       },
       {
         "key": "d",
-        "text": "1, 4, 7, 11, 14 April 1, 2025",
-        "text_vi": "1, 4, 7, 11, 14 Ngày 1 tháng 4 năm 2025"
+        "text": "1, 4, 7, 11, 14",
+        "text_vi": "1, 4, 7, 11, 14"
       }
     ],
     "correct": [
@@ -23956,9 +23956,7 @@
       "boundary value analysis",
       "correctness"
     ],
-    "kw_answer": [
-      "1, 4, 7, 11, 14 April 1, 2025"
-    ],
+    "kw_answer": [],
     "kw_unique": true,
     "kw_global_safe": true
   },
@@ -23995,8 +23993,8 @@
       },
       {
         "key": "d",
-        "text": "100% April 1, 2025",
-        "text_vi": "100% Ngày 1 tháng 4 năm 2025"
+        "text": "100%",
+        "text_vi": "100%"
       }
     ],
     "correct": [
@@ -24107,8 +24105,8 @@
       },
       {
         "key": "d",
-        "text": "The test suite composed of tests T1 and T2 achieves full branch coverage April 1, 2025",
-        "text_vi": "Test suite (bộ kiểm thử) bao gồm các bài kiểm thử T1 và T2 đạt được phạm vi bao phủ toàn bộ nhánh 1 Tháng Tư, 2025"
+        "text": "The test suite composed of tests T1 and T2 achieves full branch coverage",
+        "text_vi": "Test suite (bộ kiểm thử) bao gồm các bài kiểm thử T1 và T2 đạt được phạm vi bao phủ toàn bộ nhánh"
       }
     ],
     "correct": [
@@ -24280,8 +24278,8 @@
       },
       {
         "key": "d",
-        "text": "“The error messages are written in language that the user can understand” April 1, 2025",
-        "text_vi": "“Thông báo lỗi được viết bằng ngôn ngữ mà người dùng có thể hiểu được” 01/04/2025"
+        "text": "“The error messages are written in language that the user can understand”",
+        "text_vi": "“Thông báo lỗi được viết bằng ngôn ngữ mà người dùng có thể hiểu được”"
       }
     ],
     "correct": [
@@ -24390,8 +24388,8 @@
       },
       {
         "key": "d",
-        "text": "Input: an unregistered customer registers as a new customer with a valid e-mail address that does not already exist in the customer database Expected result: the system accepts the registration and creates the account April 1, 2025",
-        "text_vi": "Đầu vào: một khách hàng chưa đăng ký đăng ký làm khách hàng mới với địa chỉ email hợp lệ chưa tồn tại trong cơ sở dữ liệu khách hàng Kết quả dự kiến: hệ thống chấp nhận đăng ký và tạo tài khoản 01/04/2025"
+        "text": "Input: an unregistered customer registers as a new customer with a valid e-mail address that does not already exist in the customer database Expected result: the system accepts the registration and creates the account",
+        "text_vi": "Đầu vào: một khách hàng chưa đăng ký đăng ký làm khách hàng mới với địa chỉ email hợp lệ chưa tồn tại trong cơ sở dữ liệu khách hàng Kết quả dự kiến: hệ thống chấp nhận đăng ký và tạo tài khoản"
       }
     ],
     "correct": [
@@ -24503,8 +24501,8 @@
       },
       {
         "key": "d",
-        "text": "$82,500 April 1, 2025",
-        "text_vi": "$82,500 Ngày 1 tháng 4 năm 2025"
+        "text": "$82,500",
+        "text_vi": "$82,500"
       }
     ],
     "correct": [
@@ -24615,8 +24613,8 @@
       },
       {
         "key": "d",
-        "text": "Component integration testing April 1, 2025",
-        "text_vi": "Kiểm thử tích hợp (integration testing) thành phần Ngày 1 tháng 4 năm 2025"
+        "text": "Component integration testing",
+        "text_vi": "Kiểm thử tích hợp (integration testing) thành phần"
       }
     ],
     "correct": [
@@ -24689,7 +24687,7 @@
       "implementation"
     ],
     "kw_answer": [
-      "1B,  2A,  3D,  4C"
+      "1B, 2A, 3D, 4C"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -24780,8 +24778,8 @@
       },
       {
         "key": "d",
-        "text": "Video conferencing April 1, 2025",
-        "text_vi": "Hội nghị truyền hình ngày 1 tháng 4 năm 2025"
+        "text": "Video conferencing",
+        "text_vi": "Hội nghị truyền hình"
       }
     ],
     "correct": [
@@ -24890,8 +24888,8 @@
       },
       {
         "key": "d",
-        "text": "TC3, TC4 and TC5 have defects (duplicate input data) and should be corrected. April 1, 2025",
-        "text_vi": "TC3, TC4 và TC5 có khiếm khuyết (dữ liệu đầu vào trùng lặp) và cần được sửa chữa. Ngày 1 tháng 4 năm 2025"
+        "text": "TC3, TC4 and TC5 have defects (duplicate input data) and should be corrected.",
+        "text_vi": "TC3, TC4 và TC5 có khiếm khuyết (dữ liệu đầu vào trùng lặp) và cần được sửa chữa."
       }
     ],
     "correct": [
@@ -25226,8 +25224,8 @@
       },
       {
         "key": "e",
-        "text": "Test analysis March 25, 2025",
-        "text_vi": "Phân tích kiểm thử ngày 25 tháng 3 năm 2025"
+        "text": "Test analysis",
+        "text_vi": "Phân tích kiểm thử"
       }
     ],
     "correct": [
@@ -25246,8 +25244,7 @@
       "boundary"
     ],
     "kw_answer": [
-      "Test design",
-      "Test analysis March 25, 2025"
+      "Test design"
     ],
     "kw_unique": true,
     "kw_global_safe": true
@@ -25394,8 +25391,8 @@
       },
       {
         "key": "d",
-        "text": "Larger team sizes March 25, 2025",
-        "text_vi": "Quy mô nhóm lớn hơn Ngày 25 tháng 3 năm 2025"
+        "text": "Larger team sizes",
+        "text_vi": "Quy mô nhóm lớn hơn"
       }
     ],
     "correct": [
@@ -25558,8 +25555,8 @@
       },
       {
         "key": "d",
-        "text": "Acceptance Test-Driven Development March 25, 2025",
-        "text_vi": "Chấp nhận phát triển dựa trên kiểm thử ngày 25 tháng 3 năm 2025"
+        "text": "Acceptance Test-Driven Development",
+        "text_vi": "Chấp nhận phát triển dựa trên kiểm thử"
       }
     ],
     "correct": [
@@ -25780,8 +25777,8 @@
       },
       {
         "key": "d",
-        "text": "Regression testing then confirmation testing March 25, 2025",
-        "text_vi": "Kiểm tra hồi quy sau đó kiểm tra xác nhận 25 Tháng Ba, 2025"
+        "text": "Regression testing then confirmation testing",
+        "text_vi": "Kiểm tra hồi quy sau đó kiểm tra xác nhận"
       }
     ],
     "correct": [
@@ -25891,8 +25888,8 @@
       },
       {
         "key": "d",
-        "text": "End users are told which requirements will not be implemented prior to release March 25, 2025",
-        "text_vi": "Người dùng cuối được thông báo những yêu cầu nào sẽ không được triển khai trước khi phát hành Ngày 25 tháng 3 năm 2025"
+        "text": "End users are told which requirements will not be implemented prior to release",
+        "text_vi": "Người dùng cuối được thông báo những yêu cầu nào sẽ không được triển khai trước khi phát hành"
       }
     ],
     "correct": [
@@ -26058,8 +26055,8 @@
       },
       {
         "key": "d",
-        "text": "The software development lifecycle (SDLC) in which the test technique can be used March 25, 2025",
-        "text_vi": "Vòng đời phát triển phần mềm (SDLC) trong đó kỹ thuật kiểm tra có thể được sử dụng 25 tháng 3 năm 2025"
+        "text": "The software development lifecycle (SDLC) in which the test technique can be used",
+        "text_vi": "Vòng đời phát triển phần mềm (SDLC) trong đó kỹ thuật kiểm tra có thể được sử dụng"
       }
     ],
     "correct": [
@@ -26170,8 +26167,8 @@
       },
       {
         "key": "d",
-        "text": "101,  150,  199,  200 March 25, 2025",
-        "text_vi": "101, 150, 199, 200 Ngày 25 tháng 3 năm 2025"
+        "text": "101, 150, 199, 200",
+        "text_vi": "101, 150, 199, 200"
       }
     ],
     "correct": [
@@ -26227,8 +26224,8 @@
       },
       {
         "key": "d",
-        "text": "C1 = F,  C2 = F,  C3 = F March 25, 2025",
-        "text_vi": "C1 = F, C2 = F, C3 = F Ngày 25 tháng 3 năm 2025"
+        "text": "C1 = F, C2 = F, C3 = F",
+        "text_vi": "C1 = F, C2 = F, C3 = F"
       }
     ],
     "correct": [
@@ -26284,8 +26281,8 @@
       },
       {
         "key": "d",
-        "text": "6 March 25, 2025",
-        "text_vi": "6 Ngày 25 tháng 3 năm 2025"
+        "text": "6",
+        "text_vi": "6"
       }
     ],
     "correct": [
@@ -26398,8 +26395,8 @@
       },
       {
         "key": "d",
-        "text": "White-box test techniques can provide coverage items for black-box techniques March 25, 2025",
-        "text_vi": "Kỹ thuật kiểm tra hộp trắng có thể cung cấp các mục bao phủ cho kỹ thuật hộp đen 25/03/2025"
+        "text": "White-box test techniques can provide coverage items for black-box techniques",
+        "text_vi": "Kỹ thuật kiểm tra hộp trắng có thể cung cấp các mục bao phủ cho kỹ thuật hộp đen"
       }
     ],
     "correct": [
@@ -26564,8 +26561,8 @@
       },
       {
         "key": "d",
-        "text": "The website must comply with the ICT Accessibility 508 Standards and ensure that all content is accessible to users with disabilities March 25, 2025",
-        "text_vi": "Trang web phải tuân thủ Tiêu chuẩn 508 về khả năng tiếp cận CNTT và đảm bảo rằng tất cả nội dung đều có thể truy cập được đối với người dùng khiếm khuyết (defect) Ngày 25 tháng 3 năm 2025"
+        "text": "The website must comply with the ICT Accessibility 508 Standards and ensure that all content is accessible to users with disabilities",
+        "text_vi": "Trang web phải tuân thủ Tiêu chuẩn 508 về khả năng tiếp cận CNTT và đảm bảo rằng tất cả nội dung đều có thể truy cập được đối với người dùng khiếm khuyết (defect)"
       }
     ],
     "correct": [
@@ -26676,8 +26673,8 @@
       },
       {
         "key": "d",
-        "text": "To explain why system integration testing will be excluded from testing, although the test strategy requires this test level March 25, 2025",
-        "text_vi": "Để giải thích tại sao kiểm thử tích hợp (integration testing) hệ thống sẽ bị loại khỏi kiểm thử, mặc dù chiến lược kiểm thử yêu cầu mức độ kiểm thử này 25/03/2025"
+        "text": "To explain why system integration testing will be excluded from testing, although the test strategy requires this test level",
+        "text_vi": "Để giải thích tại sao kiểm thử tích hợp (integration testing) hệ thống sẽ bị loại khỏi kiểm thử, mặc dù chiến lược kiểm thử yêu cầu mức độ kiểm thử này"
       }
     ],
     "correct": [
@@ -26733,8 +26730,8 @@
       },
       {
         "key": "d",
-        "text": "9.4 person-days 0 1 2 3 4 5 6 7 8 9 10 11 12 13 Iteration #1 Iteration #2 Iteration #3 Iteration #4 Estimated and actual effort (in person-days) Estimated Actual March 25, 2025",
-        "text_vi": "9,4 người-ngày 0 1 2 3 4 5 6 7 8 9 10 11 12 13 Lần lặp #1 Lần lặp #2 Lần lặp #3 Lần lặp #4 Nỗ lực ước tính và thực tế (tính theo ngày người) Thực tế ước tính Ngày 25 tháng 3 năm 2025"
+        "text": "9.4 person-days 0 1 2 3 4 5 6 7 8 9 10 11 12 13 Iteration #1 Iteration #2 Iteration #3 Iteration #4 Estimated and actual effort (in person-days) Estimated Actual",
+        "text_vi": "9,4 người-ngày 0 1 2 3 4 5 6 7 8 9 10 11 12 13 Lần lặp #1 Lần lặp #2 Lần lặp #3 Lần lặp #4 Nỗ lực ước tính và thực tế (tính theo ngày người) Thực tế ước tính"
       }
     ],
     "correct": [
@@ -26900,8 +26897,8 @@
       },
       {
         "key": "d",
-        "text": "Testing quadrants group test levels and test types by several criteria such as targeting specific stakeholders March 25, 2025",
-        "text_vi": "Kiểm tra các cấp độ kiểm tra nhóm các góc phần tư và các loại kiểm tra theo một số tiêu chí, chẳng hạn như nhắm mục tiêu vào các bên liên quan cụ thể. Ngày 25 tháng 3 năm 2025"
+        "text": "Testing quadrants group test levels and test types by several criteria such as targeting specific stakeholders",
+        "text_vi": "Kiểm tra các cấp độ kiểm tra nhóm các góc phần tư và các loại kiểm tra theo một số tiêu chí, chẳng hạn như nhắm mục tiêu vào các bên liên quan cụ thể."
       }
     ],
     "correct": [
@@ -27067,8 +27064,8 @@
       },
       {
         "key": "d",
-        "text": "All identified defects have an assigned status March 25, 2025",
-        "text_vi": "Tất cả các lỗi được xác định đều có trạng thái được chỉ định ngày 25 tháng 3 năm 2025"
+        "text": "All identified defects have an assigned status",
+        "text_vi": "Tất cả các lỗi được xác định đều có trạng thái được chỉ định"
       }
     ],
     "correct": [
@@ -27477,7 +27474,7 @@
       "procedures"
     ],
     "kw_answer": [
-      "1B,  2D,  3C,  4A"
+      "1B, 2D, 3C, 4A"
     ],
     "kw_unique": true,
     "kw_global_safe": true
