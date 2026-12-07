@@ -1064,6 +1064,143 @@
       font-size: 13px;
     }
 
+    /* Interactive Accordion for Exam Hacks */
+    .hack-acc {
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      margin-bottom: 8px;
+      overflow: hidden;
+    }
+
+    .hack-acc[open] {
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-card);
+    }
+
+    .hack-acc summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 11px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-primary);
+      background: var(--bg-subtle);
+      user-select: none;
+    }
+
+    .hack-acc summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .hack-acc summary:hover {
+      background: var(--bg-surface-hover);
+    }
+
+    .hack-sum-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .hack-caret {
+      font-size: 10px;
+      color: var(--text-muted);
+      transition: transform 0.16s ease;
+      display: inline-block;
+    }
+
+    .hack-acc[open] .hack-caret {
+      transform: rotate(90deg);
+      color: var(--accent-brand);
+    }
+
+    .hack-sum-badges {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .hack-rate-pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 99px;
+      background: var(--state-correct-bg);
+      color: var(--state-correct);
+      border: 1px solid var(--state-correct-border);
+    }
+
+    .hack-exc-pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 99px;
+      background: var(--state-warn-bg);
+      color: var(--state-warn);
+      border: 1px solid var(--state-warn-border);
+    }
+
+    .hack-body {
+      padding: 12px 14px;
+      border-top: 1px solid var(--border-hairline);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .hack-rule-desc {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      padding-bottom: 6px;
+      border-bottom: 1px dashed var(--border-hairline);
+    }
+
+    .hack-q-item {
+      padding: 8px 10px;
+      border-radius: 7px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: border-color 0.12s, background 0.12s;
+    }
+
+    .hack-q-item:hover {
+      border-color: var(--border-focus);
+      background: var(--bg-surface-hover);
+    }
+
+    .hack-q-item.is-exc {
+      background: var(--state-warn-bg);
+      border-color: var(--state-warn-border);
+    }
+
+    .hack-q-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-bottom: 3px;
+    }
+
+    .hack-q-ans {
+      margin-top: 4px;
+      font-weight: 600;
+      color: var(--state-correct);
+    }
+
+    .hack-q-item.is-exc .hack-q-ans {
+      color: var(--state-warn);
+    }
+
     /* Cropped PDF Figures / Tables */
     .q-figures {
       display: flex;
@@ -3428,6 +3565,167 @@ function createISTQBQuizForm() {
       ]
     };
 
+    function buildDynamicHacksAccordionHtml() {
+      const isLongestCorrect = (q) => {
+        let bestIdx = 0;
+        for (let i = 1; i < q.options.length; i++) {
+          if (q.options[i].text.length > q.options[bestIdx].text.length) bestIdx = i;
+        }
+        return q.correct.includes(q.options[bestIdx].key);
+      };
+      const corrTextOf = (q) => q.options.filter(o => q.correct.includes(o.key)).map(o => `${o.key.toUpperCase()}) ${o.text}`).join(" | ");
+
+      const hackRules = [
+        {
+          id: "hack_ctfl4",
+          title: '📏 Đề có chữ "CTFL v4.0" → Chọn đáp án DÀI NHẤT',
+          desc: 'Áp dụng cho các câu có cụm <code>CTFL v4.0</code> trong đề. Đáp án dài nhất đúng <strong>89.6%</strong>. Chỉ cần nhớ 4 câu ngoại lệ bên dưới là ăn trọn 100%!',
+          match: q => q.stem.toLowerCase().includes("ctfl v4.0"),
+          passes: q => isLongestCorrect(q)
+        },
+        {
+          id: "hack_bonus",
+          title: '📚 45 Câu Bổ Sung (cuối Đề 2 → Đề 9) → Chọn đáp án DÀI NHẤT',
+          desc: '45 câu cập nhật mới v4.0 ở cuối các đề 2..9 có đáp án dài nhất đúng <strong>88.9%</strong> (chỉ trừ 5 câu ngoại lệ bên dưới). <em>Lưu ý: KHÔNG áp dụng cho đề gốc ISTQB A–D / ASTQB 3–4!</em>',
+          match: q => !!q.is_bonus,
+          passes: q => isLongestCorrect(q)
+        },
+        {
+          id: "hack_version",
+          title: '🔧 Luật "Version" → Configuration Management (hoặc Defect Report)',
+          desc: 'Đề có <code>version</code> + hỏi Process/Tool → chốt <strong>Configuration management</strong>. Đề hỏi <strong>Defect report</strong> thiếu gì → chốt đáp án có chữ <strong>version</strong>. Ngoại lệ duy nhất: ISTQB C #37 có chữ <strong>NOT</strong>.',
+          match: q => (q.stem.toLowerCase().includes("version") && /process|tool|update|recreate|support|storage|controlled/i.test(q.stem))
+                   || (q.stem.toLowerCase().includes("configuration management"))
+                   || (q.stem.toLowerCase().includes("defect report") && corrTextOf(q).toLowerCase().includes("version")),
+          passes: q => !/\bNOT\b/.test(q.stem)
+        },
+        {
+          id: "hack_retro",
+          title: '🔄 Retrospective → Chốt đáp án có improve / process / change',
+          desc: 'Tất cả câu hỏi về <code>retrospective</code> đều xoay quanh cải tiến quy trình (process improvement) và lập kế hoạch thay đổi cho sprint tiếp theo.',
+          match: q => q.stem.toLowerCase().includes("retrospective"),
+          passes: q => /improve|change|process/i.test(corrTextOf(q))
+        },
+        {
+          id: "hack_pyramid",
+          title: '🔺 Test Pyramid → Chốt granularity / lower / unit / fewer / layer',
+          desc: 'Đáy tháp nhiều Unit/Component test (nhanh, rẻ), càng lên đỉnh (UI/E2E) càng ít test.',
+          match: q => q.stem.toLowerCase().includes("pyramid"),
+          passes: q => /granularity|lower|unit|component|fewer|layer/i.test(corrTextOf(q))
+        },
+        {
+          id: "hack_walkthrough",
+          title: '🚶 "Led by the author" / "Author leads" → Chốt Walkthrough',
+          desc: 'Trong 4 loại Review (Informal, Walkthrough, Technical, Inspection), <strong>duy nhất Walkthrough</strong> do Author trực tiếp dẫn dắt buổi họp.',
+          match: q => /led by the author|author leads|author.*lead/i.test(q.stem),
+          passes: q => /walkthrough/i.test(corrTextOf(q))
+        },
+        {
+          id: "hack_shiftleft",
+          title: '⚡ Shift-Left → Chốt early / earlier / before / review',
+          desc: 'Shift-left = kéo kiểm thử về <strong>sớm hơn</strong> trong vòng đời phần mềm (review yêu cầu, static analysis, TDD, CI).',
+          match: q => /shift[- ]left/i.test(q.stem),
+          passes: q => /early|earlier|before|review/i.test(corrTextOf(q))
+        },
+        {
+          id: "hack_3cs",
+          title: '🃏 3 C\'s (User Story) & Pilot Project → Chuẩn 100%',
+          desc: '<strong>3 C\'s</strong> = Card, Conversation, Confirmation (Confirmation = <strong>Acceptance Criteria</strong>). <strong>Pilot Project</strong> = đánh giá <strong>fit with existing processes</strong>.',
+          match: q => /3\s*c['’]?s/i.test(q.stem) || /\bpilot\b/i.test(q.stem),
+          passes: q => /card,\s*conversation,\s*confirmation|acceptance criteria|fit|existing|assess|learn/i.test(corrTextOf(q))
+        },
+        {
+          id: "hack_poker",
+          title: '🎲 Planning Poker → Chốt consensus / outlier / discuss',
+          desc: 'Ước lượng dựa trên đồng thuận (<strong>consensus</strong>); nếu chênh lệch lớn thì hỏi người chọn cao nhất/thấp nhất (<strong>outliers</strong>) giải thích rồi bầu lại.',
+          match: q => /planning poker/i.test(q.stem),
+          passes: q => /consensus|outlier|discuss|expert/i.test(corrTextOf(q))
+        }
+      ];
+
+      const shortExam = (q) => `${q.exam_title.replace(/\s*\(.*?\)/g, "")} · ${q.q_num}`;
+
+      let out = `<div style="font-size:12.8px; color:var(--text-secondary); margin-bottom:10px;">
+        Bấm vào từng dòng bên dưới để <strong>xổ xuống danh sách câu hỏi thực tế + các câu ngoại lệ</strong>. Bấm trực tiếp vào một câu bất kỳ để nhảy tới làm ngay!
+      </div>`;
+
+      for (const rule of hackRules) {
+        const matched = ALL_QUESTIONS.filter(rule.match);
+        const passed = matched.filter(rule.passes);
+        const exceptions = matched.filter(q => !rule.passes(q));
+        const pct = matched.length ? Math.round((passed.length / matched.length) * 100) : 0;
+
+        const excHtml = exceptions.length
+          ? `<div style="font-size:11.5px; font-weight:700; color:var(--state-warn); margin-top:2px;">⚠️ NGOẠI LỆ CẦN NHỚ (${exceptions.length} câu — không theo mẹo chung):</div>` +
+            exceptions.map(q => `
+              <div class="hack-q-item is-exc" onclick="jumpToQuestionFromModal('${q.exam_id}', '${q.id}')">
+                <div class="hack-q-meta">
+                  <strong>${escapeHtml(shortExam(q))}</strong>
+                  <span class="mono">Bấm để mở câu →</span>
+                </div>
+                <div>${escapeHtml(q.stem.slice(0, 150))}${q.stem.length > 150 ? "…" : ""}</div>
+                <div class="hack-q-ans">⚠️ Đáp án đúng: ${escapeHtml(corrTextOf(q).slice(0, 140))}</div>
+              </div>`).join("")
+          : "";
+
+        const passHtml = `<div style="font-size:11.5px; font-weight:700; color:var(--state-correct); margin-top:4px;">✅ CÁC CÂU ÁP DỤNG ĐÚNG MẸO (${passed.length} câu):</div>` +
+          passed.map(q => `
+            <div class="hack-q-item" onclick="jumpToQuestionFromModal('${q.exam_id}', '${q.id}')">
+              <div class="hack-q-meta">
+                <strong>${escapeHtml(shortExam(q))}</strong>
+                <span class="mono">Bấm để mở câu →</span>
+              </div>
+              <div>${escapeHtml(q.stem.slice(0, 140))}${q.stem.length > 140 ? "…" : ""}</div>
+              <div class="hack-q-ans">✓ ${escapeHtml(corrTextOf(q).slice(0, 140))}</div>
+            </div>`).join("");
+
+        out += `
+          <details class="hack-acc">
+            <summary>
+              <div class="hack-sum-left">
+                <span class="hack-caret">▶</span>
+                <span>${rule.title}</span>
+              </div>
+              <div class="hack-sum-badges mono">
+                <span class="hack-rate-pill">${passed.length}/${matched.length} (${pct}%)</span>
+                ${exceptions.length ? `<span class="hack-exc-pill">${exceptions.length} ngoại lệ</span>` : ""}
+              </div>
+            </summary>
+            <div class="hack-body">
+              <div class="hack-rule-desc">${rule.desc}</div>
+              ${excHtml}
+              ${passHtml}
+            </div>
+          </details>`;
+      }
+      return out;
+    }
+
+    function jumpToQuestionFromModal(examId, qId) {
+      closeCheatSheetModal();
+      const targetQ = ALL_QUESTIONS.find(x => x.id === qId);
+      if (!targetQ) return;
+      // If question is a bonus question and user is on core565 scope, auto-switch to full610
+      if (targetQ.is_bonus && savedState.datasetScope === "core565") {
+        savedState.datasetScope = "full610";
+        saveProgress();
+      }
+      selectSet(examId, targetQ.exam_title);
+      if (uiState.studyMode === "single") {
+        const list = getActiveQuestions();
+        const idx = list.findIndex(x => x.id === qId);
+        if (idx >= 0) {
+          uiState.singleIndex = idx;
+          renderWorkspace();
+        }
+      } else {
+        setTimeout(() => {
+          const el = document.getElementById(`qcard_${qId}`);
+          if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+        }, 60);
+      }
+    }
+
     function openCheatSheetModal() {
       document.getElementById("cheatSheetModal").classList.add("open");
       const firstBtn = document.querySelector("#cheatTabs .chip");
@@ -3442,6 +3740,10 @@ function createISTQBQuizForm() {
       document.querySelectorAll("#cheatTabs .chip").forEach(b => b.classList.remove("active"));
       if (btnEl) btnEl.classList.add("active");
       const box = document.getElementById("cheatSheetContent");
+      if (tabKey === "hacks") {
+        box.innerHTML = buildDynamicHacksAccordionHtml();
+        return;
+      }
       const data = CHEAT_DATA[tabKey];
       if (typeof data === "string") {
         box.innerHTML = data;
