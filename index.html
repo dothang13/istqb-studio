@@ -3666,6 +3666,20 @@ function createISTQBQuizForm() {
           passes: q => q.options.some(o => q.correct.includes(o.key) && /\bpipeline\b/i.test(o.text))
         },
         {
+          id: "hack_adequate",
+          title: '⏱️ Luật "Adequate time" (Review) → 100% ĐÚNG (trừ câu NOT)',
+          desc: 'Trong các câu hỏi về <strong>Review</strong>, cụm <code>adequate time</code> (đủ thời gian chuẩn bị/thực hiện review) luôn là yếu tố thành công → <strong>CHỌN NGAY</strong> (trừ câu <code>ISTQB A #18</code> hỏi <strong>NOT</strong> thì gạch nó đi!).',
+          match: q => q.options.some(o => /\badequate time\b/i.test(o.text)),
+          passes: q => !/\bNOT\b/.test(q.stem)
+        },
+        {
+          id: "hack_test_object_end",
+          title: '🚫 Đáp án kết thúc bằng "test object" → 82% là BẪY SAI (Loại ngay!)',
+          desc: 'Thống kê trên 610 câu: có <strong>17 đáp án</strong> kết thúc bằng chữ <code>test object</code>, trong đó tới <strong>14/17 (82%) là ĐÁP ÁN SAI</strong>! Chỉ có duy nhất <strong>3 câu ngoại lệ ĐÚNG</strong> bên dưới (Đề 03 #05, ISTQB D #01, ASTQB #4 #39).',
+          match: q => q.options.some(o => /test objects?[.!?]*$/i.test(o.text.trim())),
+          passes: q => !q.options.some(o => q.correct.includes(o.key) && /test objects?[.!?]*$/i.test(o.text.trim()))
+        },
+        {
           id: "hack_poker",
           title: '🎲 Planning Poker → Chốt consensus / outlier / discuss',
           desc: 'Ước lượng dựa trên đồng thuận (<strong>consensus</strong>); nếu chênh lệch lớn thì hỏi người chọn cao nhất/thấp nhất (<strong>outliers</strong>) giải thích rồi bầu lại.',
