@@ -3594,9 +3594,9 @@ function createISTQBQuizForm() {
           id: "hack_version",
           title: '🔧 Luật "Version" → Configuration Management (hoặc Defect Report)',
           desc: 'Đề có <code>version</code> + hỏi Process/Tool → chốt <strong>Configuration management</strong>. Đề hỏi <strong>Defect report</strong> thiếu gì → chốt đáp án có chữ <strong>version</strong>. Ngoại lệ duy nhất: ISTQB C #37 có chữ <strong>NOT</strong>.',
-          match: q => (q.stem.toLowerCase().includes("version") && /process|tool|update|recreate|support|storage|controlled/i.test(q.stem))
-                   || (q.stem.toLowerCase().includes("configuration management"))
-                   || (q.stem.toLowerCase().includes("defect report") && corrTextOf(q).toLowerCase().includes("version")),
+          match: q => (/configuration management/i.test(corrTextOf(q)) && /version|update/i.test(q.stem))
+                   || (/configuration management/i.test(q.stem) && /supports|provide|example/i.test(q.stem))
+                   || (/defect report/i.test(q.stem) && /\bversion\b/i.test(corrTextOf(q))),
           passes: q => !/\bNOT\b/.test(q.stem)
         },
         {
@@ -3630,15 +3630,15 @@ function createISTQBQuizForm() {
         {
           id: "hack_3cs",
           title: '🃏 3 C\'s (User Story) & Pilot Project → Chuẩn 100%',
-          desc: '<strong>3 C\'s</strong> = Card, Conversation, Confirmation (Confirmation = <strong>Acceptance Criteria</strong>). <strong>Pilot Project</strong> = đánh giá <strong>fit with existing processes</strong>.',
-          match: q => /3\s*c['’]?s/i.test(q.stem) || /\bpilot\b/i.test(q.stem),
-          passes: q => /card,\s*conversation,\s*confirmation|acceptance criteria|fit|existing|assess|learn/i.test(corrTextOf(q))
+          desc: '<strong>3 C\'s</strong> = Card, Conversation, Confirmation (Confirmation = <strong>Acceptance Criteria</strong>). <strong>Pilot Project</strong> = đánh giá <strong>fit with existing processes / benefits at reasonable cost</strong>.',
+          match: q => /\b3\s*c['’]s\b/i.test(q.stem) || /\bpilot project\b/i.test(q.stem),
+          passes: q => /card,\s*conversation,\s*confirmation|acceptance criteria|fit|existing|assess|benefits/i.test(corrTextOf(q))
         },
         {
           id: "hack_regression",
           title: '🔁 Luật "Regression vs Confirmation" (Tránh bẫy nhiễu)',
-          desc: '<strong>Confirmation</strong> = check lỗi gốc đã fix chưa (<strong>chạy TRƯỚC</strong>). <strong>Regression</strong> = check <strong>side effects / adverse effects</strong> ở phần không đổi (<strong>chạy SAU</strong>). Ngoài ra: <code>Impact analysis / Traceability / DevOps / Execution tools</code> luôn đi cặp với <strong>regression</strong>. <em>Cẩn thận bẫy:</em> Chạy lại regression mãi không ra lỗi mới → chọn <strong>Tests wear out</strong>!',
-          match: q => (/regression/i.test(q.stem) && /confirmation|maintenance|impact|wear out|pilot|characteristic/i.test(q.stem))
+          desc: '<strong>Confirmation</strong> = check lỗi gốc đã fix chưa (<strong>chạy TRƯỚC</strong>). <strong>Regression</strong> = check <strong>side effects / adverse effects</strong> ở phần không đổi (<strong>chạy SAU</strong>). <code>Impact analysis / Traceability / DevOps / Execution tools</code> luôn đi cặp với <strong>regression</strong>. <em>Ngoại lệ bẫy:</em> Chạy lại regression mãi không ra lỗi mới → chọn <strong>Tests wear out</strong>!',
+          match: q => (/regression/i.test(q.stem) && /confirmation|characteristic|same regression|incrementally/i.test(q.stem))
                    || (/regression/i.test(corrTextOf(q)) && /side effects|adverse effects|impact analysis|confirmation testing then regression|run regression|automated regression/i.test(corrTextOf(q))),
           passes: q => !/tests wear out/i.test(corrTextOf(q))
         },
