@@ -2179,7 +2179,12 @@
         return pool.filter(q => q.k_level === kl);
       }
       if (setId === "smart_wrong") {
-        return pool.filter(q => isQuestionAnsweredWrong(q) || savedState.wrongHistory[q.id]);
+        return pool.filter(q => {
+          const u = savedState.answers[q.id];
+          const currentlyRight = u && u.length >= q.correct.length && isAnswerMatch(u, q.correct);
+          if (currentlyRight) return false;
+          return isQuestionAnsweredWrong(q) || !!savedState.wrongHistory[q.id];
+        });
       }
       if (setId === "smart_starred") {
         return pool.filter(q => savedState.starred[q.id]);
@@ -2989,10 +2994,15 @@
         targetStore[qId] = curr;
       }
 
-      // Track wrong history for spaced repetition
+      // Track wrong history for spaced repetition:
+      // Wrong -> add to wrongHistory; Correct -> remove from wrongHistory!
       if (uiState.studyMode !== "exam") {
-        if (curr.length === reqCount && !isAnswerMatch(curr, q.correct)) {
-          savedState.wrongHistory[qId] = (savedState.wrongHistory[qId] || 0) + 1;
+        if (curr.length === reqCount) {
+          if (isAnswerMatch(curr, q.correct)) {
+            delete savedState.wrongHistory[qId];
+          } else {
+            savedState.wrongHistory[qId] = (savedState.wrongHistory[qId] || 0) + 1;
+          }
         }
         saveProgress();
       }
@@ -3129,13 +3139,15 @@
     function submitExamForm() {
       uiState.examSubmitted = true;
       stopExamTimer();
-      // Also record answers & wrong questions into savedState so user tracks progress
+      // Also record answers & update wrongHistory (remove if now correct, add if wrong)
       const qs = getQuestionsForSet(uiState.activeSetId);
       for (const q of qs) {
         const u = uiState.examAnswers[q.id];
         if (u && u.length > 0) {
           savedState.answers[q.id] = u;
-          if (!isAnswerMatch(u, q.correct)) {
+          if (u.length >= q.correct.length && isAnswerMatch(u, q.correct)) {
+            delete savedState.wrongHistory[q.id];
+          } else {
             savedState.wrongHistory[q.id] = (savedState.wrongHistory[q.id] || 0) + 1;
           }
         }
@@ -3186,6 +3198,14 @@
       if (!confirm(`Làm lại riêng "${label}"?\n(Sẽ xóa ${answeredInSet} câu đã chọn trong bộ này, các đề khác vẫn giữ nguyên)`)) {
         return;
       }
+      // Save automatic backup before reset so user can Undo if clicked by mistake
+      try {
+        localStorage.setItem(STORAGE_KEY + "_undo_backup", JSON.stringify({
+          label,
+          time: Date.now(),
+          answers: savedState.answers
+        }));
+      } catch (e) {}
       for (const q of qs) {
         delete savedState.answers[q.id];
       }
@@ -3196,6 +3216,36 @@
         renderWorkspace();
         renderSidebar();
       }
+      showUndoResetToast(label, answeredInSet);
+    }
+
+    function showUndoResetToast(label, count) {
+      let toast = document.getElementById("undoResetToast");
+      if (!toast) {
+        toast = document.createElement("div");
+        toast.id = "undoResetToast";
+        toast.style.cssText = "position:fixed; bottom:20px; left:50%; transform:translateX(-50%); z-index:1200; background:#18181B; color:#fff; padding:10px 16px; border-radius:10px; box-shadow:0 12px 30px rgba(0,0,0,0.3); display:flex; align-items:center; gap:12px; font-size:13px;";
+        document.body.appendChild(toast);
+      }
+      toast.innerHTML = `<span>Đã xóa ${count} câu trong "${escapeHtml(label)}"</span><button onclick="undoLastReset()" style="background:#C84B31; color:#fff; border:none; padding:5px 10px; border-radius:6px; font-weight:700; cursor:pointer; font-family:inherit;">↩ Hoàn tác ngay</button><button onclick="this.parentElement.remove()" style="background:transparent; color:#aaa; border:none; cursor:pointer; font-size:14px;">✕</button>`;
+      clearTimeout(window._undoToastTimer);
+      window._undoToastTimer = setTimeout(() => { if (toast) toast.remove(); }, 12000);
+    }
+
+    function undoLastReset() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY + "_undo_backup");
+        if (!raw) return;
+        const bk = JSON.parse(raw);
+        if (bk && bk.answers) {
+          savedState.answers = bk.answers;
+          saveProgress();
+          renderSidebar();
+          renderWorkspace();
+          const toast = document.getElementById("undoResetToast");
+          if (toast) toast.remove();
+        }
+      } catch (e) {}
     }
 
     function resetCurrentSet() {
